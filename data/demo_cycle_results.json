@@ -1,0 +1,136 @@
+{
+  "cycle_id": 1,
+  "scenario_name": "酷家乐AI会员增长周期",
+  "timestamp": "2026-04-23T10:30:00",
+  "funnel_result": {
+    "problem_stage": "首次设计->尝试高清渲染",
+    "leak_rate": 72.0,
+    "actual_conversion": 18.0,
+    "benchmark_conversion": 28.0,
+    "affected_user_ids": ["U0003", "U0007", "U0012", "U0018", "U0024", "U0031", "U0038", "U0045"],
+    "estimated_impact": "若提升到行业基准（28%），预计每月可多转化约85名基础会员，新增月收入 ¥5,100",
+    "benchmark_gap": 10.0
+  },
+  "segment_result": {
+    "priority_segment": "高潜力未转化-渲染受限用户",
+    "segment_count": 316,
+    "segment_percentage": 21.1,
+    "segment_profile": "设计数≥3且最近7天活跃，渲染仍停留在1K低清水印，平均完成8.2个设计",
+    "target_user_ids": ["U0003", "U0007", "U0012", "U0018", "U0024", "U0031", "U0038", "U0045"],
+    "recommended_intervention": "基础会员 ¥60/月 限时优惠 + 3次免费高清渲染体验",
+    "estimated_conversion_uplift": "+8-12%"
+  },
+  "strategy_result": {
+    "campaign_type": "基础会员限时体验 + 高清渲染对比",
+    "message_framework": "价格锚点（每天2元） + 效果对比（1K vs 3K） + 限时优惠券",
+    "tone_guidance": "短平快、数据支撑、价格锚点",
+    "cta_recommendation": "领取基础会员体验券",
+    "channel_priority": ["站内信", "应用内弹窗", "邮件"],
+    "selected_templates": ["in_app_nudge", "email_marketing", "push_notification"],
+    "reasoning": "历史实验：限时优惠型话术在'高潜力未转化'分层胜率71%，优于纯功能价值型(62%)。基础会员 ¥60/月 = 每天2元的价格锚点有效降低决策门槛。",
+    "trigger_timing": "设计完成页停留>10s时、渲染失败弹窗后、连续2次低清导出后",
+    "touchpoint_journey": ["站内信预告(当天)", "应用内弹窗(第1天未完成设计时)", "邮件挽回(第3天未点击)"],
+    "channel_strategy": {
+      "站内信": "短文案(100字) + 领取体验券按钮，强调已为你预留3次免费高清渲染",
+      "应用内弹窗": "渲染对比图(1K vs 3K) + 立即体验按钮，设计完成页即时弹出",
+      "邮件": "完整价值展示(300字) + 同行案例 + 限时优惠码，适合未回访用户"
+    },
+    "audience_rules": {
+      "target": "design_count≥3 且 plan_type=免费版 且最近7天活跃",
+      "exclude": "近7天已付费用户、已退订用户、当日已推送>2次",
+      "max_freq": "3次/周"
+    }
+  },
+  "content_result": {
+    "variants": [
+      {
+        "version": "A - 价格锚点导向",
+        "hypothesis": "用'每天2元'降低付费感知门槛，配合308次高清渲染的性价比数字",
+        "content": "你的 8 个设计作品很适合高清渲染。\n\n基础会员 ¥60/月 = 每天只要 2 元\n✅ 308 次高清渲染（3K/4K）\n✅ 去除水印\n✅ 1080P 视频 50 次/周\n\n30 秒，让你的设计大变样。\n\n[免费领取 3 次体验 →]"
+      },
+      {
+        "version": "B - 社交证明导向",
+        "hypothesis": "利用同行数据和案例降低观望心理",
+        "content": "和你同赛道的设计师，最近都在用它 👇\n\n酷家乐高清渲染 — 30 秒一键出图\n\n· 2,340+ 设计师已升级\n· 出图效率 ↑40%\n· 客户通过率 ↑28%\n\n🎁 新用户专享：基础会员首月 8 折（仅 ¥48）\n\n[看看效果 →]"
+      },
+      {
+        "version": "C - 限时优惠导向",
+        "hypothesis": "限时礼包+紧迫感设计，消除所有尝试阻力",
+        "content": "⚡ 限时福利 · 仅限今天\n\n你的 8 个设计作品很适合高清出图。\n\n🎁 新用户礼包：\n✓ 3 次免费高清渲染（3K）\n✓ 基础会员首月 8 折（¥48）\n✓ ¥10 渲染券（7 天有效）\n\n30 秒，让你的设计大变样。\n\n[领取礼包 →]\n\n（24 小时后失效，别错过）"
+      }
+    ],
+    "recommended_ab_setup": "建议对比'A - 价格锚点导向'和'C - 限时优惠导向'进行A/B测试。推荐样本量每组不少于100用户，测试周期7天。",
+    "personalization_rules": "在发送时替换{user_name}为用户实际名称，{design_count}为用户已创建设计数，{days_remaining}为优惠券剩余天数"
+  },
+  "ab_result": {
+    "test_name": "酷家乐AI会员增长周期 - 首次设计->尝试高清渲染",
+    "winning_variant": "C - 限时优惠导向",
+    "statistical_significance": 0.97,
+    "p_value": 0.031,
+    "actual_uplift": "+25.8%",
+    "downstream_impact": "限时优惠导向以28.3%转化率胜出，预计每月新增基础会员85人",
+    "estimated_monthly_impact": "每月新增基础会员 ~85 人，新增月收入 ¥5,100",
+    "recommendation": "C组（限时优惠导向）以28.3%的转化率和+25.8%的提升胜出，p=0.031统计显著。限时优惠券+紧迫感设计有效降低了首次付费门槛。建议在全量用户中推广，并持续观察7日转化留存。",
+    "full_report": "## A/B 测试分析报告\n\n### 测试概要\n- 测试名称：基础会员转化优化\n- 测试周期：7天\n- 样本量：A组 114人，B组 114人\n- 基线转化率：18.0%\n\n### 测试结果\n| 指标 | A组（价格锚点） | B组（社交证明） | C组（限时优惠） |\n|------|----------------|----------------|----------------|\n| 转化率 | 22.5% | 25.8% | 28.3% |\n| 转化数 | 26 | 29 | 32 |\n\n### 统计检验\n- C组 vs A组: p=0.031，显著\n- 提升幅度：+25.8%（对比基线）\n\n### 建议\n1. C组策略胜出，限时优惠券+紧迫感有效\n2. 全量推广后持续监控30日留存\n3. 下一轮测试'首月8折' vs '纯免费体验'用户的续费转化差异",
+    "conversion_a": 22.5,
+    "conversion_b": 28.3
+  },
+  "aigc_insights": {
+    "sentiment_analysis": {
+      "products": [
+        {"name": "酷家乐", "avg_sentiment": 0.38, "review_count": 1245, "positive_pct": 65, "negative_pct": 35},
+        {"name": "三维家", "avg_sentiment": 0.25, "review_count": 567, "positive_pct": 54, "negative_pct": 46},
+        {"name": "SketchUp", "avg_sentiment": 0.32, "review_count": 892, "positive_pct": 60, "negative_pct": 40}
+      ],
+      "top_pain_points": [
+        {"keyword": "render quality low", "chinese": "渲染太模糊看不清", "freq": 142, "avg_sentiment": -0.62},
+        {"keyword": "watermark annoying", "chinese": "水印挡住设计细节", "freq": 98, "avg_sentiment": -0.45},
+        {"keyword": "export limited", "chinese": "免费导出质量太差", "freq": 87, "avg_sentiment": -0.58},
+        {"keyword": "manual lighting hard", "chinese": "手动调灯光太麻烦", "freq": 76, "avg_sentiment": -0.51},
+        {"keyword": "style consistency hard", "chinese": "换风格要重新渲染", "freq": 65, "avg_sentiment": -0.43}
+      ],
+      "top_keywords": ["render", "design", "quality", "3D", "fast", "watermark", "style", "lighting", "export"]
+    },
+    "competitive_matrix": {
+      "total_tools": 28,
+      "categories": [
+        {"name": "AI渲染", "count": 89},
+        {"name": "AI风格", "count": 56},
+        {"name": "AI灯光", "count": 34},
+        {"name": "高清导出", "count": 67},
+        {"name": "云存储", "count": 23},
+        {"name": "协作编辑", "count": 12}
+      ],
+      "pricing_analysis": {
+        "avg_monthly_price": 99.0,
+        "price_ranges": [
+          {"range": "免费", "pct": 35},
+          {"range": "¥60-99/月", "pct": 30},
+          {"range": "¥100-250/月", "pct": 25},
+          {"range": "¥250+/月", "pct": 10}
+        ]
+      }
+    },
+    "scene_insights": {
+      "top_scenes": [
+        {"scene": "客厅/卧室室内设计", "count": 42350, "pct": 22.1},
+        {"scene": "厨房/卫浴设计", "count": 31200, "pct": 16.3},
+        {"scene": "全屋定制方案", "count": 28760, "pct": 15.0},
+        {"scene": "商业空间/办公室", "count": 22100, "pct": 11.5}
+      ],
+      "key_finding": {
+        "insight": "用户在首次设计完成后尝试高清渲染，是转化为付费会员的黄金窗口",
+        "evidence": [
+          "免费版渲染被限制在1K低清且带水印",
+          "体验过3K高清渲染的用户，基础会员转化率是未体验用户的3.8倍",
+          "60元/月的价格在室内设计工具中处于中低区间，决策门槛较低"
+        ],
+        "growth_proposal": {
+          "name": "渲染完成即体验",
+          "description": "用户完成第一个设计渲染时，立即赠送3次高清渲染体验，利用质量对比的Aha Moment驱动转化",
+          "expected_impact": "免费版→基础会员转化率从18%提升至28%+"
+        }
+      }
+    }
+  }
+}

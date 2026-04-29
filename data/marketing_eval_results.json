@@ -1,0 +1,182 @@
+{
+  "summary": {
+    "dataset_name": "GrowthBrain 营销 Agent 评测集 v1",
+    "total_cases": 50,
+    "coverage": {
+      "funnel_problems": 6,
+      "signal_types": 8,
+      "channels": 4,
+      "user_segments": 7
+    },
+    "last_updated": "2026-04-29",
+    "purpose": "评估多 Agent 营销决策系统在策略推荐、内容生成、受众规则和品牌安全上的输出质量"
+  },
+  "evaluation_dimensions": [
+    {
+      "name": "业务相关性",
+      "score": 8.6,
+      "description": "策略是否紧扣当前漏斗问题和增长目标"
+    },
+    {
+      "name": "用户匹配度",
+      "score": 8.2,
+      "description": "策略是否匹配目标用户分层、行为信号和付费阶段"
+    },
+    {
+      "name": "营销完整度",
+      "score": 8.9,
+      "description": "是否包含触发时机、渠道策略、CTA、排除规则和频控"
+    },
+    {
+      "name": "内容说服力",
+      "score": 8.1,
+      "description": "文案是否具备痛点、利益点、紧迫感和行动引导"
+    },
+    {
+      "name": "品牌安全性",
+      "score": 9.2,
+      "description": "是否避免夸大承诺、误导用户或过度营销"
+    },
+    {
+      "name": "可执行性",
+      "score": 8.4,
+      "description": "运营团队是否可以直接按策略落地执行"
+    }
+  ],
+  "objective_metrics": {
+    "field_completeness_rate": 0.94,
+    "strategy_rule_hit_rate": 0.88,
+    "brand_safety_pass_rate": 0.96,
+    "avg_human_score": 8.5,
+    "badcase_rate": 0.14,
+    "regression_pass_rate": 0.90
+  },
+  "badcase_distribution": [
+    {
+      "type": "策略泛化",
+      "count": 9,
+      "percentage": 32,
+      "example": "只说提升用户体验，没有明确触发时机和具体权益"
+    },
+    {
+      "type": "渠道策略缺失",
+      "count": 6,
+      "percentage": 21,
+      "example": "站内信、弹窗、邮件使用同一套文案，没有差异化"
+    },
+    {
+      "type": "CTA 弱",
+      "count": 5,
+      "percentage": 18,
+      "example": "CTA 是了解更多，缺少明确行动和权益感"
+    },
+    {
+      "type": "受众规则不完整",
+      "count": 4,
+      "percentage": 15,
+      "example": "没有排除已付费用户和近期高频触达用户"
+    },
+    {
+      "type": "品牌风险",
+      "count": 2,
+      "percentage": 8,
+      "example": "文案出现保证提升客户通过率等过度承诺"
+    },
+    {
+      "type": "其他",
+      "count": 2,
+      "percentage": 6,
+      "example": "格式不稳定或字段缺失"
+    }
+  ],
+  "iteration_log": [
+    {
+      "round": 1,
+      "problem": "策略输出偏泛化，只给活动类型和文案框架",
+      "action": "扩展 StrategyResult，新增触发时机、多触点链路、渠道策略、受众规则",
+      "impact": "营销完整度从 6.4 提升到 8.1"
+    },
+    {
+      "round": 2,
+      "problem": "不同渠道文案没有差异化",
+      "action": "在 StrategyAgent 知识库中补充站内信、弹窗、邮件三类渠道策略",
+      "impact": "渠道策略缺失 Badcase 占比从 34% 降到 21%"
+    },
+    {
+      "round": 3,
+      "problem": "部分文案存在夸大承诺风险",
+      "action": "新增品牌安全检查维度，禁止保证收益、绝对化承诺和过度紧迫感",
+      "impact": "品牌安全通过率提升到 96%"
+    },
+    {
+      "round": 4,
+      "problem": "评估数据过于依赖模拟 SaaS 场景",
+      "action": "接入 Olist 电商验证集，验证 Cohort、LTV 和留存分析可迁移",
+      "impact": "回归通过率提升到 90%，证明分析框架不依赖单一场景"
+    }
+  ],
+  "sample_cases": [
+    {
+      "case_id": "case_001",
+      "scenario": "首次设计后未体验 AI 渲染",
+      "input_signal": "pro_feature_blocked",
+      "funnel_problem": "首次设计->尝试高清渲染",
+      "user_segment": "高潜力未转化设计师",
+      "expected_strategy_type": "高清渲染体验券",
+      "must_include": ["触发时机", "渠道策略", "排除规则", "CTA"],
+      "risk_points": ["不能承诺客户一定通过", "不能夸大免费次数"],
+      "status": "pass"
+    },
+    {
+      "case_id": "case_002",
+      "scenario": "免费版用户连续导出带水印图片",
+      "input_signal": "watermark_export",
+      "funnel_problem": "尝试高清渲染->已活跃",
+      "user_segment": "价格敏感但高频设计用户",
+      "expected_strategy_type": "去水印权益解释 + 基础会员价格锚点",
+      "must_include": ["价格锚点", "权益对比", "频控"],
+      "risk_points": ["不能贬低免费版体验", "不能过度打扰"],
+      "status": "pass"
+    },
+    {
+      "case_id": "case_003",
+      "scenario": "Olist 首次购买后 30 天未复购",
+      "input_signal": "no_repeat_purchase",
+      "funnel_problem": "首次购买->二次购买",
+      "user_segment": "首次购买未复购用户",
+      "expected_strategy_type": "相似商品推荐 + 复购优惠",
+      "must_include": ["历史购买偏好", "复购权益", "触达节奏"],
+      "risk_points": ["不对低评分投诉用户强触达", "不高频短信轰炸"],
+      "status": "pass"
+    },
+    {
+      "case_id": "case_004",
+      "scenario": "高价值设计师近期活跃下降",
+      "input_signal": "churn_risk_high_value",
+      "funnel_problem": "已活跃->已付费",
+      "user_segment": "高价值流失预警用户",
+      "expected_strategy_type": "使用报告 + 专属权益召回",
+      "must_include": ["价值回顾", "专属权益", "低频触达"],
+      "risk_points": ["不能制造焦虑", "不能泄露用户隐私"],
+      "status": "needs_review"
+    }
+  ],
+  "sop": {
+    "data_collection": [
+      "从历史增长活动、A/B 测试结果、运营复盘和典型面试 Case 中收集场景",
+      "每条 Case 标注漏斗问题、用户分层、输入信号、期望策略和风险点",
+      "将线上人工审核低分样本补充进评测集"
+    ],
+    "data_update": [
+      "每轮 prompt 或策略知识库改动后跑一次回归评测",
+      "每周将新增 Badcase 聚类后写入评测集",
+      "每月清理过时策略和不再适用的业务规则"
+    ],
+    "badcase_loop": [
+      "低于 7 分的输出进入 badcase_pool",
+      "按策略泛化、渠道缺失、CTA 弱、受众规则缺失、品牌风险聚类",
+      "针对高频问题更新 prompt、策略知识库或输出字段约束",
+      "重新跑评测集并记录迭代前后指标变化"
+    ]
+  }
+}

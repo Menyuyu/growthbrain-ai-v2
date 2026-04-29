@@ -1,0 +1,5001 @@
+﻿customer_unique_id,customer_city,acquisition_channel
+C00001,Rio de Janeiro,paid_search
+C00002,Manaus,paid_search
+C00003,Salvador,referral
+C00004,Curitiba,paid_search
+C00005,Sao Paulo,referral
+C00006,Sao Paulo,organic
+C00007,Sao Paulo,direct
+C00008,Fortaleza,referral
+C00009,Curitiba,organic
+C00010,Salvador,paid_search
+C00011,Sao Paulo,organic
+C00012,Manaus,direct
+C00013,Recife,paid_search
+C00014,Sao Paulo,social_media
+C00015,Sao Paulo,organic
+C00016,Sao Paulo,organic
+C00017,Rio de Janeiro,organic
+C00018,Brasilia,paid_search
+C00019,Belo Horizonte,social_media
+C00020,Rio de Janeiro,referral
+C00021,Curitiba,social_media
+C00022,Sao Paulo,paid_search
+C00023,Rio de Janeiro,email
+C00024,Rio de Janeiro,direct
+C00025,Belo Horizonte,email
+C00026,Recife,paid_search
+C00027,Sao Paulo,organic
+C00028,Brasilia,organic
+C00029,Curitiba,direct
+C00030,Sao Paulo,organic
+C00031,Curitiba,paid_search
+C00032,Sao Paulo,paid_search
+C00033,Sao Paulo,social_media
+C00034,Manaus,social_media
+C00035,Manaus,organic
+C00036,Recife,paid_search
+C00037,Rio de Janeiro,social_media
+C00038,Sao Paulo,email
+C00039,Porto Alegre,direct
+C00040,Belo Horizonte,email
+C00041,Sao Paulo,direct
+C00042,Brasilia,social_media
+C00043,Sao Paulo,organic
+C00044,Fortaleza,social_media
+C00045,Rio de Janeiro,social_media
+C00046,Porto Alegre,social_media
+C00047,Rio de Janeiro,paid_search
+C00048,Brasilia,paid_search
+C00049,Brasilia,paid_search
+C00050,Sao Paulo,paid_search
+C00051,Manaus,organic
+C00052,Salvador,direct
+C00053,Manaus,organic
+C00054,Fortaleza,organic
+C00055,Curitiba,paid_search
+C00056,Fortaleza,social_media
+C00057,Sao Paulo,paid_search
+C00058,Sao Paulo,organic
+C00059,Sao Paulo,social_media
+C00060,Rio de Janeiro,paid_search
+C00061,Rio de Janeiro,email
+C00062,Rio de Janeiro,email
+C00063,Recife,paid_search
+C00064,Rio de Janeiro,paid_search
+C00065,Rio de Janeiro,direct
+C00066,Brasilia,organic
+C00067,Sao Paulo,paid_search
+C00068,Recife,paid_search
+C00069,Sao Paulo,email
+C00070,Manaus,organic
+C00071,Salvador,social_media
+C00072,Sao Paulo,direct
+C00073,Sao Paulo,paid_search
+C00074,Recife,organic
+C00075,Salvador,email
+C00076,Salvador,paid_search
+C00077,Salvador,social_media
+C00078,Sao Paulo,organic
+C00079,Rio de Janeiro,paid_search
+C00080,Sao Paulo,paid_search
+C00081,Fortaleza,organic
+C00082,Porto Alegre,organic
+C00083,Rio de Janeiro,referral
+C00084,Sao Paulo,organic
+C00085,Rio de Janeiro,organic
+C00086,Rio de Janeiro,paid_search
+C00087,Salvador,direct
+C00088,Porto Alegre,organic
+C00089,Fortaleza,social_media
+C00090,Belo Horizonte,organic
+C00091,Sao Paulo,organic
+C00092,Salvador,organic
+C00093,Salvador,referral
+C00094,Curitiba,organic
+C00095,Salvador,organic
+C00096,Brasilia,paid_search
+C00097,Brasilia,referral
+C00098,Belo Horizonte,organic
+C00099,Sao Paulo,paid_search
+C00100,Sao Paulo,organic
+C00101,Sao Paulo,paid_search
+C00102,Porto Alegre,social_media
+C00103,Rio de Janeiro,social_media
+C00104,Brasilia,paid_search
+C00105,Fortaleza,paid_search
+C00106,Rio de Janeiro,organic
+C00107,Belo Horizonte,paid_search
+C00108,Salvador,organic
+C00109,Sao Paulo,direct
+C00110,Sao Paulo,email
+C00111,Rio de Janeiro,email
+C00112,Sao Paulo,referral
+C00113,Fortaleza,social_media
+C00114,Recife,direct
+C00115,Porto Alegre,organic
+C00116,Fortaleza,social_media
+C00117,Recife,paid_search
+C00118,Sao Paulo,paid_search
+C00119,Fortaleza,direct
+C00120,Brasilia,organic
+C00121,Recife,paid_search
+C00122,Fortaleza,email
+C00123,Rio de Janeiro,organic
+C00124,Sao Paulo,paid_search
+C00125,Sao Paulo,referral
+C00126,Belo Horizonte,social_media
+C00127,Recife,paid_search
+C00128,Fortaleza,organic
+C00129,Sao Paulo,paid_search
+C00130,Brasilia,referral
+C00131,Belo Horizonte,social_media
+C00132,Sao Paulo,paid_search
+C00133,Sao Paulo,organic
+C00134,Rio de Janeiro,organic
+C00135,Manaus,email
+C00136,Rio de Janeiro,paid_search
+C00137,Brasilia,social_media
+C00138,Salvador,organic
+C00139,Rio de Janeiro,social_media
+C00140,Manaus,email
+C00141,Manaus,social_media
+C00142,Rio de Janeiro,organic
+C00143,Brasilia,social_media
+C00144,Rio de Janeiro,direct
+C00145,Rio de Janeiro,paid_search
+C00146,Sao Paulo,referral
+C00147,Curitiba,social_media
+C00148,Brasilia,referral
+C00149,Sao Paulo,social_media
+C00150,Rio de Janeiro,organic
+C00151,Fortaleza,paid_search
+C00152,Sao Paulo,organic
+C00153,Sao Paulo,referral
+C00154,Brasilia,direct
+C00155,Manaus,social_media
+C00156,Sao Paulo,paid_search
+C00157,Porto Alegre,organic
+C00158,Salvador,direct
+C00159,Sao Paulo,paid_search
+C00160,Salvador,organic
+C00161,Rio de Janeiro,social_media
+C00162,Porto Alegre,organic
+C00163,Porto Alegre,paid_search
+C00164,Brasilia,paid_search
+C00165,Sao Paulo,organic
+C00166,Recife,email
+C00167,Rio de Janeiro,organic
+C00168,Sao Paulo,organic
+C00169,Sao Paulo,organic
+C00170,Curitiba,direct
+C00171,Porto Alegre,paid_search
+C00172,Sao Paulo,social_media
+C00173,Brasilia,organic
+C00174,Sao Paulo,organic
+C00175,Porto Alegre,paid_search
+C00176,Sao Paulo,direct
+C00177,Salvador,referral
+C00178,Rio de Janeiro,organic
+C00179,Manaus,paid_search
+C00180,Sao Paulo,referral
+C00181,Rio de Janeiro,paid_search
+C00182,Sao Paulo,referral
+C00183,Fortaleza,organic
+C00184,Fortaleza,email
+C00185,Rio de Janeiro,direct
+C00186,Porto Alegre,email
+C00187,Recife,social_media
+C00188,Brasilia,paid_search
+C00189,Brasilia,email
+C00190,Sao Paulo,organic
+C00191,Sao Paulo,paid_search
+C00192,Fortaleza,direct
+C00193,Fortaleza,direct
+C00194,Porto Alegre,email
+C00195,Rio de Janeiro,organic
+C00196,Rio de Janeiro,direct
+C00197,Salvador,direct
+C00198,Fortaleza,organic
+C00199,Fortaleza,paid_search
+C00200,Recife,organic
+C00201,Porto Alegre,paid_search
+C00202,Sao Paulo,email
+C00203,Sao Paulo,social_media
+C00204,Fortaleza,direct
+C00205,Curitiba,email
+C00206,Sao Paulo,paid_search
+C00207,Sao Paulo,direct
+C00208,Porto Alegre,paid_search
+C00209,Sao Paulo,referral
+C00210,Sao Paulo,organic
+C00211,Brasilia,email
+C00212,Salvador,organic
+C00213,Porto Alegre,paid_search
+C00214,Sao Paulo,direct
+C00215,Salvador,paid_search
+C00216,Sao Paulo,social_media
+C00217,Rio de Janeiro,paid_search
+C00218,Salvador,direct
+C00219,Porto Alegre,organic
+C00220,Recife,organic
+C00221,Porto Alegre,organic
+C00222,Curitiba,paid_search
+C00223,Sao Paulo,organic
+C00224,Rio de Janeiro,paid_search
+C00225,Rio de Janeiro,paid_search
+C00226,Sao Paulo,organic
+C00227,Manaus,social_media
+C00228,Belo Horizonte,referral
+C00229,Fortaleza,organic
+C00230,Porto Alegre,social_media
+C00231,Recife,social_media
+C00232,Brasilia,paid_search
+C00233,Curitiba,direct
+C00234,Brasilia,paid_search
+C00235,Sao Paulo,paid_search
+C00236,Salvador,organic
+C00237,Rio de Janeiro,social_media
+C00238,Sao Paulo,social_media
+C00239,Porto Alegre,organic
+C00240,Sao Paulo,paid_search
+C00241,Manaus,email
+C00242,Manaus,paid_search
+C00243,Fortaleza,paid_search
+C00244,Rio de Janeiro,referral
+C00245,Sao Paulo,direct
+C00246,Fortaleza,social_media
+C00247,Belo Horizonte,direct
+C00248,Manaus,referral
+C00249,Manaus,paid_search
+C00250,Recife,paid_search
+C00251,Rio de Janeiro,paid_search
+C00252,Rio de Janeiro,email
+C00253,Recife,social_media
+C00254,Rio de Janeiro,organic
+C00255,Sao Paulo,referral
+C00256,Curitiba,paid_search
+C00257,Manaus,organic
+C00258,Salvador,paid_search
+C00259,Curitiba,paid_search
+C00260,Sao Paulo,referral
+C00261,Curitiba,organic
+C00262,Manaus,referral
+C00263,Sao Paulo,social_media
+C00264,Brasilia,organic
+C00265,Fortaleza,email
+C00266,Salvador,paid_search
+C00267,Salvador,organic
+C00268,Salvador,paid_search
+C00269,Rio de Janeiro,referral
+C00270,Rio de Janeiro,paid_search
+C00271,Recife,organic
+C00272,Recife,organic
+C00273,Fortaleza,organic
+C00274,Fortaleza,direct
+C00275,Brasilia,paid_search
+C00276,Brasilia,organic
+C00277,Recife,organic
+C00278,Porto Alegre,paid_search
+C00279,Salvador,email
+C00280,Recife,paid_search
+C00281,Fortaleza,email
+C00282,Rio de Janeiro,paid_search
+C00283,Rio de Janeiro,organic
+C00284,Sao Paulo,referral
+C00285,Curitiba,paid_search
+C00286,Sao Paulo,direct
+C00287,Belo Horizonte,email
+C00288,Brasilia,organic
+C00289,Rio de Janeiro,organic
+C00290,Curitiba,direct
+C00291,Sao Paulo,organic
+C00292,Sao Paulo,organic
+C00293,Recife,organic
+C00294,Rio de Janeiro,organic
+C00295,Sao Paulo,direct
+C00296,Brasilia,organic
+C00297,Salvador,paid_search
+C00298,Sao Paulo,social_media
+C00299,Porto Alegre,paid_search
+C00300,Sao Paulo,organic
+C00301,Sao Paulo,direct
+C00302,Brasilia,organic
+C00303,Brasilia,direct
+C00304,Porto Alegre,referral
+C00305,Salvador,paid_search
+C00306,Manaus,paid_search
+C00307,Brasilia,paid_search
+C00308,Rio de Janeiro,paid_search
+C00309,Recife,referral
+C00310,Rio de Janeiro,referral
+C00311,Belo Horizonte,paid_search
+C00312,Sao Paulo,social_media
+C00313,Sao Paulo,email
+C00314,Manaus,email
+C00315,Recife,paid_search
+C00316,Salvador,paid_search
+C00317,Belo Horizonte,organic
+C00318,Sao Paulo,email
+C00319,Sao Paulo,organic
+C00320,Rio de Janeiro,social_media
+C00321,Brasilia,organic
+C00322,Salvador,organic
+C00323,Porto Alegre,paid_search
+C00324,Rio de Janeiro,email
+C00325,Manaus,organic
+C00326,Salvador,social_media
+C00327,Brasilia,organic
+C00328,Curitiba,organic
+C00329,Belo Horizonte,paid_search
+C00330,Rio de Janeiro,paid_search
+C00331,Rio de Janeiro,organic
+C00332,Salvador,paid_search
+C00333,Sao Paulo,organic
+C00334,Sao Paulo,paid_search
+C00335,Sao Paulo,email
+C00336,Sao Paulo,email
+C00337,Recife,paid_search
+C00338,Salvador,social_media
+C00339,Belo Horizonte,referral
+C00340,Sao Paulo,organic
+C00341,Brasilia,direct
+C00342,Belo Horizonte,email
+C00343,Sao Paulo,organic
+C00344,Belo Horizonte,organic
+C00345,Belo Horizonte,email
+C00346,Curitiba,paid_search
+C00347,Porto Alegre,organic
+C00348,Sao Paulo,organic
+C00349,Rio de Janeiro,paid_search
+C00350,Porto Alegre,social_media
+C00351,Brasilia,direct
+C00352,Fortaleza,email
+C00353,Porto Alegre,organic
+C00354,Sao Paulo,paid_search
+C00355,Sao Paulo,paid_search
+C00356,Porto Alegre,paid_search
+C00357,Sao Paulo,organic
+C00358,Curitiba,email
+C00359,Manaus,referral
+C00360,Curitiba,paid_search
+C00361,Rio de Janeiro,social_media
+C00362,Porto Alegre,organic
+C00363,Belo Horizonte,paid_search
+C00364,Brasilia,social_media
+C00365,Manaus,paid_search
+C00366,Rio de Janeiro,email
+C00367,Manaus,social_media
+C00368,Fortaleza,paid_search
+C00369,Sao Paulo,direct
+C00370,Sao Paulo,organic
+C00371,Sao Paulo,paid_search
+C00372,Sao Paulo,paid_search
+C00373,Sao Paulo,paid_search
+C00374,Porto Alegre,direct
+C00375,Sao Paulo,paid_search
+C00376,Rio de Janeiro,direct
+C00377,Recife,social_media
+C00378,Sao Paulo,paid_search
+C00379,Recife,direct
+C00380,Rio de Janeiro,organic
+C00381,Sao Paulo,organic
+C00382,Salvador,paid_search
+C00383,Porto Alegre,organic
+C00384,Fortaleza,organic
+C00385,Salvador,social_media
+C00386,Recife,paid_search
+C00387,Rio de Janeiro,paid_search
+C00388,Sao Paulo,email
+C00389,Salvador,social_media
+C00390,Recife,referral
+C00391,Manaus,organic
+C00392,Belo Horizonte,social_media
+C00393,Rio de Janeiro,referral
+C00394,Salvador,social_media
+C00395,Rio de Janeiro,direct
+C00396,Fortaleza,paid_search
+C00397,Fortaleza,organic
+C00398,Belo Horizonte,paid_search
+C00399,Salvador,paid_search
+C00400,Salvador,referral
+C00401,Sao Paulo,organic
+C00402,Fortaleza,email
+C00403,Brasilia,email
+C00404,Recife,organic
+C00405,Rio de Janeiro,paid_search
+C00406,Fortaleza,referral
+C00407,Belo Horizonte,email
+C00408,Sao Paulo,paid_search
+C00409,Fortaleza,paid_search
+C00410,Sao Paulo,paid_search
+C00411,Rio de Janeiro,social_media
+C00412,Manaus,organic
+C00413,Manaus,direct
+C00414,Curitiba,organic
+C00415,Porto Alegre,organic
+C00416,Belo Horizonte,paid_search
+C00417,Rio de Janeiro,paid_search
+C00418,Rio de Janeiro,paid_search
+C00419,Porto Alegre,paid_search
+C00420,Salvador,paid_search
+C00421,Recife,organic
+C00422,Recife,paid_search
+C00423,Sao Paulo,email
+C00424,Brasilia,paid_search
+C00425,Sao Paulo,paid_search
+C00426,Brasilia,social_media
+C00427,Belo Horizonte,email
+C00428,Fortaleza,organic
+C00429,Rio de Janeiro,social_media
+C00430,Sao Paulo,direct
+C00431,Sao Paulo,social_media
+C00432,Salvador,organic
+C00433,Curitiba,social_media
+C00434,Sao Paulo,organic
+C00435,Sao Paulo,social_media
+C00436,Salvador,direct
+C00437,Sao Paulo,organic
+C00438,Recife,referral
+C00439,Salvador,organic
+C00440,Sao Paulo,referral
+C00441,Sao Paulo,paid_search
+C00442,Manaus,organic
+C00443,Rio de Janeiro,organic
+C00444,Rio de Janeiro,email
+C00445,Recife,organic
+C00446,Manaus,organic
+C00447,Manaus,paid_search
+C00448,Salvador,social_media
+C00449,Rio de Janeiro,paid_search
+C00450,Sao Paulo,organic
+C00451,Salvador,organic
+C00452,Curitiba,organic
+C00453,Belo Horizonte,organic
+C00454,Fortaleza,paid_search
+C00455,Sao Paulo,direct
+C00456,Brasilia,organic
+C00457,Sao Paulo,paid_search
+C00458,Belo Horizonte,paid_search
+C00459,Sao Paulo,email
+C00460,Sao Paulo,email
+C00461,Sao Paulo,direct
+C00462,Porto Alegre,organic
+C00463,Salvador,organic
+C00464,Curitiba,paid_search
+C00465,Manaus,organic
+C00466,Rio de Janeiro,paid_search
+C00467,Rio de Janeiro,direct
+C00468,Fortaleza,referral
+C00469,Sao Paulo,referral
+C00470,Manaus,paid_search
+C00471,Sao Paulo,social_media
+C00472,Manaus,paid_search
+C00473,Sao Paulo,organic
+C00474,Fortaleza,direct
+C00475,Brasilia,organic
+C00476,Manaus,paid_search
+C00477,Sao Paulo,paid_search
+C00478,Brasilia,social_media
+C00479,Manaus,direct
+C00480,Brasilia,paid_search
+C00481,Porto Alegre,direct
+C00482,Salvador,organic
+C00483,Belo Horizonte,paid_search
+C00484,Porto Alegre,direct
+C00485,Curitiba,social_media
+C00486,Fortaleza,email
+C00487,Sao Paulo,organic
+C00488,Rio de Janeiro,social_media
+C00489,Manaus,social_media
+C00490,Fortaleza,referral
+C00491,Belo Horizonte,organic
+C00492,Curitiba,direct
+C00493,Rio de Janeiro,social_media
+C00494,Sao Paulo,organic
+C00495,Belo Horizonte,paid_search
+C00496,Rio de Janeiro,paid_search
+C00497,Curitiba,social_media
+C00498,Sao Paulo,referral
+C00499,Manaus,social_media
+C00500,Manaus,social_media
+C00501,Salvador,paid_search
+C00502,Brasilia,organic
+C00503,Rio de Janeiro,organic
+C00504,Recife,paid_search
+C00505,Porto Alegre,paid_search
+C00506,Sao Paulo,organic
+C00507,Fortaleza,paid_search
+C00508,Recife,paid_search
+C00509,Manaus,organic
+C00510,Salvador,paid_search
+C00511,Curitiba,organic
+C00512,Belo Horizonte,email
+C00513,Fortaleza,referral
+C00514,Fortaleza,direct
+C00515,Sao Paulo,organic
+C00516,Sao Paulo,direct
+C00517,Rio de Janeiro,direct
+C00518,Recife,direct
+C00519,Manaus,organic
+C00520,Sao Paulo,social_media
+C00521,Curitiba,referral
+C00522,Rio de Janeiro,social_media
+C00523,Manaus,social_media
+C00524,Recife,paid_search
+C00525,Recife,paid_search
+C00526,Belo Horizonte,organic
+C00527,Belo Horizonte,social_media
+C00528,Rio de Janeiro,organic
+C00529,Sao Paulo,paid_search
+C00530,Fortaleza,organic
+C00531,Recife,paid_search
+C00532,Manaus,organic
+C00533,Manaus,social_media
+C00534,Brasilia,direct
+C00535,Salvador,organic
+C00536,Manaus,organic
+C00537,Recife,organic
+C00538,Rio de Janeiro,referral
+C00539,Belo Horizonte,paid_search
+C00540,Sao Paulo,paid_search
+C00541,Manaus,organic
+C00542,Curitiba,social_media
+C00543,Sao Paulo,referral
+C00544,Porto Alegre,referral
+C00545,Curitiba,social_media
+C00546,Rio de Janeiro,organic
+C00547,Sao Paulo,organic
+C00548,Porto Alegre,organic
+C00549,Brasilia,organic
+C00550,Salvador,organic
+C00551,Brasilia,organic
+C00552,Recife,paid_search
+C00553,Brasilia,email
+C00554,Curitiba,social_media
+C00555,Fortaleza,referral
+C00556,Belo Horizonte,direct
+C00557,Sao Paulo,organic
+C00558,Sao Paulo,direct
+C00559,Salvador,organic
+C00560,Curitiba,social_media
+C00561,Salvador,paid_search
+C00562,Sao Paulo,email
+C00563,Sao Paulo,organic
+C00564,Sao Paulo,organic
+C00565,Rio de Janeiro,email
+C00566,Curitiba,organic
+C00567,Belo Horizonte,social_media
+C00568,Belo Horizonte,direct
+C00569,Fortaleza,referral
+C00570,Rio de Janeiro,email
+C00571,Brasilia,email
+C00572,Recife,organic
+C00573,Belo Horizonte,referral
+C00574,Curitiba,social_media
+C00575,Fortaleza,social_media
+C00576,Manaus,organic
+C00577,Sao Paulo,social_media
+C00578,Fortaleza,email
+C00579,Brasilia,referral
+C00580,Rio de Janeiro,paid_search
+C00581,Belo Horizonte,organic
+C00582,Manaus,paid_search
+C00583,Brasilia,referral
+C00584,Rio de Janeiro,direct
+C00585,Porto Alegre,paid_search
+C00586,Sao Paulo,organic
+C00587,Sao Paulo,paid_search
+C00588,Sao Paulo,paid_search
+C00589,Sao Paulo,email
+C00590,Sao Paulo,social_media
+C00591,Sao Paulo,paid_search
+C00592,Porto Alegre,paid_search
+C00593,Sao Paulo,organic
+C00594,Rio de Janeiro,email
+C00595,Fortaleza,paid_search
+C00596,Belo Horizonte,paid_search
+C00597,Porto Alegre,paid_search
+C00598,Sao Paulo,social_media
+C00599,Sao Paulo,social_media
+C00600,Sao Paulo,direct
+C00601,Sao Paulo,organic
+C00602,Rio de Janeiro,paid_search
+C00603,Sao Paulo,organic
+C00604,Sao Paulo,social_media
+C00605,Sao Paulo,organic
+C00606,Belo Horizonte,social_media
+C00607,Sao Paulo,referral
+C00608,Rio de Janeiro,referral
+C00609,Brasilia,paid_search
+C00610,Salvador,paid_search
+C00611,Sao Paulo,organic
+C00612,Recife,social_media
+C00613,Porto Alegre,referral
+C00614,Sao Paulo,organic
+C00615,Fortaleza,paid_search
+C00616,Fortaleza,referral
+C00617,Sao Paulo,referral
+C00618,Rio de Janeiro,organic
+C00619,Recife,social_media
+C00620,Salvador,organic
+C00621,Sao Paulo,organic
+C00622,Sao Paulo,referral
+C00623,Rio de Janeiro,referral
+C00624,Brasilia,direct
+C00625,Curitiba,organic
+C00626,Rio de Janeiro,referral
+C00627,Belo Horizonte,paid_search
+C00628,Salvador,paid_search
+C00629,Sao Paulo,paid_search
+C00630,Rio de Janeiro,organic
+C00631,Salvador,direct
+C00632,Fortaleza,social_media
+C00633,Brasilia,organic
+C00634,Brasilia,organic
+C00635,Sao Paulo,organic
+C00636,Belo Horizonte,organic
+C00637,Brasilia,social_media
+C00638,Sao Paulo,referral
+C00639,Rio de Janeiro,organic
+C00640,Rio de Janeiro,organic
+C00641,Sao Paulo,social_media
+C00642,Rio de Janeiro,direct
+C00643,Sao Paulo,paid_search
+C00644,Rio de Janeiro,paid_search
+C00645,Sao Paulo,social_media
+C00646,Fortaleza,organic
+C00647,Curitiba,organic
+C00648,Porto Alegre,direct
+C00649,Recife,social_media
+C00650,Brasilia,social_media
+C00651,Sao Paulo,direct
+C00652,Brasilia,social_media
+C00653,Curitiba,organic
+C00654,Salvador,paid_search
+C00655,Belo Horizonte,organic
+C00656,Sao Paulo,organic
+C00657,Rio de Janeiro,social_media
+C00658,Rio de Janeiro,referral
+C00659,Porto Alegre,email
+C00660,Curitiba,social_media
+C00661,Rio de Janeiro,organic
+C00662,Manaus,organic
+C00663,Curitiba,direct
+C00664,Sao Paulo,social_media
+C00665,Sao Paulo,social_media
+C00666,Sao Paulo,direct
+C00667,Rio de Janeiro,direct
+C00668,Sao Paulo,referral
+C00669,Sao Paulo,organic
+C00670,Rio de Janeiro,direct
+C00671,Sao Paulo,referral
+C00672,Fortaleza,organic
+C00673,Sao Paulo,social_media
+C00674,Brasilia,paid_search
+C00675,Belo Horizonte,email
+C00676,Manaus,organic
+C00677,Sao Paulo,social_media
+C00678,Belo Horizonte,organic
+C00679,Manaus,direct
+C00680,Fortaleza,organic
+C00681,Recife,organic
+C00682,Rio de Janeiro,paid_search
+C00683,Sao Paulo,referral
+C00684,Porto Alegre,organic
+C00685,Fortaleza,organic
+C00686,Curitiba,direct
+C00687,Curitiba,paid_search
+C00688,Rio de Janeiro,referral
+C00689,Salvador,organic
+C00690,Sao Paulo,social_media
+C00691,Rio de Janeiro,organic
+C00692,Belo Horizonte,organic
+C00693,Brasilia,social_media
+C00694,Sao Paulo,social_media
+C00695,Sao Paulo,direct
+C00696,Curitiba,paid_search
+C00697,Rio de Janeiro,paid_search
+C00698,Curitiba,paid_search
+C00699,Sao Paulo,email
+C00700,Brasilia,organic
+C00701,Brasilia,organic
+C00702,Sao Paulo,paid_search
+C00703,Rio de Janeiro,social_media
+C00704,Sao Paulo,organic
+C00705,Sao Paulo,referral
+C00706,Manaus,organic
+C00707,Rio de Janeiro,referral
+C00708,Recife,organic
+C00709,Rio de Janeiro,social_media
+C00710,Porto Alegre,referral
+C00711,Salvador,organic
+C00712,Curitiba,email
+C00713,Belo Horizonte,paid_search
+C00714,Belo Horizonte,email
+C00715,Rio de Janeiro,social_media
+C00716,Fortaleza,paid_search
+C00717,Recife,organic
+C00718,Manaus,paid_search
+C00719,Sao Paulo,organic
+C00720,Salvador,organic
+C00721,Manaus,organic
+C00722,Sao Paulo,paid_search
+C00723,Sao Paulo,direct
+C00724,Salvador,organic
+C00725,Curitiba,organic
+C00726,Recife,social_media
+C00727,Sao Paulo,organic
+C00728,Recife,organic
+C00729,Sao Paulo,organic
+C00730,Sao Paulo,email
+C00731,Sao Paulo,referral
+C00732,Recife,paid_search
+C00733,Porto Alegre,social_media
+C00734,Brasilia,paid_search
+C00735,Rio de Janeiro,social_media
+C00736,Fortaleza,social_media
+C00737,Belo Horizonte,social_media
+C00738,Recife,organic
+C00739,Belo Horizonte,organic
+C00740,Rio de Janeiro,paid_search
+C00741,Belo Horizonte,referral
+C00742,Rio de Janeiro,social_media
+C00743,Salvador,referral
+C00744,Brasilia,email
+C00745,Sao Paulo,organic
+C00746,Fortaleza,social_media
+C00747,Rio de Janeiro,social_media
+C00748,Brasilia,email
+C00749,Fortaleza,email
+C00750,Porto Alegre,social_media
+C00751,Sao Paulo,organic
+C00752,Manaus,direct
+C00753,Porto Alegre,organic
+C00754,Rio de Janeiro,direct
+C00755,Sao Paulo,referral
+C00756,Recife,paid_search
+C00757,Curitiba,social_media
+C00758,Brasilia,paid_search
+C00759,Fortaleza,paid_search
+C00760,Recife,paid_search
+C00761,Sao Paulo,direct
+C00762,Rio de Janeiro,email
+C00763,Rio de Janeiro,email
+C00764,Salvador,organic
+C00765,Sao Paulo,referral
+C00766,Curitiba,direct
+C00767,Salvador,organic
+C00768,Fortaleza,organic
+C00769,Rio de Janeiro,organic
+C00770,Recife,referral
+C00771,Sao Paulo,social_media
+C00772,Recife,direct
+C00773,Sao Paulo,organic
+C00774,Belo Horizonte,direct
+C00775,Recife,organic
+C00776,Sao Paulo,paid_search
+C00777,Sao Paulo,social_media
+C00778,Salvador,organic
+C00779,Salvador,referral
+C00780,Porto Alegre,organic
+C00781,Salvador,social_media
+C00782,Brasilia,paid_search
+C00783,Rio de Janeiro,social_media
+C00784,Rio de Janeiro,organic
+C00785,Sao Paulo,organic
+C00786,Fortaleza,referral
+C00787,Curitiba,organic
+C00788,Belo Horizonte,direct
+C00789,Belo Horizonte,email
+C00790,Manaus,organic
+C00791,Sao Paulo,organic
+C00792,Curitiba,social_media
+C00793,Brasilia,email
+C00794,Curitiba,referral
+C00795,Sao Paulo,paid_search
+C00796,Fortaleza,direct
+C00797,Fortaleza,organic
+C00798,Curitiba,email
+C00799,Salvador,email
+C00800,Fortaleza,organic
+C00801,Salvador,organic
+C00802,Sao Paulo,organic
+C00803,Curitiba,organic
+C00804,Curitiba,direct
+C00805,Belo Horizonte,paid_search
+C00806,Salvador,organic
+C00807,Manaus,paid_search
+C00808,Fortaleza,email
+C00809,Belo Horizonte,social_media
+C00810,Sao Paulo,paid_search
+C00811,Manaus,organic
+C00812,Recife,email
+C00813,Sao Paulo,referral
+C00814,Fortaleza,organic
+C00815,Fortaleza,organic
+C00816,Brasilia,organic
+C00817,Curitiba,organic
+C00818,Belo Horizonte,social_media
+C00819,Sao Paulo,email
+C00820,Rio de Janeiro,paid_search
+C00821,Recife,referral
+C00822,Sao Paulo,paid_search
+C00823,Rio de Janeiro,direct
+C00824,Belo Horizonte,direct
+C00825,Brasilia,organic
+C00826,Fortaleza,paid_search
+C00827,Rio de Janeiro,social_media
+C00828,Rio de Janeiro,organic
+C00829,Salvador,paid_search
+C00830,Belo Horizonte,paid_search
+C00831,Sao Paulo,email
+C00832,Belo Horizonte,paid_search
+C00833,Sao Paulo,direct
+C00834,Sao Paulo,paid_search
+C00835,Brasilia,direct
+C00836,Belo Horizonte,social_media
+C00837,Fortaleza,referral
+C00838,Rio de Janeiro,paid_search
+C00839,Curitiba,social_media
+C00840,Porto Alegre,social_media
+C00841,Sao Paulo,paid_search
+C00842,Porto Alegre,organic
+C00843,Sao Paulo,organic
+C00844,Manaus,organic
+C00845,Sao Paulo,referral
+C00846,Belo Horizonte,organic
+C00847,Sao Paulo,organic
+C00848,Manaus,direct
+C00849,Brasilia,paid_search
+C00850,Curitiba,paid_search
+C00851,Sao Paulo,organic
+C00852,Salvador,email
+C00853,Sao Paulo,referral
+C00854,Fortaleza,referral
+C00855,Sao Paulo,paid_search
+C00856,Sao Paulo,direct
+C00857,Sao Paulo,organic
+C00858,Belo Horizonte,organic
+C00859,Curitiba,organic
+C00860,Sao Paulo,social_media
+C00861,Salvador,paid_search
+C00862,Belo Horizonte,paid_search
+C00863,Brasilia,organic
+C00864,Belo Horizonte,paid_search
+C00865,Belo Horizonte,direct
+C00866,Curitiba,paid_search
+C00867,Sao Paulo,direct
+C00868,Sao Paulo,organic
+C00869,Fortaleza,direct
+C00870,Manaus,social_media
+C00871,Rio de Janeiro,organic
+C00872,Rio de Janeiro,organic
+C00873,Porto Alegre,social_media
+C00874,Belo Horizonte,referral
+C00875,Sao Paulo,paid_search
+C00876,Sao Paulo,organic
+C00877,Salvador,referral
+C00878,Porto Alegre,social_media
+C00879,Sao Paulo,paid_search
+C00880,Sao Paulo,paid_search
+C00881,Sao Paulo,organic
+C00882,Porto Alegre,social_media
+C00883,Sao Paulo,paid_search
+C00884,Sao Paulo,email
+C00885,Recife,paid_search
+C00886,Sao Paulo,paid_search
+C00887,Porto Alegre,social_media
+C00888,Sao Paulo,referral
+C00889,Sao Paulo,direct
+C00890,Sao Paulo,paid_search
+C00891,Salvador,direct
+C00892,Fortaleza,social_media
+C00893,Recife,paid_search
+C00894,Belo Horizonte,organic
+C00895,Porto Alegre,paid_search
+C00896,Sao Paulo,organic
+C00897,Rio de Janeiro,referral
+C00898,Fortaleza,paid_search
+C00899,Sao Paulo,email
+C00900,Sao Paulo,paid_search
+C00901,Sao Paulo,social_media
+C00902,Sao Paulo,paid_search
+C00903,Sao Paulo,organic
+C00904,Curitiba,paid_search
+C00905,Belo Horizonte,organic
+C00906,Fortaleza,social_media
+C00907,Recife,paid_search
+C00908,Rio de Janeiro,direct
+C00909,Rio de Janeiro,organic
+C00910,Rio de Janeiro,organic
+C00911,Curitiba,paid_search
+C00912,Rio de Janeiro,email
+C00913,Porto Alegre,direct
+C00914,Belo Horizonte,paid_search
+C00915,Brasilia,paid_search
+C00916,Belo Horizonte,organic
+C00917,Rio de Janeiro,email
+C00918,Manaus,social_media
+C00919,Salvador,organic
+C00920,Sao Paulo,social_media
+C00921,Fortaleza,organic
+C00922,Brasilia,email
+C00923,Fortaleza,organic
+C00924,Recife,social_media
+C00925,Belo Horizonte,organic
+C00926,Sao Paulo,direct
+C00927,Rio de Janeiro,direct
+C00928,Brasilia,social_media
+C00929,Porto Alegre,social_media
+C00930,Rio de Janeiro,referral
+C00931,Sao Paulo,organic
+C00932,Recife,paid_search
+C00933,Manaus,organic
+C00934,Brasilia,email
+C00935,Sao Paulo,paid_search
+C00936,Rio de Janeiro,direct
+C00937,Sao Paulo,social_media
+C00938,Fortaleza,organic
+C00939,Sao Paulo,organic
+C00940,Curitiba,organic
+C00941,Rio de Janeiro,paid_search
+C00942,Brasilia,organic
+C00943,Porto Alegre,organic
+C00944,Recife,referral
+C00945,Sao Paulo,email
+C00946,Sao Paulo,paid_search
+C00947,Sao Paulo,paid_search
+C00948,Fortaleza,organic
+C00949,Fortaleza,social_media
+C00950,Curitiba,referral
+C00951,Curitiba,organic
+C00952,Porto Alegre,organic
+C00953,Sao Paulo,direct
+C00954,Fortaleza,social_media
+C00955,Belo Horizonte,organic
+C00956,Rio de Janeiro,social_media
+C00957,Brasilia,paid_search
+C00958,Sao Paulo,paid_search
+C00959,Sao Paulo,direct
+C00960,Salvador,direct
+C00961,Sao Paulo,paid_search
+C00962,Curitiba,email
+C00963,Rio de Janeiro,paid_search
+C00964,Belo Horizonte,direct
+C00965,Rio de Janeiro,paid_search
+C00966,Rio de Janeiro,referral
+C00967,Salvador,referral
+C00968,Rio de Janeiro,organic
+C00969,Curitiba,email
+C00970,Belo Horizonte,referral
+C00971,Porto Alegre,direct
+C00972,Manaus,organic
+C00973,Salvador,direct
+C00974,Sao Paulo,referral
+C00975,Sao Paulo,organic
+C00976,Rio de Janeiro,email
+C00977,Curitiba,organic
+C00978,Sao Paulo,organic
+C00979,Brasilia,paid_search
+C00980,Curitiba,social_media
+C00981,Rio de Janeiro,social_media
+C00982,Salvador,organic
+C00983,Sao Paulo,email
+C00984,Sao Paulo,organic
+C00985,Salvador,organic
+C00986,Brasilia,organic
+C00987,Porto Alegre,social_media
+C00988,Belo Horizonte,email
+C00989,Rio de Janeiro,social_media
+C00990,Recife,referral
+C00991,Recife,organic
+C00992,Salvador,paid_search
+C00993,Rio de Janeiro,paid_search
+C00994,Curitiba,paid_search
+C00995,Rio de Janeiro,organic
+C00996,Sao Paulo,social_media
+C00997,Fortaleza,paid_search
+C00998,Sao Paulo,direct
+C00999,Manaus,paid_search
+C01000,Belo Horizonte,organic
+C01001,Sao Paulo,social_media
+C01002,Brasilia,organic
+C01003,Fortaleza,referral
+C01004,Salvador,social_media
+C01005,Recife,organic
+C01006,Porto Alegre,email
+C01007,Salvador,paid_search
+C01008,Recife,organic
+C01009,Rio de Janeiro,social_media
+C01010,Brasilia,organic
+C01011,Sao Paulo,direct
+C01012,Manaus,direct
+C01013,Manaus,email
+C01014,Sao Paulo,paid_search
+C01015,Salvador,paid_search
+C01016,Fortaleza,direct
+C01017,Sao Paulo,organic
+C01018,Curitiba,paid_search
+C01019,Fortaleza,paid_search
+C01020,Sao Paulo,organic
+C01021,Salvador,paid_search
+C01022,Rio de Janeiro,referral
+C01023,Fortaleza,referral
+C01024,Manaus,organic
+C01025,Manaus,organic
+C01026,Belo Horizonte,organic
+C01027,Fortaleza,referral
+C01028,Recife,organic
+C01029,Rio de Janeiro,direct
+C01030,Recife,organic
+C01031,Sao Paulo,social_media
+C01032,Curitiba,paid_search
+C01033,Sao Paulo,direct
+C01034,Sao Paulo,organic
+C01035,Sao Paulo,social_media
+C01036,Salvador,organic
+C01037,Rio de Janeiro,direct
+C01038,Salvador,referral
+C01039,Sao Paulo,organic
+C01040,Rio de Janeiro,referral
+C01041,Brasilia,social_media
+C01042,Recife,organic
+C01043,Rio de Janeiro,paid_search
+C01044,Porto Alegre,organic
+C01045,Fortaleza,direct
+C01046,Curitiba,direct
+C01047,Sao Paulo,organic
+C01048,Sao Paulo,paid_search
+C01049,Fortaleza,direct
+C01050,Sao Paulo,email
+C01051,Fortaleza,paid_search
+C01052,Brasilia,email
+C01053,Manaus,paid_search
+C01054,Recife,paid_search
+C01055,Manaus,referral
+C01056,Rio de Janeiro,paid_search
+C01057,Salvador,paid_search
+C01058,Belo Horizonte,paid_search
+C01059,Brasilia,referral
+C01060,Porto Alegre,referral
+C01061,Fortaleza,paid_search
+C01062,Manaus,paid_search
+C01063,Salvador,paid_search
+C01064,Belo Horizonte,social_media
+C01065,Belo Horizonte,organic
+C01066,Salvador,direct
+C01067,Sao Paulo,paid_search
+C01068,Sao Paulo,paid_search
+C01069,Rio de Janeiro,organic
+C01070,Rio de Janeiro,organic
+C01071,Rio de Janeiro,email
+C01072,Sao Paulo,paid_search
+C01073,Sao Paulo,organic
+C01074,Sao Paulo,paid_search
+C01075,Manaus,paid_search
+C01076,Belo Horizonte,organic
+C01077,Rio de Janeiro,paid_search
+C01078,Porto Alegre,paid_search
+C01079,Sao Paulo,social_media
+C01080,Manaus,paid_search
+C01081,Recife,paid_search
+C01082,Sao Paulo,email
+C01083,Belo Horizonte,paid_search
+C01084,Fortaleza,organic
+C01085,Manaus,organic
+C01086,Belo Horizonte,paid_search
+C01087,Curitiba,direct
+C01088,Sao Paulo,organic
+C01089,Manaus,direct
+C01090,Sao Paulo,organic
+C01091,Manaus,paid_search
+C01092,Porto Alegre,direct
+C01093,Curitiba,paid_search
+C01094,Brasilia,social_media
+C01095,Sao Paulo,organic
+C01096,Sao Paulo,direct
+C01097,Sao Paulo,organic
+C01098,Sao Paulo,referral
+C01099,Recife,organic
+C01100,Rio de Janeiro,referral
+C01101,Sao Paulo,paid_search
+C01102,Manaus,direct
+C01103,Fortaleza,paid_search
+C01104,Fortaleza,referral
+C01105,Manaus,organic
+C01106,Sao Paulo,organic
+C01107,Belo Horizonte,paid_search
+C01108,Salvador,organic
+C01109,Salvador,organic
+C01110,Sao Paulo,email
+C01111,Recife,email
+C01112,Sao Paulo,paid_search
+C01113,Sao Paulo,email
+C01114,Brasilia,paid_search
+C01115,Curitiba,organic
+C01116,Curitiba,direct
+C01117,Sao Paulo,social_media
+C01118,Fortaleza,email
+C01119,Rio de Janeiro,organic
+C01120,Sao Paulo,social_media
+C01121,Fortaleza,organic
+C01122,Manaus,organic
+C01123,Fortaleza,organic
+C01124,Recife,email
+C01125,Porto Alegre,direct
+C01126,Brasilia,direct
+C01127,Sao Paulo,paid_search
+C01128,Belo Horizonte,paid_search
+C01129,Rio de Janeiro,organic
+C01130,Rio de Janeiro,organic
+C01131,Salvador,paid_search
+C01132,Brasilia,direct
+C01133,Sao Paulo,paid_search
+C01134,Sao Paulo,organic
+C01135,Porto Alegre,organic
+C01136,Sao Paulo,organic
+C01137,Recife,paid_search
+C01138,Brasilia,email
+C01139,Brasilia,social_media
+C01140,Curitiba,direct
+C01141,Recife,paid_search
+C01142,Rio de Janeiro,paid_search
+C01143,Porto Alegre,organic
+C01144,Curitiba,referral
+C01145,Rio de Janeiro,direct
+C01146,Fortaleza,organic
+C01147,Recife,paid_search
+C01148,Porto Alegre,paid_search
+C01149,Recife,social_media
+C01150,Fortaleza,email
+C01151,Salvador,social_media
+C01152,Recife,paid_search
+C01153,Salvador,organic
+C01154,Porto Alegre,organic
+C01155,Curitiba,organic
+C01156,Salvador,organic
+C01157,Sao Paulo,direct
+C01158,Fortaleza,direct
+C01159,Fortaleza,organic
+C01160,Sao Paulo,referral
+C01161,Recife,organic
+C01162,Sao Paulo,paid_search
+C01163,Rio de Janeiro,organic
+C01164,Salvador,paid_search
+C01165,Sao Paulo,organic
+C01166,Recife,paid_search
+C01167,Recife,paid_search
+C01168,Brasilia,email
+C01169,Sao Paulo,organic
+C01170,Rio de Janeiro,organic
+C01171,Curitiba,organic
+C01172,Manaus,social_media
+C01173,Porto Alegre,organic
+C01174,Rio de Janeiro,referral
+C01175,Porto Alegre,paid_search
+C01176,Brasilia,paid_search
+C01177,Recife,social_media
+C01178,Sao Paulo,organic
+C01179,Salvador,organic
+C01180,Brasilia,paid_search
+C01181,Manaus,social_media
+C01182,Rio de Janeiro,organic
+C01183,Porto Alegre,organic
+C01184,Fortaleza,email
+C01185,Sao Paulo,organic
+C01186,Manaus,direct
+C01187,Porto Alegre,direct
+C01188,Sao Paulo,organic
+C01189,Rio de Janeiro,organic
+C01190,Salvador,organic
+C01191,Sao Paulo,social_media
+C01192,Curitiba,social_media
+C01193,Rio de Janeiro,direct
+C01194,Curitiba,email
+C01195,Sao Paulo,social_media
+C01196,Fortaleza,organic
+C01197,Manaus,organic
+C01198,Manaus,referral
+C01199,Salvador,organic
+C01200,Sao Paulo,organic
+C01201,Salvador,direct
+C01202,Sao Paulo,paid_search
+C01203,Sao Paulo,email
+C01204,Rio de Janeiro,social_media
+C01205,Brasilia,organic
+C01206,Salvador,email
+C01207,Porto Alegre,organic
+C01208,Belo Horizonte,paid_search
+C01209,Rio de Janeiro,paid_search
+C01210,Manaus,organic
+C01211,Belo Horizonte,paid_search
+C01212,Belo Horizonte,organic
+C01213,Sao Paulo,paid_search
+C01214,Recife,paid_search
+C01215,Salvador,direct
+C01216,Sao Paulo,direct
+C01217,Sao Paulo,organic
+C01218,Porto Alegre,paid_search
+C01219,Porto Alegre,paid_search
+C01220,Rio de Janeiro,organic
+C01221,Manaus,direct
+C01222,Sao Paulo,direct
+C01223,Belo Horizonte,organic
+C01224,Manaus,paid_search
+C01225,Belo Horizonte,organic
+C01226,Porto Alegre,social_media
+C01227,Belo Horizonte,organic
+C01228,Rio de Janeiro,email
+C01229,Manaus,direct
+C01230,Belo Horizonte,paid_search
+C01231,Fortaleza,social_media
+C01232,Sao Paulo,referral
+C01233,Sao Paulo,social_media
+C01234,Sao Paulo,organic
+C01235,Porto Alegre,paid_search
+C01236,Rio de Janeiro,referral
+C01237,Fortaleza,social_media
+C01238,Belo Horizonte,social_media
+C01239,Manaus,referral
+C01240,Sao Paulo,referral
+C01241,Fortaleza,referral
+C01242,Salvador,organic
+C01243,Salvador,paid_search
+C01244,Recife,direct
+C01245,Salvador,direct
+C01246,Porto Alegre,social_media
+C01247,Sao Paulo,organic
+C01248,Sao Paulo,direct
+C01249,Fortaleza,direct
+C01250,Curitiba,organic
+C01251,Recife,paid_search
+C01252,Brasilia,organic
+C01253,Sao Paulo,paid_search
+C01254,Sao Paulo,organic
+C01255,Porto Alegre,paid_search
+C01256,Belo Horizonte,paid_search
+C01257,Sao Paulo,social_media
+C01258,Brasilia,social_media
+C01259,Sao Paulo,referral
+C01260,Curitiba,organic
+C01261,Rio de Janeiro,organic
+C01262,Recife,referral
+C01263,Rio de Janeiro,organic
+C01264,Belo Horizonte,email
+C01265,Sao Paulo,referral
+C01266,Sao Paulo,paid_search
+C01267,Belo Horizonte,email
+C01268,Brasilia,organic
+C01269,Curitiba,paid_search
+C01270,Rio de Janeiro,social_media
+C01271,Salvador,paid_search
+C01272,Fortaleza,email
+C01273,Recife,organic
+C01274,Sao Paulo,paid_search
+C01275,Brasilia,social_media
+C01276,Sao Paulo,social_media
+C01277,Sao Paulo,organic
+C01278,Manaus,paid_search
+C01279,Sao Paulo,referral
+C01280,Brasilia,organic
+C01281,Curitiba,referral
+C01282,Salvador,social_media
+C01283,Curitiba,direct
+C01284,Sao Paulo,direct
+C01285,Rio de Janeiro,organic
+C01286,Brasilia,social_media
+C01287,Sao Paulo,referral
+C01288,Rio de Janeiro,paid_search
+C01289,Sao Paulo,email
+C01290,Sao Paulo,paid_search
+C01291,Belo Horizonte,organic
+C01292,Sao Paulo,paid_search
+C01293,Curitiba,email
+C01294,Salvador,paid_search
+C01295,Recife,referral
+C01296,Sao Paulo,referral
+C01297,Sao Paulo,paid_search
+C01298,Sao Paulo,organic
+C01299,Porto Alegre,direct
+C01300,Salvador,paid_search
+C01301,Sao Paulo,direct
+C01302,Manaus,paid_search
+C01303,Sao Paulo,paid_search
+C01304,Brasilia,direct
+C01305,Salvador,paid_search
+C01306,Fortaleza,paid_search
+C01307,Salvador,paid_search
+C01308,Recife,paid_search
+C01309,Rio de Janeiro,paid_search
+C01310,Recife,direct
+C01311,Sao Paulo,paid_search
+C01312,Fortaleza,paid_search
+C01313,Brasilia,social_media
+C01314,Recife,organic
+C01315,Belo Horizonte,organic
+C01316,Porto Alegre,email
+C01317,Brasilia,direct
+C01318,Salvador,social_media
+C01319,Sao Paulo,social_media
+C01320,Sao Paulo,organic
+C01321,Rio de Janeiro,social_media
+C01322,Sao Paulo,paid_search
+C01323,Fortaleza,paid_search
+C01324,Sao Paulo,paid_search
+C01325,Manaus,organic
+C01326,Rio de Janeiro,organic
+C01327,Sao Paulo,email
+C01328,Recife,paid_search
+C01329,Porto Alegre,paid_search
+C01330,Brasilia,organic
+C01331,Brasilia,organic
+C01332,Salvador,direct
+C01333,Sao Paulo,paid_search
+C01334,Manaus,paid_search
+C01335,Manaus,organic
+C01336,Porto Alegre,direct
+C01337,Sao Paulo,organic
+C01338,Porto Alegre,organic
+C01339,Sao Paulo,paid_search
+C01340,Sao Paulo,organic
+C01341,Rio de Janeiro,organic
+C01342,Belo Horizonte,social_media
+C01343,Fortaleza,social_media
+C01344,Salvador,referral
+C01345,Salvador,paid_search
+C01346,Belo Horizonte,organic
+C01347,Rio de Janeiro,organic
+C01348,Rio de Janeiro,email
+C01349,Manaus,social_media
+C01350,Sao Paulo,direct
+C01351,Fortaleza,organic
+C01352,Curitiba,paid_search
+C01353,Belo Horizonte,organic
+C01354,Salvador,social_media
+C01355,Brasilia,email
+C01356,Fortaleza,email
+C01357,Fortaleza,paid_search
+C01358,Belo Horizonte,paid_search
+C01359,Rio de Janeiro,email
+C01360,Curitiba,social_media
+C01361,Fortaleza,organic
+C01362,Sao Paulo,paid_search
+C01363,Porto Alegre,organic
+C01364,Porto Alegre,paid_search
+C01365,Salvador,paid_search
+C01366,Sao Paulo,social_media
+C01367,Salvador,paid_search
+C01368,Fortaleza,organic
+C01369,Sao Paulo,paid_search
+C01370,Sao Paulo,referral
+C01371,Manaus,social_media
+C01372,Sao Paulo,paid_search
+C01373,Recife,email
+C01374,Brasilia,referral
+C01375,Rio de Janeiro,organic
+C01376,Fortaleza,organic
+C01377,Belo Horizonte,direct
+C01378,Brasilia,referral
+C01379,Rio de Janeiro,email
+C01380,Curitiba,referral
+C01381,Sao Paulo,social_media
+C01382,Belo Horizonte,paid_search
+C01383,Manaus,organic
+C01384,Rio de Janeiro,organic
+C01385,Porto Alegre,paid_search
+C01386,Rio de Janeiro,social_media
+C01387,Salvador,social_media
+C01388,Sao Paulo,direct
+C01389,Manaus,organic
+C01390,Belo Horizonte,social_media
+C01391,Sao Paulo,organic
+C01392,Sao Paulo,paid_search
+C01393,Sao Paulo,direct
+C01394,Brasilia,social_media
+C01395,Rio de Janeiro,email
+C01396,Recife,organic
+C01397,Belo Horizonte,paid_search
+C01398,Rio de Janeiro,paid_search
+C01399,Curitiba,paid_search
+C01400,Salvador,referral
+C01401,Sao Paulo,social_media
+C01402,Sao Paulo,referral
+C01403,Sao Paulo,organic
+C01404,Salvador,referral
+C01405,Porto Alegre,organic
+C01406,Belo Horizonte,referral
+C01407,Recife,paid_search
+C01408,Recife,paid_search
+C01409,Curitiba,paid_search
+C01410,Fortaleza,email
+C01411,Sao Paulo,organic
+C01412,Sao Paulo,paid_search
+C01413,Rio de Janeiro,referral
+C01414,Sao Paulo,paid_search
+C01415,Brasilia,organic
+C01416,Manaus,paid_search
+C01417,Sao Paulo,paid_search
+C01418,Sao Paulo,referral
+C01419,Belo Horizonte,direct
+C01420,Manaus,paid_search
+C01421,Rio de Janeiro,email
+C01422,Brasilia,paid_search
+C01423,Sao Paulo,organic
+C01424,Sao Paulo,organic
+C01425,Manaus,paid_search
+C01426,Manaus,organic
+C01427,Sao Paulo,email
+C01428,Manaus,direct
+C01429,Porto Alegre,organic
+C01430,Fortaleza,social_media
+C01431,Belo Horizonte,direct
+C01432,Brasilia,email
+C01433,Brasilia,referral
+C01434,Porto Alegre,paid_search
+C01435,Sao Paulo,direct
+C01436,Sao Paulo,social_media
+C01437,Rio de Janeiro,social_media
+C01438,Salvador,organic
+C01439,Sao Paulo,organic
+C01440,Porto Alegre,paid_search
+C01441,Manaus,organic
+C01442,Sao Paulo,organic
+C01443,Porto Alegre,direct
+C01444,Belo Horizonte,organic
+C01445,Fortaleza,social_media
+C01446,Sao Paulo,paid_search
+C01447,Salvador,email
+C01448,Recife,paid_search
+C01449,Manaus,organic
+C01450,Porto Alegre,social_media
+C01451,Brasilia,referral
+C01452,Curitiba,email
+C01453,Fortaleza,paid_search
+C01454,Curitiba,paid_search
+C01455,Sao Paulo,referral
+C01456,Fortaleza,organic
+C01457,Salvador,social_media
+C01458,Porto Alegre,paid_search
+C01459,Sao Paulo,organic
+C01460,Porto Alegre,paid_search
+C01461,Belo Horizonte,organic
+C01462,Porto Alegre,social_media
+C01463,Sao Paulo,email
+C01464,Porto Alegre,organic
+C01465,Manaus,direct
+C01466,Sao Paulo,organic
+C01467,Manaus,paid_search
+C01468,Belo Horizonte,organic
+C01469,Fortaleza,email
+C01470,Recife,direct
+C01471,Curitiba,social_media
+C01472,Salvador,referral
+C01473,Fortaleza,social_media
+C01474,Belo Horizonte,email
+C01475,Rio de Janeiro,direct
+C01476,Porto Alegre,email
+C01477,Recife,paid_search
+C01478,Salvador,organic
+C01479,Recife,paid_search
+C01480,Belo Horizonte,organic
+C01481,Recife,social_media
+C01482,Sao Paulo,paid_search
+C01483,Brasilia,social_media
+C01484,Sao Paulo,organic
+C01485,Rio de Janeiro,organic
+C01486,Rio de Janeiro,paid_search
+C01487,Belo Horizonte,email
+C01488,Salvador,paid_search
+C01489,Rio de Janeiro,paid_search
+C01490,Belo Horizonte,direct
+C01491,Sao Paulo,social_media
+C01492,Rio de Janeiro,organic
+C01493,Sao Paulo,paid_search
+C01494,Sao Paulo,organic
+C01495,Curitiba,email
+C01496,Porto Alegre,organic
+C01497,Curitiba,paid_search
+C01498,Belo Horizonte,organic
+C01499,Rio de Janeiro,organic
+C01500,Fortaleza,direct
+C01501,Brasilia,organic
+C01502,Brasilia,organic
+C01503,Sao Paulo,paid_search
+C01504,Rio de Janeiro,organic
+C01505,Rio de Janeiro,organic
+C01506,Belo Horizonte,direct
+C01507,Curitiba,direct
+C01508,Brasilia,referral
+C01509,Curitiba,referral
+C01510,Salvador,social_media
+C01511,Recife,organic
+C01512,Salvador,direct
+C01513,Manaus,referral
+C01514,Sao Paulo,direct
+C01515,Sao Paulo,paid_search
+C01516,Sao Paulo,organic
+C01517,Porto Alegre,referral
+C01518,Fortaleza,direct
+C01519,Sao Paulo,email
+C01520,Fortaleza,organic
+C01521,Sao Paulo,organic
+C01522,Manaus,organic
+C01523,Rio de Janeiro,direct
+C01524,Sao Paulo,organic
+C01525,Brasilia,organic
+C01526,Rio de Janeiro,email
+C01527,Rio de Janeiro,organic
+C01528,Rio de Janeiro,referral
+C01529,Recife,paid_search
+C01530,Brasilia,referral
+C01531,Rio de Janeiro,social_media
+C01532,Curitiba,referral
+C01533,Salvador,email
+C01534,Rio de Janeiro,organic
+C01535,Belo Horizonte,organic
+C01536,Sao Paulo,organic
+C01537,Sao Paulo,social_media
+C01538,Porto Alegre,referral
+C01539,Sao Paulo,paid_search
+C01540,Brasilia,social_media
+C01541,Salvador,organic
+C01542,Sao Paulo,direct
+C01543,Curitiba,email
+C01544,Rio de Janeiro,organic
+C01545,Manaus,paid_search
+C01546,Brasilia,organic
+C01547,Recife,social_media
+C01548,Brasilia,paid_search
+C01549,Sao Paulo,organic
+C01550,Porto Alegre,paid_search
+C01551,Manaus,paid_search
+C01552,Curitiba,paid_search
+C01553,Recife,social_media
+C01554,Fortaleza,organic
+C01555,Sao Paulo,direct
+C01556,Sao Paulo,direct
+C01557,Curitiba,paid_search
+C01558,Belo Horizonte,organic
+C01559,Recife,direct
+C01560,Fortaleza,email
+C01561,Rio de Janeiro,organic
+C01562,Sao Paulo,paid_search
+C01563,Recife,organic
+C01564,Rio de Janeiro,social_media
+C01565,Recife,organic
+C01566,Belo Horizonte,paid_search
+C01567,Porto Alegre,social_media
+C01568,Sao Paulo,social_media
+C01569,Porto Alegre,paid_search
+C01570,Belo Horizonte,paid_search
+C01571,Curitiba,social_media
+C01572,Sao Paulo,organic
+C01573,Salvador,organic
+C01574,Fortaleza,referral
+C01575,Sao Paulo,organic
+C01576,Sao Paulo,direct
+C01577,Sao Paulo,email
+C01578,Porto Alegre,organic
+C01579,Curitiba,paid_search
+C01580,Brasilia,social_media
+C01581,Sao Paulo,referral
+C01582,Belo Horizonte,email
+C01583,Curitiba,direct
+C01584,Brasilia,organic
+C01585,Manaus,social_media
+C01586,Sao Paulo,paid_search
+C01587,Salvador,paid_search
+C01588,Belo Horizonte,organic
+C01589,Belo Horizonte,organic
+C01590,Salvador,direct
+C01591,Salvador,paid_search
+C01592,Manaus,paid_search
+C01593,Sao Paulo,paid_search
+C01594,Sao Paulo,referral
+C01595,Salvador,direct
+C01596,Curitiba,organic
+C01597,Rio de Janeiro,organic
+C01598,Sao Paulo,organic
+C01599,Sao Paulo,email
+C01600,Fortaleza,social_media
+C01601,Sao Paulo,paid_search
+C01602,Rio de Janeiro,social_media
+C01603,Sao Paulo,paid_search
+C01604,Rio de Janeiro,direct
+C01605,Sao Paulo,paid_search
+C01606,Brasilia,organic
+C01607,Sao Paulo,organic
+C01608,Recife,paid_search
+C01609,Sao Paulo,email
+C01610,Brasilia,paid_search
+C01611,Fortaleza,referral
+C01612,Porto Alegre,direct
+C01613,Brasilia,organic
+C01614,Rio de Janeiro,organic
+C01615,Rio de Janeiro,organic
+C01616,Porto Alegre,direct
+C01617,Manaus,organic
+C01618,Porto Alegre,paid_search
+C01619,Curitiba,paid_search
+C01620,Salvador,direct
+C01621,Belo Horizonte,organic
+C01622,Sao Paulo,paid_search
+C01623,Curitiba,paid_search
+C01624,Manaus,paid_search
+C01625,Sao Paulo,direct
+C01626,Salvador,organic
+C01627,Sao Paulo,direct
+C01628,Brasilia,social_media
+C01629,Sao Paulo,social_media
+C01630,Belo Horizonte,social_media
+C01631,Salvador,paid_search
+C01632,Rio de Janeiro,organic
+C01633,Porto Alegre,social_media
+C01634,Recife,paid_search
+C01635,Fortaleza,social_media
+C01636,Sao Paulo,paid_search
+C01637,Belo Horizonte,referral
+C01638,Sao Paulo,social_media
+C01639,Manaus,organic
+C01640,Fortaleza,paid_search
+C01641,Brasilia,direct
+C01642,Recife,direct
+C01643,Brasilia,paid_search
+C01644,Porto Alegre,referral
+C01645,Sao Paulo,organic
+C01646,Salvador,paid_search
+C01647,Sao Paulo,referral
+C01648,Recife,referral
+C01649,Recife,social_media
+C01650,Salvador,referral
+C01651,Sao Paulo,organic
+C01652,Rio de Janeiro,referral
+C01653,Rio de Janeiro,paid_search
+C01654,Rio de Janeiro,organic
+C01655,Sao Paulo,organic
+C01656,Manaus,paid_search
+C01657,Brasilia,organic
+C01658,Rio de Janeiro,paid_search
+C01659,Belo Horizonte,organic
+C01660,Belo Horizonte,organic
+C01661,Curitiba,social_media
+C01662,Brasilia,paid_search
+C01663,Fortaleza,paid_search
+C01664,Brasilia,direct
+C01665,Manaus,referral
+C01666,Recife,direct
+C01667,Sao Paulo,paid_search
+C01668,Fortaleza,direct
+C01669,Sao Paulo,organic
+C01670,Recife,organic
+C01671,Rio de Janeiro,paid_search
+C01672,Fortaleza,direct
+C01673,Fortaleza,organic
+C01674,Recife,organic
+C01675,Recife,organic
+C01676,Rio de Janeiro,referral
+C01677,Sao Paulo,social_media
+C01678,Belo Horizonte,organic
+C01679,Sao Paulo,social_media
+C01680,Salvador,paid_search
+C01681,Rio de Janeiro,social_media
+C01682,Manaus,organic
+C01683,Porto Alegre,referral
+C01684,Recife,paid_search
+C01685,Sao Paulo,social_media
+C01686,Fortaleza,organic
+C01687,Fortaleza,paid_search
+C01688,Brasilia,paid_search
+C01689,Curitiba,paid_search
+C01690,Salvador,organic
+C01691,Sao Paulo,direct
+C01692,Brasilia,organic
+C01693,Belo Horizonte,social_media
+C01694,Sao Paulo,direct
+C01695,Rio de Janeiro,social_media
+C01696,Sao Paulo,direct
+C01697,Sao Paulo,social_media
+C01698,Sao Paulo,paid_search
+C01699,Manaus,direct
+C01700,Brasilia,organic
+C01701,Manaus,social_media
+C01702,Belo Horizonte,direct
+C01703,Rio de Janeiro,paid_search
+C01704,Brasilia,paid_search
+C01705,Belo Horizonte,paid_search
+C01706,Sao Paulo,direct
+C01707,Porto Alegre,email
+C01708,Sao Paulo,paid_search
+C01709,Curitiba,social_media
+C01710,Porto Alegre,referral
+C01711,Sao Paulo,organic
+C01712,Sao Paulo,organic
+C01713,Recife,direct
+C01714,Belo Horizonte,referral
+C01715,Sao Paulo,referral
+C01716,Manaus,paid_search
+C01717,Sao Paulo,organic
+C01718,Salvador,paid_search
+C01719,Manaus,organic
+C01720,Sao Paulo,organic
+C01721,Sao Paulo,direct
+C01722,Sao Paulo,organic
+C01723,Rio de Janeiro,referral
+C01724,Sao Paulo,paid_search
+C01725,Salvador,social_media
+C01726,Sao Paulo,organic
+C01727,Brasilia,paid_search
+C01728,Manaus,organic
+C01729,Recife,email
+C01730,Curitiba,direct
+C01731,Rio de Janeiro,paid_search
+C01732,Porto Alegre,organic
+C01733,Brasilia,email
+C01734,Belo Horizonte,paid_search
+C01735,Sao Paulo,organic
+C01736,Fortaleza,social_media
+C01737,Belo Horizonte,email
+C01738,Sao Paulo,organic
+C01739,Rio de Janeiro,organic
+C01740,Belo Horizonte,email
+C01741,Recife,organic
+C01742,Salvador,organic
+C01743,Salvador,social_media
+C01744,Sao Paulo,referral
+C01745,Belo Horizonte,paid_search
+C01746,Brasilia,email
+C01747,Sao Paulo,social_media
+C01748,Rio de Janeiro,organic
+C01749,Salvador,email
+C01750,Sao Paulo,paid_search
+C01751,Brasilia,organic
+C01752,Sao Paulo,social_media
+C01753,Sao Paulo,paid_search
+C01754,Sao Paulo,organic
+C01755,Manaus,organic
+C01756,Recife,paid_search
+C01757,Manaus,referral
+C01758,Brasilia,social_media
+C01759,Sao Paulo,email
+C01760,Brasilia,organic
+C01761,Belo Horizonte,organic
+C01762,Recife,organic
+C01763,Sao Paulo,organic
+C01764,Brasilia,organic
+C01765,Sao Paulo,direct
+C01766,Rio de Janeiro,referral
+C01767,Salvador,email
+C01768,Belo Horizonte,organic
+C01769,Rio de Janeiro,referral
+C01770,Belo Horizonte,paid_search
+C01771,Belo Horizonte,organic
+C01772,Recife,referral
+C01773,Fortaleza,social_media
+C01774,Manaus,organic
+C01775,Recife,paid_search
+C01776,Rio de Janeiro,organic
+C01777,Porto Alegre,direct
+C01778,Belo Horizonte,paid_search
+C01779,Rio de Janeiro,email
+C01780,Recife,organic
+C01781,Sao Paulo,paid_search
+C01782,Fortaleza,paid_search
+C01783,Belo Horizonte,paid_search
+C01784,Porto Alegre,paid_search
+C01785,Porto Alegre,direct
+C01786,Fortaleza,referral
+C01787,Porto Alegre,email
+C01788,Curitiba,direct
+C01789,Sao Paulo,referral
+C01790,Brasilia,social_media
+C01791,Sao Paulo,referral
+C01792,Salvador,paid_search
+C01793,Brasilia,paid_search
+C01794,Porto Alegre,paid_search
+C01795,Sao Paulo,paid_search
+C01796,Sao Paulo,organic
+C01797,Salvador,email
+C01798,Sao Paulo,paid_search
+C01799,Sao Paulo,organic
+C01800,Sao Paulo,paid_search
+C01801,Manaus,organic
+C01802,Salvador,organic
+C01803,Rio de Janeiro,organic
+C01804,Rio de Janeiro,paid_search
+C01805,Rio de Janeiro,paid_search
+C01806,Salvador,direct
+C01807,Porto Alegre,direct
+C01808,Sao Paulo,paid_search
+C01809,Sao Paulo,paid_search
+C01810,Sao Paulo,paid_search
+C01811,Porto Alegre,direct
+C01812,Salvador,organic
+C01813,Rio de Janeiro,organic
+C01814,Sao Paulo,direct
+C01815,Sao Paulo,paid_search
+C01816,Manaus,organic
+C01817,Rio de Janeiro,organic
+C01818,Salvador,email
+C01819,Porto Alegre,referral
+C01820,Rio de Janeiro,direct
+C01821,Sao Paulo,paid_search
+C01822,Sao Paulo,paid_search
+C01823,Curitiba,email
+C01824,Salvador,email
+C01825,Porto Alegre,organic
+C01826,Brasilia,direct
+C01827,Sao Paulo,organic
+C01828,Manaus,organic
+C01829,Recife,social_media
+C01830,Rio de Janeiro,paid_search
+C01831,Manaus,email
+C01832,Curitiba,organic
+C01833,Curitiba,paid_search
+C01834,Salvador,referral
+C01835,Recife,referral
+C01836,Porto Alegre,organic
+C01837,Sao Paulo,paid_search
+C01838,Rio de Janeiro,social_media
+C01839,Fortaleza,organic
+C01840,Sao Paulo,email
+C01841,Rio de Janeiro,referral
+C01842,Belo Horizonte,organic
+C01843,Belo Horizonte,organic
+C01844,Curitiba,organic
+C01845,Manaus,referral
+C01846,Sao Paulo,organic
+C01847,Sao Paulo,paid_search
+C01848,Sao Paulo,paid_search
+C01849,Fortaleza,social_media
+C01850,Porto Alegre,organic
+C01851,Rio de Janeiro,organic
+C01852,Recife,email
+C01853,Fortaleza,referral
+C01854,Recife,direct
+C01855,Fortaleza,organic
+C01856,Rio de Janeiro,paid_search
+C01857,Salvador,social_media
+C01858,Belo Horizonte,organic
+C01859,Recife,referral
+C01860,Salvador,social_media
+C01861,Salvador,organic
+C01862,Porto Alegre,referral
+C01863,Sao Paulo,email
+C01864,Brasilia,organic
+C01865,Manaus,paid_search
+C01866,Manaus,paid_search
+C01867,Sao Paulo,paid_search
+C01868,Sao Paulo,organic
+C01869,Sao Paulo,social_media
+C01870,Salvador,email
+C01871,Recife,paid_search
+C01872,Sao Paulo,organic
+C01873,Brasilia,social_media
+C01874,Recife,paid_search
+C01875,Salvador,referral
+C01876,Brasilia,paid_search
+C01877,Curitiba,organic
+C01878,Brasilia,organic
+C01879,Rio de Janeiro,direct
+C01880,Curitiba,organic
+C01881,Porto Alegre,direct
+C01882,Fortaleza,organic
+C01883,Porto Alegre,paid_search
+C01884,Salvador,paid_search
+C01885,Sao Paulo,email
+C01886,Belo Horizonte,email
+C01887,Sao Paulo,organic
+C01888,Rio de Janeiro,paid_search
+C01889,Salvador,organic
+C01890,Manaus,paid_search
+C01891,Sao Paulo,paid_search
+C01892,Belo Horizonte,referral
+C01893,Recife,email
+C01894,Sao Paulo,paid_search
+C01895,Brasilia,paid_search
+C01896,Salvador,referral
+C01897,Curitiba,direct
+C01898,Sao Paulo,organic
+C01899,Rio de Janeiro,paid_search
+C01900,Recife,paid_search
+C01901,Brasilia,organic
+C01902,Sao Paulo,organic
+C01903,Salvador,organic
+C01904,Sao Paulo,social_media
+C01905,Salvador,organic
+C01906,Sao Paulo,organic
+C01907,Manaus,organic
+C01908,Rio de Janeiro,direct
+C01909,Rio de Janeiro,referral
+C01910,Sao Paulo,paid_search
+C01911,Rio de Janeiro,paid_search
+C01912,Fortaleza,email
+C01913,Manaus,organic
+C01914,Rio de Janeiro,organic
+C01915,Belo Horizonte,organic
+C01916,Salvador,organic
+C01917,Fortaleza,paid_search
+C01918,Curitiba,referral
+C01919,Belo Horizonte,social_media
+C01920,Belo Horizonte,paid_search
+C01921,Salvador,email
+C01922,Sao Paulo,organic
+C01923,Curitiba,organic
+C01924,Rio de Janeiro,social_media
+C01925,Recife,social_media
+C01926,Sao Paulo,organic
+C01927,Curitiba,paid_search
+C01928,Brasilia,social_media
+C01929,Porto Alegre,social_media
+C01930,Sao Paulo,social_media
+C01931,Curitiba,paid_search
+C01932,Curitiba,organic
+C01933,Curitiba,paid_search
+C01934,Curitiba,organic
+C01935,Porto Alegre,email
+C01936,Recife,paid_search
+C01937,Rio de Janeiro,paid_search
+C01938,Recife,direct
+C01939,Brasilia,paid_search
+C01940,Sao Paulo,paid_search
+C01941,Sao Paulo,direct
+C01942,Rio de Janeiro,referral
+C01943,Recife,social_media
+C01944,Salvador,organic
+C01945,Recife,social_media
+C01946,Brasilia,direct
+C01947,Belo Horizonte,organic
+C01948,Sao Paulo,organic
+C01949,Rio de Janeiro,referral
+C01950,Belo Horizonte,organic
+C01951,Sao Paulo,direct
+C01952,Sao Paulo,paid_search
+C01953,Curitiba,paid_search
+C01954,Salvador,organic
+C01955,Manaus,direct
+C01956,Fortaleza,paid_search
+C01957,Porto Alegre,paid_search
+C01958,Belo Horizonte,social_media
+C01959,Porto Alegre,direct
+C01960,Recife,email
+C01961,Sao Paulo,paid_search
+C01962,Belo Horizonte,paid_search
+C01963,Recife,email
+C01964,Rio de Janeiro,social_media
+C01965,Curitiba,organic
+C01966,Curitiba,organic
+C01967,Sao Paulo,referral
+C01968,Rio de Janeiro,paid_search
+C01969,Rio de Janeiro,social_media
+C01970,Sao Paulo,paid_search
+C01971,Sao Paulo,organic
+C01972,Recife,social_media
+C01973,Rio de Janeiro,organic
+C01974,Brasilia,paid_search
+C01975,Rio de Janeiro,paid_search
+C01976,Manaus,paid_search
+C01977,Rio de Janeiro,direct
+C01978,Belo Horizonte,referral
+C01979,Fortaleza,direct
+C01980,Recife,organic
+C01981,Sao Paulo,organic
+C01982,Recife,paid_search
+C01983,Belo Horizonte,email
+C01984,Brasilia,referral
+C01985,Sao Paulo,referral
+C01986,Sao Paulo,paid_search
+C01987,Salvador,paid_search
+C01988,Brasilia,paid_search
+C01989,Belo Horizonte,organic
+C01990,Salvador,organic
+C01991,Salvador,email
+C01992,Sao Paulo,organic
+C01993,Curitiba,organic
+C01994,Sao Paulo,organic
+C01995,Salvador,email
+C01996,Porto Alegre,social_media
+C01997,Manaus,social_media
+C01998,Sao Paulo,referral
+C01999,Sao Paulo,paid_search
+C02000,Rio de Janeiro,social_media
+C02001,Rio de Janeiro,organic
+C02002,Rio de Janeiro,organic
+C02003,Fortaleza,referral
+C02004,Rio de Janeiro,direct
+C02005,Rio de Janeiro,paid_search
+C02006,Salvador,paid_search
+C02007,Belo Horizonte,paid_search
+C02008,Salvador,organic
+C02009,Sao Paulo,organic
+C02010,Brasilia,organic
+C02011,Sao Paulo,organic
+C02012,Sao Paulo,direct
+C02013,Fortaleza,organic
+C02014,Sao Paulo,organic
+C02015,Brasilia,paid_search
+C02016,Belo Horizonte,referral
+C02017,Rio de Janeiro,organic
+C02018,Fortaleza,organic
+C02019,Sao Paulo,paid_search
+C02020,Porto Alegre,direct
+C02021,Manaus,social_media
+C02022,Curitiba,direct
+C02023,Manaus,email
+C02024,Sao Paulo,direct
+C02025,Belo Horizonte,social_media
+C02026,Rio de Janeiro,paid_search
+C02027,Salvador,organic
+C02028,Manaus,email
+C02029,Rio de Janeiro,paid_search
+C02030,Porto Alegre,organic
+C02031,Sao Paulo,social_media
+C02032,Curitiba,organic
+C02033,Belo Horizonte,social_media
+C02034,Manaus,social_media
+C02035,Curitiba,paid_search
+C02036,Rio de Janeiro,referral
+C02037,Sao Paulo,organic
+C02038,Sao Paulo,paid_search
+C02039,Sao Paulo,paid_search
+C02040,Rio de Janeiro,social_media
+C02041,Recife,direct
+C02042,Curitiba,paid_search
+C02043,Brasilia,social_media
+C02044,Sao Paulo,organic
+C02045,Fortaleza,email
+C02046,Salvador,paid_search
+C02047,Sao Paulo,direct
+C02048,Salvador,organic
+C02049,Brasilia,organic
+C02050,Sao Paulo,paid_search
+C02051,Belo Horizonte,referral
+C02052,Brasilia,paid_search
+C02053,Sao Paulo,email
+C02054,Manaus,paid_search
+C02055,Recife,paid_search
+C02056,Porto Alegre,organic
+C02057,Belo Horizonte,direct
+C02058,Belo Horizonte,organic
+C02059,Porto Alegre,referral
+C02060,Brasilia,referral
+C02061,Sao Paulo,email
+C02062,Brasilia,paid_search
+C02063,Recife,social_media
+C02064,Belo Horizonte,direct
+C02065,Sao Paulo,organic
+C02066,Recife,social_media
+C02067,Sao Paulo,organic
+C02068,Rio de Janeiro,paid_search
+C02069,Sao Paulo,organic
+C02070,Rio de Janeiro,organic
+C02071,Salvador,paid_search
+C02072,Brasilia,paid_search
+C02073,Sao Paulo,social_media
+C02074,Fortaleza,organic
+C02075,Fortaleza,paid_search
+C02076,Fortaleza,organic
+C02077,Sao Paulo,social_media
+C02078,Belo Horizonte,social_media
+C02079,Manaus,social_media
+C02080,Salvador,direct
+C02081,Sao Paulo,paid_search
+C02082,Sao Paulo,direct
+C02083,Belo Horizonte,paid_search
+C02084,Fortaleza,paid_search
+C02085,Brasilia,social_media
+C02086,Brasilia,organic
+C02087,Sao Paulo,social_media
+C02088,Porto Alegre,social_media
+C02089,Recife,paid_search
+C02090,Rio de Janeiro,organic
+C02091,Salvador,organic
+C02092,Manaus,email
+C02093,Sao Paulo,social_media
+C02094,Brasilia,organic
+C02095,Rio de Janeiro,paid_search
+C02096,Recife,social_media
+C02097,Curitiba,referral
+C02098,Porto Alegre,organic
+C02099,Recife,organic
+C02100,Belo Horizonte,referral
+C02101,Fortaleza,organic
+C02102,Brasilia,organic
+C02103,Sao Paulo,email
+C02104,Salvador,social_media
+C02105,Recife,organic
+C02106,Rio de Janeiro,organic
+C02107,Fortaleza,organic
+C02108,Fortaleza,organic
+C02109,Rio de Janeiro,referral
+C02110,Manaus,paid_search
+C02111,Sao Paulo,direct
+C02112,Sao Paulo,referral
+C02113,Sao Paulo,paid_search
+C02114,Fortaleza,organic
+C02115,Porto Alegre,paid_search
+C02116,Sao Paulo,referral
+C02117,Belo Horizonte,direct
+C02118,Curitiba,organic
+C02119,Sao Paulo,social_media
+C02120,Fortaleza,social_media
+C02121,Recife,referral
+C02122,Brasilia,organic
+C02123,Manaus,paid_search
+C02124,Belo Horizonte,referral
+C02125,Manaus,paid_search
+C02126,Porto Alegre,paid_search
+C02127,Porto Alegre,organic
+C02128,Sao Paulo,organic
+C02129,Fortaleza,paid_search
+C02130,Belo Horizonte,email
+C02131,Sao Paulo,organic
+C02132,Sao Paulo,paid_search
+C02133,Curitiba,social_media
+C02134,Brasilia,organic
+C02135,Salvador,paid_search
+C02136,Fortaleza,direct
+C02137,Sao Paulo,referral
+C02138,Salvador,social_media
+C02139,Sao Paulo,social_media
+C02140,Fortaleza,organic
+C02141,Recife,email
+C02142,Brasilia,organic
+C02143,Salvador,direct
+C02144,Rio de Janeiro,organic
+C02145,Belo Horizonte,email
+C02146,Recife,direct
+C02147,Belo Horizonte,direct
+C02148,Rio de Janeiro,organic
+C02149,Brasilia,paid_search
+C02150,Recife,social_media
+C02151,Rio de Janeiro,direct
+C02152,Sao Paulo,organic
+C02153,Salvador,email
+C02154,Recife,referral
+C02155,Sao Paulo,organic
+C02156,Sao Paulo,referral
+C02157,Sao Paulo,paid_search
+C02158,Rio de Janeiro,paid_search
+C02159,Belo Horizonte,paid_search
+C02160,Salvador,social_media
+C02161,Porto Alegre,direct
+C02162,Curitiba,paid_search
+C02163,Rio de Janeiro,social_media
+C02164,Recife,social_media
+C02165,Belo Horizonte,direct
+C02166,Manaus,organic
+C02167,Porto Alegre,referral
+C02168,Sao Paulo,paid_search
+C02169,Porto Alegre,organic
+C02170,Rio de Janeiro,organic
+C02171,Porto Alegre,paid_search
+C02172,Sao Paulo,referral
+C02173,Sao Paulo,paid_search
+C02174,Fortaleza,direct
+C02175,Sao Paulo,organic
+C02176,Recife,paid_search
+C02177,Rio de Janeiro,email
+C02178,Porto Alegre,direct
+C02179,Salvador,organic
+C02180,Brasilia,paid_search
+C02181,Rio de Janeiro,organic
+C02182,Sao Paulo,paid_search
+C02183,Sao Paulo,direct
+C02184,Rio de Janeiro,direct
+C02185,Porto Alegre,organic
+C02186,Manaus,email
+C02187,Fortaleza,social_media
+C02188,Salvador,paid_search
+C02189,Recife,paid_search
+C02190,Porto Alegre,social_media
+C02191,Rio de Janeiro,social_media
+C02192,Fortaleza,paid_search
+C02193,Porto Alegre,paid_search
+C02194,Curitiba,organic
+C02195,Sao Paulo,direct
+C02196,Belo Horizonte,paid_search
+C02197,Belo Horizonte,organic
+C02198,Fortaleza,direct
+C02199,Brasilia,email
+C02200,Rio de Janeiro,email
+C02201,Manaus,paid_search
+C02202,Sao Paulo,organic
+C02203,Belo Horizonte,paid_search
+C02204,Sao Paulo,organic
+C02205,Salvador,email
+C02206,Fortaleza,organic
+C02207,Rio de Janeiro,organic
+C02208,Fortaleza,paid_search
+C02209,Rio de Janeiro,paid_search
+C02210,Fortaleza,direct
+C02211,Salvador,paid_search
+C02212,Recife,organic
+C02213,Sao Paulo,organic
+C02214,Manaus,paid_search
+C02215,Salvador,organic
+C02216,Rio de Janeiro,social_media
+C02217,Recife,social_media
+C02218,Rio de Janeiro,direct
+C02219,Fortaleza,email
+C02220,Sao Paulo,referral
+C02221,Salvador,email
+C02222,Brasilia,organic
+C02223,Sao Paulo,organic
+C02224,Sao Paulo,paid_search
+C02225,Sao Paulo,referral
+C02226,Belo Horizonte,email
+C02227,Rio de Janeiro,referral
+C02228,Curitiba,organic
+C02229,Rio de Janeiro,email
+C02230,Rio de Janeiro,paid_search
+C02231,Salvador,organic
+C02232,Sao Paulo,paid_search
+C02233,Fortaleza,organic
+C02234,Recife,paid_search
+C02235,Porto Alegre,paid_search
+C02236,Curitiba,paid_search
+C02237,Fortaleza,social_media
+C02238,Sao Paulo,referral
+C02239,Sao Paulo,social_media
+C02240,Sao Paulo,paid_search
+C02241,Recife,direct
+C02242,Sao Paulo,referral
+C02243,Curitiba,organic
+C02244,Manaus,paid_search
+C02245,Fortaleza,organic
+C02246,Brasilia,organic
+C02247,Sao Paulo,social_media
+C02248,Recife,referral
+C02249,Curitiba,organic
+C02250,Sao Paulo,direct
+C02251,Sao Paulo,referral
+C02252,Fortaleza,referral
+C02253,Porto Alegre,organic
+C02254,Recife,referral
+C02255,Fortaleza,paid_search
+C02256,Curitiba,social_media
+C02257,Brasilia,organic
+C02258,Belo Horizonte,organic
+C02259,Rio de Janeiro,direct
+C02260,Belo Horizonte,paid_search
+C02261,Salvador,organic
+C02262,Curitiba,organic
+C02263,Fortaleza,social_media
+C02264,Belo Horizonte,organic
+C02265,Curitiba,direct
+C02266,Porto Alegre,organic
+C02267,Curitiba,organic
+C02268,Salvador,paid_search
+C02269,Sao Paulo,paid_search
+C02270,Brasilia,paid_search
+C02271,Sao Paulo,paid_search
+C02272,Rio de Janeiro,email
+C02273,Brasilia,social_media
+C02274,Porto Alegre,organic
+C02275,Manaus,paid_search
+C02276,Curitiba,referral
+C02277,Salvador,paid_search
+C02278,Brasilia,organic
+C02279,Porto Alegre,direct
+C02280,Sao Paulo,social_media
+C02281,Rio de Janeiro,social_media
+C02282,Rio de Janeiro,organic
+C02283,Belo Horizonte,organic
+C02284,Sao Paulo,social_media
+C02285,Sao Paulo,organic
+C02286,Rio de Janeiro,paid_search
+C02287,Manaus,paid_search
+C02288,Rio de Janeiro,organic
+C02289,Brasilia,email
+C02290,Sao Paulo,referral
+C02291,Curitiba,direct
+C02292,Rio de Janeiro,organic
+C02293,Sao Paulo,organic
+C02294,Brasilia,paid_search
+C02295,Sao Paulo,organic
+C02296,Sao Paulo,email
+C02297,Sao Paulo,organic
+C02298,Sao Paulo,paid_search
+C02299,Sao Paulo,paid_search
+C02300,Rio de Janeiro,social_media
+C02301,Recife,organic
+C02302,Curitiba,paid_search
+C02303,Brasilia,organic
+C02304,Rio de Janeiro,referral
+C02305,Fortaleza,organic
+C02306,Belo Horizonte,referral
+C02307,Sao Paulo,referral
+C02308,Curitiba,organic
+C02309,Sao Paulo,direct
+C02310,Rio de Janeiro,organic
+C02311,Brasilia,email
+C02312,Fortaleza,paid_search
+C02313,Brasilia,paid_search
+C02314,Salvador,paid_search
+C02315,Manaus,organic
+C02316,Sao Paulo,email
+C02317,Rio de Janeiro,organic
+C02318,Belo Horizonte,social_media
+C02319,Belo Horizonte,paid_search
+C02320,Belo Horizonte,email
+C02321,Fortaleza,organic
+C02322,Salvador,paid_search
+C02323,Curitiba,paid_search
+C02324,Rio de Janeiro,direct
+C02325,Recife,organic
+C02326,Manaus,organic
+C02327,Recife,organic
+C02328,Sao Paulo,direct
+C02329,Porto Alegre,organic
+C02330,Sao Paulo,social_media
+C02331,Rio de Janeiro,organic
+C02332,Sao Paulo,referral
+C02333,Curitiba,email
+C02334,Porto Alegre,paid_search
+C02335,Sao Paulo,paid_search
+C02336,Rio de Janeiro,organic
+C02337,Belo Horizonte,organic
+C02338,Rio de Janeiro,organic
+C02339,Sao Paulo,social_media
+C02340,Belo Horizonte,paid_search
+C02341,Salvador,email
+C02342,Sao Paulo,paid_search
+C02343,Sao Paulo,social_media
+C02344,Rio de Janeiro,paid_search
+C02345,Manaus,paid_search
+C02346,Porto Alegre,organic
+C02347,Porto Alegre,paid_search
+C02348,Rio de Janeiro,paid_search
+C02349,Curitiba,direct
+C02350,Sao Paulo,email
+C02351,Porto Alegre,paid_search
+C02352,Fortaleza,organic
+C02353,Curitiba,paid_search
+C02354,Fortaleza,paid_search
+C02355,Salvador,organic
+C02356,Sao Paulo,direct
+C02357,Fortaleza,email
+C02358,Sao Paulo,email
+C02359,Brasilia,organic
+C02360,Sao Paulo,referral
+C02361,Sao Paulo,direct
+C02362,Belo Horizonte,paid_search
+C02363,Rio de Janeiro,paid_search
+C02364,Brasilia,referral
+C02365,Curitiba,paid_search
+C02366,Sao Paulo,paid_search
+C02367,Sao Paulo,paid_search
+C02368,Curitiba,social_media
+C02369,Rio de Janeiro,organic
+C02370,Salvador,referral
+C02371,Porto Alegre,social_media
+C02372,Recife,social_media
+C02373,Salvador,organic
+C02374,Belo Horizonte,social_media
+C02375,Porto Alegre,organic
+C02376,Rio de Janeiro,organic
+C02377,Rio de Janeiro,paid_search
+C02378,Recife,paid_search
+C02379,Belo Horizonte,social_media
+C02380,Recife,organic
+C02381,Recife,paid_search
+C02382,Fortaleza,organic
+C02383,Fortaleza,email
+C02384,Belo Horizonte,social_media
+C02385,Rio de Janeiro,social_media
+C02386,Curitiba,paid_search
+C02387,Rio de Janeiro,organic
+C02388,Curitiba,email
+C02389,Salvador,organic
+C02390,Porto Alegre,paid_search
+C02391,Rio de Janeiro,social_media
+C02392,Sao Paulo,organic
+C02393,Belo Horizonte,direct
+C02394,Sao Paulo,paid_search
+C02395,Fortaleza,organic
+C02396,Rio de Janeiro,organic
+C02397,Sao Paulo,organic
+C02398,Sao Paulo,referral
+C02399,Porto Alegre,social_media
+C02400,Porto Alegre,organic
+C02401,Rio de Janeiro,organic
+C02402,Sao Paulo,social_media
+C02403,Belo Horizonte,social_media
+C02404,Rio de Janeiro,paid_search
+C02405,Porto Alegre,paid_search
+C02406,Curitiba,organic
+C02407,Rio de Janeiro,social_media
+C02408,Sao Paulo,email
+C02409,Manaus,organic
+C02410,Belo Horizonte,social_media
+C02411,Porto Alegre,paid_search
+C02412,Sao Paulo,paid_search
+C02413,Brasilia,organic
+C02414,Sao Paulo,referral
+C02415,Brasilia,paid_search
+C02416,Manaus,paid_search
+C02417,Rio de Janeiro,paid_search
+C02418,Sao Paulo,organic
+C02419,Sao Paulo,organic
+C02420,Rio de Janeiro,direct
+C02421,Sao Paulo,organic
+C02422,Sao Paulo,social_media
+C02423,Salvador,paid_search
+C02424,Belo Horizonte,paid_search
+C02425,Rio de Janeiro,paid_search
+C02426,Fortaleza,paid_search
+C02427,Sao Paulo,organic
+C02428,Manaus,paid_search
+C02429,Rio de Janeiro,social_media
+C02430,Fortaleza,social_media
+C02431,Curitiba,organic
+C02432,Recife,paid_search
+C02433,Manaus,organic
+C02434,Rio de Janeiro,organic
+C02435,Manaus,organic
+C02436,Belo Horizonte,referral
+C02437,Rio de Janeiro,organic
+C02438,Rio de Janeiro,organic
+C02439,Brasilia,organic
+C02440,Sao Paulo,organic
+C02441,Brasilia,social_media
+C02442,Brasilia,organic
+C02443,Salvador,organic
+C02444,Recife,social_media
+C02445,Belo Horizonte,paid_search
+C02446,Rio de Janeiro,direct
+C02447,Rio de Janeiro,social_media
+C02448,Sao Paulo,organic
+C02449,Sao Paulo,social_media
+C02450,Rio de Janeiro,organic
+C02451,Rio de Janeiro,paid_search
+C02452,Manaus,paid_search
+C02453,Curitiba,organic
+C02454,Rio de Janeiro,social_media
+C02455,Curitiba,referral
+C02456,Sao Paulo,email
+C02457,Belo Horizonte,social_media
+C02458,Porto Alegre,paid_search
+C02459,Brasilia,organic
+C02460,Belo Horizonte,organic
+C02461,Manaus,paid_search
+C02462,Fortaleza,paid_search
+C02463,Porto Alegre,referral
+C02464,Curitiba,paid_search
+C02465,Curitiba,paid_search
+C02466,Sao Paulo,paid_search
+C02467,Belo Horizonte,referral
+C02468,Sao Paulo,social_media
+C02469,Belo Horizonte,social_media
+C02470,Brasilia,paid_search
+C02471,Sao Paulo,direct
+C02472,Manaus,organic
+C02473,Fortaleza,referral
+C02474,Salvador,paid_search
+C02475,Brasilia,paid_search
+C02476,Fortaleza,paid_search
+C02477,Sao Paulo,social_media
+C02478,Recife,organic
+C02479,Sao Paulo,referral
+C02480,Recife,paid_search
+C02481,Rio de Janeiro,paid_search
+C02482,Fortaleza,organic
+C02483,Manaus,paid_search
+C02484,Sao Paulo,paid_search
+C02485,Belo Horizonte,paid_search
+C02486,Manaus,social_media
+C02487,Brasilia,paid_search
+C02488,Fortaleza,email
+C02489,Curitiba,social_media
+C02490,Rio de Janeiro,direct
+C02491,Rio de Janeiro,organic
+C02492,Sao Paulo,paid_search
+C02493,Salvador,paid_search
+C02494,Rio de Janeiro,social_media
+C02495,Brasilia,referral
+C02496,Brasilia,organic
+C02497,Curitiba,organic
+C02498,Fortaleza,referral
+C02499,Manaus,organic
+C02500,Belo Horizonte,social_media
+C02501,Recife,paid_search
+C02502,Salvador,referral
+C02503,Curitiba,organic
+C02504,Manaus,organic
+C02505,Sao Paulo,social_media
+C02506,Sao Paulo,email
+C02507,Recife,paid_search
+C02508,Belo Horizonte,paid_search
+C02509,Recife,social_media
+C02510,Fortaleza,email
+C02511,Sao Paulo,referral
+C02512,Fortaleza,email
+C02513,Belo Horizonte,organic
+C02514,Brasilia,organic
+C02515,Porto Alegre,social_media
+C02516,Fortaleza,referral
+C02517,Sao Paulo,organic
+C02518,Belo Horizonte,organic
+C02519,Porto Alegre,direct
+C02520,Salvador,organic
+C02521,Salvador,paid_search
+C02522,Sao Paulo,paid_search
+C02523,Rio de Janeiro,social_media
+C02524,Rio de Janeiro,direct
+C02525,Recife,paid_search
+C02526,Rio de Janeiro,social_media
+C02527,Sao Paulo,social_media
+C02528,Manaus,paid_search
+C02529,Sao Paulo,social_media
+C02530,Manaus,organic
+C02531,Porto Alegre,organic
+C02532,Recife,organic
+C02533,Rio de Janeiro,organic
+C02534,Sao Paulo,paid_search
+C02535,Salvador,referral
+C02536,Recife,direct
+C02537,Salvador,direct
+C02538,Sao Paulo,paid_search
+C02539,Salvador,paid_search
+C02540,Salvador,paid_search
+C02541,Porto Alegre,organic
+C02542,Salvador,organic
+C02543,Recife,social_media
+C02544,Curitiba,email
+C02545,Sao Paulo,organic
+C02546,Brasilia,organic
+C02547,Sao Paulo,direct
+C02548,Belo Horizonte,organic
+C02549,Belo Horizonte,referral
+C02550,Sao Paulo,direct
+C02551,Rio de Janeiro,email
+C02552,Sao Paulo,paid_search
+C02553,Recife,social_media
+C02554,Manaus,paid_search
+C02555,Sao Paulo,social_media
+C02556,Manaus,paid_search
+C02557,Brasilia,organic
+C02558,Rio de Janeiro,paid_search
+C02559,Sao Paulo,paid_search
+C02560,Brasilia,direct
+C02561,Recife,direct
+C02562,Salvador,social_media
+C02563,Sao Paulo,organic
+C02564,Sao Paulo,direct
+C02565,Belo Horizonte,paid_search
+C02566,Rio de Janeiro,referral
+C02567,Sao Paulo,referral
+C02568,Rio de Janeiro,organic
+C02569,Recife,referral
+C02570,Fortaleza,organic
+C02571,Belo Horizonte,paid_search
+C02572,Fortaleza,paid_search
+C02573,Rio de Janeiro,organic
+C02574,Belo Horizonte,direct
+C02575,Sao Paulo,organic
+C02576,Porto Alegre,organic
+C02577,Manaus,social_media
+C02578,Curitiba,direct
+C02579,Rio de Janeiro,referral
+C02580,Porto Alegre,direct
+C02581,Sao Paulo,social_media
+C02582,Fortaleza,paid_search
+C02583,Brasilia,organic
+C02584,Belo Horizonte,organic
+C02585,Curitiba,paid_search
+C02586,Porto Alegre,social_media
+C02587,Sao Paulo,paid_search
+C02588,Porto Alegre,direct
+C02589,Sao Paulo,paid_search
+C02590,Salvador,organic
+C02591,Recife,organic
+C02592,Recife,referral
+C02593,Brasilia,direct
+C02594,Brasilia,referral
+C02595,Sao Paulo,organic
+C02596,Salvador,email
+C02597,Rio de Janeiro,organic
+C02598,Brasilia,organic
+C02599,Rio de Janeiro,email
+C02600,Sao Paulo,organic
+C02601,Porto Alegre,social_media
+C02602,Sao Paulo,organic
+C02603,Salvador,social_media
+C02604,Rio de Janeiro,referral
+C02605,Sao Paulo,paid_search
+C02606,Brasilia,social_media
+C02607,Sao Paulo,organic
+C02608,Rio de Janeiro,social_media
+C02609,Salvador,paid_search
+C02610,Sao Paulo,organic
+C02611,Recife,paid_search
+C02612,Sao Paulo,organic
+C02613,Rio de Janeiro,referral
+C02614,Salvador,paid_search
+C02615,Rio de Janeiro,organic
+C02616,Sao Paulo,paid_search
+C02617,Rio de Janeiro,paid_search
+C02618,Rio de Janeiro,direct
+C02619,Recife,email
+C02620,Rio de Janeiro,paid_search
+C02621,Recife,referral
+C02622,Fortaleza,social_media
+C02623,Belo Horizonte,organic
+C02624,Fortaleza,social_media
+C02625,Rio de Janeiro,paid_search
+C02626,Manaus,social_media
+C02627,Sao Paulo,referral
+C02628,Porto Alegre,paid_search
+C02629,Brasilia,referral
+C02630,Rio de Janeiro,direct
+C02631,Porto Alegre,paid_search
+C02632,Salvador,social_media
+C02633,Sao Paulo,paid_search
+C02634,Sao Paulo,email
+C02635,Salvador,social_media
+C02636,Porto Alegre,organic
+C02637,Manaus,paid_search
+C02638,Salvador,social_media
+C02639,Manaus,organic
+C02640,Salvador,organic
+C02641,Rio de Janeiro,paid_search
+C02642,Sao Paulo,paid_search
+C02643,Recife,paid_search
+C02644,Porto Alegre,organic
+C02645,Sao Paulo,organic
+C02646,Rio de Janeiro,social_media
+C02647,Manaus,paid_search
+C02648,Brasilia,organic
+C02649,Belo Horizonte,paid_search
+C02650,Belo Horizonte,social_media
+C02651,Sao Paulo,organic
+C02652,Rio de Janeiro,organic
+C02653,Rio de Janeiro,organic
+C02654,Sao Paulo,direct
+C02655,Salvador,direct
+C02656,Belo Horizonte,direct
+C02657,Recife,direct
+C02658,Recife,social_media
+C02659,Sao Paulo,paid_search
+C02660,Porto Alegre,social_media
+C02661,Belo Horizonte,organic
+C02662,Fortaleza,social_media
+C02663,Sao Paulo,direct
+C02664,Porto Alegre,paid_search
+C02665,Curitiba,paid_search
+C02666,Rio de Janeiro,organic
+C02667,Sao Paulo,social_media
+C02668,Porto Alegre,social_media
+C02669,Salvador,referral
+C02670,Rio de Janeiro,paid_search
+C02671,Porto Alegre,direct
+C02672,Belo Horizonte,social_media
+C02673,Salvador,referral
+C02674,Sao Paulo,paid_search
+C02675,Fortaleza,paid_search
+C02676,Rio de Janeiro,social_media
+C02677,Rio de Janeiro,direct
+C02678,Sao Paulo,email
+C02679,Sao Paulo,organic
+C02680,Brasilia,organic
+C02681,Rio de Janeiro,email
+C02682,Recife,paid_search
+C02683,Sao Paulo,social_media
+C02684,Rio de Janeiro,paid_search
+C02685,Rio de Janeiro,organic
+C02686,Sao Paulo,direct
+C02687,Sao Paulo,direct
+C02688,Belo Horizonte,paid_search
+C02689,Brasilia,paid_search
+C02690,Belo Horizonte,referral
+C02691,Brasilia,organic
+C02692,Curitiba,referral
+C02693,Sao Paulo,organic
+C02694,Belo Horizonte,social_media
+C02695,Manaus,email
+C02696,Brasilia,social_media
+C02697,Porto Alegre,paid_search
+C02698,Rio de Janeiro,social_media
+C02699,Salvador,paid_search
+C02700,Salvador,organic
+C02701,Brasilia,email
+C02702,Manaus,direct
+C02703,Sao Paulo,social_media
+C02704,Sao Paulo,paid_search
+C02705,Salvador,organic
+C02706,Recife,organic
+C02707,Sao Paulo,social_media
+C02708,Rio de Janeiro,direct
+C02709,Sao Paulo,paid_search
+C02710,Rio de Janeiro,referral
+C02711,Salvador,organic
+C02712,Brasilia,paid_search
+C02713,Rio de Janeiro,organic
+C02714,Rio de Janeiro,paid_search
+C02715,Sao Paulo,organic
+C02716,Rio de Janeiro,email
+C02717,Porto Alegre,organic
+C02718,Manaus,email
+C02719,Recife,paid_search
+C02720,Sao Paulo,email
+C02721,Fortaleza,social_media
+C02722,Recife,email
+C02723,Recife,organic
+C02724,Belo Horizonte,direct
+C02725,Belo Horizonte,referral
+C02726,Rio de Janeiro,organic
+C02727,Sao Paulo,organic
+C02728,Sao Paulo,paid_search
+C02729,Rio de Janeiro,email
+C02730,Brasilia,paid_search
+C02731,Salvador,paid_search
+C02732,Belo Horizonte,organic
+C02733,Sao Paulo,organic
+C02734,Manaus,direct
+C02735,Manaus,organic
+C02736,Recife,social_media
+C02737,Manaus,referral
+C02738,Brasilia,organic
+C02739,Manaus,social_media
+C02740,Sao Paulo,organic
+C02741,Rio de Janeiro,social_media
+C02742,Sao Paulo,organic
+C02743,Sao Paulo,direct
+C02744,Sao Paulo,paid_search
+C02745,Porto Alegre,paid_search
+C02746,Recife,social_media
+C02747,Curitiba,organic
+C02748,Sao Paulo,direct
+C02749,Recife,paid_search
+C02750,Porto Alegre,social_media
+C02751,Rio de Janeiro,organic
+C02752,Porto Alegre,social_media
+C02753,Rio de Janeiro,organic
+C02754,Rio de Janeiro,paid_search
+C02755,Fortaleza,organic
+C02756,Rio de Janeiro,direct
+C02757,Belo Horizonte,organic
+C02758,Fortaleza,referral
+C02759,Salvador,referral
+C02760,Sao Paulo,organic
+C02761,Sao Paulo,social_media
+C02762,Sao Paulo,organic
+C02763,Porto Alegre,paid_search
+C02764,Belo Horizonte,direct
+C02765,Sao Paulo,social_media
+C02766,Manaus,social_media
+C02767,Brasilia,organic
+C02768,Sao Paulo,paid_search
+C02769,Brasilia,organic
+C02770,Porto Alegre,direct
+C02771,Sao Paulo,paid_search
+C02772,Rio de Janeiro,direct
+C02773,Recife,organic
+C02774,Belo Horizonte,paid_search
+C02775,Brasilia,paid_search
+C02776,Belo Horizonte,organic
+C02777,Sao Paulo,paid_search
+C02778,Sao Paulo,direct
+C02779,Belo Horizonte,referral
+C02780,Sao Paulo,paid_search
+C02781,Sao Paulo,paid_search
+C02782,Recife,organic
+C02783,Manaus,referral
+C02784,Recife,organic
+C02785,Recife,email
+C02786,Sao Paulo,paid_search
+C02787,Manaus,paid_search
+C02788,Sao Paulo,email
+C02789,Manaus,organic
+C02790,Manaus,social_media
+C02791,Salvador,paid_search
+C02792,Manaus,organic
+C02793,Curitiba,paid_search
+C02794,Rio de Janeiro,social_media
+C02795,Belo Horizonte,direct
+C02796,Curitiba,organic
+C02797,Sao Paulo,email
+C02798,Porto Alegre,organic
+C02799,Manaus,organic
+C02800,Sao Paulo,organic
+C02801,Recife,organic
+C02802,Fortaleza,organic
+C02803,Manaus,email
+C02804,Manaus,paid_search
+C02805,Brasilia,organic
+C02806,Manaus,organic
+C02807,Salvador,direct
+C02808,Sao Paulo,referral
+C02809,Belo Horizonte,organic
+C02810,Salvador,organic
+C02811,Rio de Janeiro,organic
+C02812,Porto Alegre,organic
+C02813,Porto Alegre,organic
+C02814,Sao Paulo,paid_search
+C02815,Curitiba,organic
+C02816,Salvador,paid_search
+C02817,Brasilia,organic
+C02818,Sao Paulo,email
+C02819,Sao Paulo,referral
+C02820,Rio de Janeiro,social_media
+C02821,Fortaleza,paid_search
+C02822,Sao Paulo,paid_search
+C02823,Porto Alegre,paid_search
+C02824,Sao Paulo,direct
+C02825,Rio de Janeiro,paid_search
+C02826,Recife,referral
+C02827,Salvador,email
+C02828,Sao Paulo,paid_search
+C02829,Belo Horizonte,social_media
+C02830,Sao Paulo,organic
+C02831,Brasilia,organic
+C02832,Porto Alegre,paid_search
+C02833,Sao Paulo,organic
+C02834,Rio de Janeiro,referral
+C02835,Belo Horizonte,organic
+C02836,Fortaleza,paid_search
+C02837,Manaus,social_media
+C02838,Sao Paulo,social_media
+C02839,Salvador,paid_search
+C02840,Rio de Janeiro,referral
+C02841,Belo Horizonte,social_media
+C02842,Salvador,paid_search
+C02843,Fortaleza,organic
+C02844,Manaus,paid_search
+C02845,Curitiba,referral
+C02846,Rio de Janeiro,social_media
+C02847,Recife,referral
+C02848,Rio de Janeiro,paid_search
+C02849,Curitiba,organic
+C02850,Rio de Janeiro,organic
+C02851,Porto Alegre,paid_search
+C02852,Sao Paulo,social_media
+C02853,Sao Paulo,direct
+C02854,Fortaleza,organic
+C02855,Sao Paulo,paid_search
+C02856,Brasilia,paid_search
+C02857,Sao Paulo,paid_search
+C02858,Sao Paulo,organic
+C02859,Sao Paulo,organic
+C02860,Sao Paulo,organic
+C02861,Fortaleza,organic
+C02862,Rio de Janeiro,organic
+C02863,Manaus,organic
+C02864,Curitiba,social_media
+C02865,Belo Horizonte,paid_search
+C02866,Curitiba,email
+C02867,Brasilia,organic
+C02868,Salvador,paid_search
+C02869,Rio de Janeiro,paid_search
+C02870,Rio de Janeiro,organic
+C02871,Fortaleza,referral
+C02872,Manaus,organic
+C02873,Fortaleza,email
+C02874,Belo Horizonte,referral
+C02875,Recife,paid_search
+C02876,Belo Horizonte,paid_search
+C02877,Brasilia,social_media
+C02878,Sao Paulo,paid_search
+C02879,Curitiba,social_media
+C02880,Sao Paulo,organic
+C02881,Rio de Janeiro,organic
+C02882,Recife,paid_search
+C02883,Sao Paulo,paid_search
+C02884,Sao Paulo,referral
+C02885,Sao Paulo,organic
+C02886,Manaus,referral
+C02887,Brasilia,organic
+C02888,Belo Horizonte,paid_search
+C02889,Recife,paid_search
+C02890,Recife,paid_search
+C02891,Rio de Janeiro,organic
+C02892,Salvador,paid_search
+C02893,Salvador,direct
+C02894,Porto Alegre,paid_search
+C02895,Sao Paulo,paid_search
+C02896,Fortaleza,referral
+C02897,Brasilia,direct
+C02898,Rio de Janeiro,paid_search
+C02899,Belo Horizonte,organic
+C02900,Sao Paulo,referral
+C02901,Sao Paulo,social_media
+C02902,Salvador,organic
+C02903,Sao Paulo,organic
+C02904,Belo Horizonte,direct
+C02905,Brasilia,organic
+C02906,Sao Paulo,email
+C02907,Manaus,organic
+C02908,Sao Paulo,direct
+C02909,Rio de Janeiro,paid_search
+C02910,Rio de Janeiro,paid_search
+C02911,Sao Paulo,referral
+C02912,Sao Paulo,paid_search
+C02913,Salvador,paid_search
+C02914,Manaus,organic
+C02915,Sao Paulo,organic
+C02916,Porto Alegre,organic
+C02917,Salvador,social_media
+C02918,Recife,organic
+C02919,Belo Horizonte,organic
+C02920,Rio de Janeiro,paid_search
+C02921,Rio de Janeiro,social_media
+C02922,Salvador,direct
+C02923,Recife,organic
+C02924,Sao Paulo,organic
+C02925,Rio de Janeiro,email
+C02926,Fortaleza,organic
+C02927,Recife,referral
+C02928,Manaus,referral
+C02929,Salvador,direct
+C02930,Belo Horizonte,organic
+C02931,Curitiba,referral
+C02932,Porto Alegre,direct
+C02933,Sao Paulo,social_media
+C02934,Brasilia,paid_search
+C02935,Salvador,organic
+C02936,Sao Paulo,organic
+C02937,Recife,paid_search
+C02938,Curitiba,social_media
+C02939,Manaus,paid_search
+C02940,Sao Paulo,paid_search
+C02941,Rio de Janeiro,paid_search
+C02942,Curitiba,social_media
+C02943,Rio de Janeiro,referral
+C02944,Salvador,organic
+C02945,Salvador,paid_search
+C02946,Sao Paulo,organic
+C02947,Brasilia,social_media
+C02948,Brasilia,direct
+C02949,Rio de Janeiro,email
+C02950,Fortaleza,organic
+C02951,Recife,email
+C02952,Salvador,organic
+C02953,Salvador,social_media
+C02954,Belo Horizonte,organic
+C02955,Fortaleza,referral
+C02956,Salvador,paid_search
+C02957,Salvador,social_media
+C02958,Fortaleza,referral
+C02959,Rio de Janeiro,organic
+C02960,Recife,organic
+C02961,Sao Paulo,referral
+C02962,Rio de Janeiro,paid_search
+C02963,Rio de Janeiro,organic
+C02964,Manaus,paid_search
+C02965,Fortaleza,social_media
+C02966,Salvador,organic
+C02967,Salvador,organic
+C02968,Curitiba,organic
+C02969,Manaus,paid_search
+C02970,Brasilia,referral
+C02971,Rio de Janeiro,email
+C02972,Sao Paulo,social_media
+C02973,Recife,organic
+C02974,Salvador,referral
+C02975,Rio de Janeiro,paid_search
+C02976,Sao Paulo,organic
+C02977,Recife,email
+C02978,Sao Paulo,direct
+C02979,Salvador,direct
+C02980,Manaus,direct
+C02981,Belo Horizonte,organic
+C02982,Sao Paulo,organic
+C02983,Salvador,social_media
+C02984,Recife,organic
+C02985,Brasilia,paid_search
+C02986,Manaus,direct
+C02987,Sao Paulo,direct
+C02988,Brasilia,paid_search
+C02989,Salvador,direct
+C02990,Fortaleza,referral
+C02991,Sao Paulo,social_media
+C02992,Recife,organic
+C02993,Brasilia,organic
+C02994,Belo Horizonte,paid_search
+C02995,Sao Paulo,organic
+C02996,Fortaleza,organic
+C02997,Sao Paulo,organic
+C02998,Rio de Janeiro,paid_search
+C02999,Rio de Janeiro,referral
+C03000,Fortaleza,organic
+C03001,Porto Alegre,direct
+C03002,Recife,social_media
+C03003,Rio de Janeiro,organic
+C03004,Porto Alegre,email
+C03005,Curitiba,social_media
+C03006,Recife,paid_search
+C03007,Fortaleza,direct
+C03008,Sao Paulo,organic
+C03009,Porto Alegre,social_media
+C03010,Sao Paulo,organic
+C03011,Brasilia,referral
+C03012,Rio de Janeiro,paid_search
+C03013,Rio de Janeiro,social_media
+C03014,Rio de Janeiro,organic
+C03015,Curitiba,social_media
+C03016,Rio de Janeiro,direct
+C03017,Salvador,paid_search
+C03018,Belo Horizonte,social_media
+C03019,Sao Paulo,paid_search
+C03020,Recife,referral
+C03021,Rio de Janeiro,paid_search
+C03022,Belo Horizonte,referral
+C03023,Porto Alegre,direct
+C03024,Rio de Janeiro,paid_search
+C03025,Sao Paulo,organic
+C03026,Rio de Janeiro,paid_search
+C03027,Manaus,referral
+C03028,Porto Alegre,organic
+C03029,Porto Alegre,paid_search
+C03030,Porto Alegre,direct
+C03031,Sao Paulo,paid_search
+C03032,Belo Horizonte,social_media
+C03033,Salvador,organic
+C03034,Sao Paulo,organic
+C03035,Rio de Janeiro,direct
+C03036,Rio de Janeiro,organic
+C03037,Belo Horizonte,organic
+C03038,Manaus,referral
+C03039,Sao Paulo,paid_search
+C03040,Brasilia,email
+C03041,Sao Paulo,email
+C03042,Manaus,organic
+C03043,Sao Paulo,organic
+C03044,Belo Horizonte,direct
+C03045,Salvador,paid_search
+C03046,Salvador,organic
+C03047,Belo Horizonte,direct
+C03048,Rio de Janeiro,organic
+C03049,Belo Horizonte,referral
+C03050,Rio de Janeiro,organic
+C03051,Sao Paulo,organic
+C03052,Brasilia,organic
+C03053,Rio de Janeiro,email
+C03054,Rio de Janeiro,social_media
+C03055,Porto Alegre,direct
+C03056,Manaus,paid_search
+C03057,Curitiba,paid_search
+C03058,Sao Paulo,organic
+C03059,Sao Paulo,paid_search
+C03060,Manaus,social_media
+C03061,Rio de Janeiro,social_media
+C03062,Sao Paulo,organic
+C03063,Curitiba,email
+C03064,Porto Alegre,organic
+C03065,Porto Alegre,email
+C03066,Rio de Janeiro,organic
+C03067,Sao Paulo,paid_search
+C03068,Manaus,paid_search
+C03069,Rio de Janeiro,paid_search
+C03070,Porto Alegre,social_media
+C03071,Salvador,paid_search
+C03072,Curitiba,paid_search
+C03073,Rio de Janeiro,direct
+C03074,Rio de Janeiro,social_media
+C03075,Curitiba,referral
+C03076,Fortaleza,organic
+C03077,Manaus,social_media
+C03078,Sao Paulo,social_media
+C03079,Sao Paulo,paid_search
+C03080,Manaus,paid_search
+C03081,Salvador,paid_search
+C03082,Fortaleza,organic
+C03083,Sao Paulo,organic
+C03084,Curitiba,organic
+C03085,Salvador,social_media
+C03086,Porto Alegre,social_media
+C03087,Belo Horizonte,email
+C03088,Sao Paulo,direct
+C03089,Curitiba,organic
+C03090,Rio de Janeiro,referral
+C03091,Belo Horizonte,referral
+C03092,Manaus,paid_search
+C03093,Belo Horizonte,social_media
+C03094,Recife,email
+C03095,Sao Paulo,paid_search
+C03096,Porto Alegre,referral
+C03097,Manaus,organic
+C03098,Sao Paulo,organic
+C03099,Sao Paulo,paid_search
+C03100,Belo Horizonte,social_media
+C03101,Sao Paulo,direct
+C03102,Salvador,email
+C03103,Fortaleza,paid_search
+C03104,Belo Horizonte,organic
+C03105,Rio de Janeiro,direct
+C03106,Belo Horizonte,social_media
+C03107,Salvador,organic
+C03108,Sao Paulo,paid_search
+C03109,Curitiba,direct
+C03110,Curitiba,direct
+C03111,Porto Alegre,paid_search
+C03112,Sao Paulo,paid_search
+C03113,Salvador,email
+C03114,Sao Paulo,social_media
+C03115,Sao Paulo,paid_search
+C03116,Fortaleza,organic
+C03117,Salvador,direct
+C03118,Sao Paulo,organic
+C03119,Rio de Janeiro,organic
+C03120,Sao Paulo,paid_search
+C03121,Rio de Janeiro,organic
+C03122,Rio de Janeiro,social_media
+C03123,Sao Paulo,organic
+C03124,Belo Horizonte,social_media
+C03125,Salvador,organic
+C03126,Curitiba,organic
+C03127,Porto Alegre,organic
+C03128,Sao Paulo,email
+C03129,Manaus,referral
+C03130,Recife,organic
+C03131,Recife,direct
+C03132,Recife,social_media
+C03133,Fortaleza,email
+C03134,Brasilia,paid_search
+C03135,Sao Paulo,social_media
+C03136,Curitiba,organic
+C03137,Salvador,paid_search
+C03138,Salvador,email
+C03139,Brasilia,paid_search
+C03140,Sao Paulo,organic
+C03141,Rio de Janeiro,organic
+C03142,Fortaleza,direct
+C03143,Curitiba,social_media
+C03144,Brasilia,paid_search
+C03145,Rio de Janeiro,email
+C03146,Rio de Janeiro,organic
+C03147,Fortaleza,paid_search
+C03148,Porto Alegre,email
+C03149,Recife,paid_search
+C03150,Belo Horizonte,organic
+C03151,Porto Alegre,paid_search
+C03152,Rio de Janeiro,referral
+C03153,Salvador,organic
+C03154,Belo Horizonte,email
+C03155,Belo Horizonte,direct
+C03156,Porto Alegre,organic
+C03157,Manaus,direct
+C03158,Sao Paulo,paid_search
+C03159,Recife,paid_search
+C03160,Rio de Janeiro,direct
+C03161,Belo Horizonte,email
+C03162,Sao Paulo,organic
+C03163,Rio de Janeiro,paid_search
+C03164,Brasilia,paid_search
+C03165,Sao Paulo,paid_search
+C03166,Brasilia,paid_search
+C03167,Fortaleza,organic
+C03168,Sao Paulo,social_media
+C03169,Salvador,paid_search
+C03170,Belo Horizonte,organic
+C03171,Porto Alegre,direct
+C03172,Rio de Janeiro,direct
+C03173,Sao Paulo,paid_search
+C03174,Sao Paulo,organic
+C03175,Sao Paulo,social_media
+C03176,Sao Paulo,organic
+C03177,Porto Alegre,organic
+C03178,Fortaleza,direct
+C03179,Recife,organic
+C03180,Porto Alegre,organic
+C03181,Sao Paulo,organic
+C03182,Rio de Janeiro,organic
+C03183,Rio de Janeiro,organic
+C03184,Rio de Janeiro,email
+C03185,Brasilia,organic
+C03186,Brasilia,organic
+C03187,Rio de Janeiro,organic
+C03188,Rio de Janeiro,email
+C03189,Recife,paid_search
+C03190,Recife,paid_search
+C03191,Rio de Janeiro,referral
+C03192,Fortaleza,paid_search
+C03193,Manaus,paid_search
+C03194,Rio de Janeiro,organic
+C03195,Rio de Janeiro,paid_search
+C03196,Brasilia,paid_search
+C03197,Manaus,social_media
+C03198,Fortaleza,organic
+C03199,Sao Paulo,social_media
+C03200,Belo Horizonte,organic
+C03201,Brasilia,organic
+C03202,Brasilia,paid_search
+C03203,Sao Paulo,email
+C03204,Fortaleza,paid_search
+C03205,Porto Alegre,social_media
+C03206,Recife,organic
+C03207,Fortaleza,organic
+C03208,Salvador,organic
+C03209,Belo Horizonte,paid_search
+C03210,Curitiba,organic
+C03211,Sao Paulo,organic
+C03212,Porto Alegre,direct
+C03213,Sao Paulo,organic
+C03214,Salvador,social_media
+C03215,Sao Paulo,paid_search
+C03216,Sao Paulo,paid_search
+C03217,Sao Paulo,social_media
+C03218,Sao Paulo,paid_search
+C03219,Salvador,organic
+C03220,Salvador,direct
+C03221,Brasilia,referral
+C03222,Sao Paulo,organic
+C03223,Sao Paulo,organic
+C03224,Sao Paulo,referral
+C03225,Sao Paulo,paid_search
+C03226,Fortaleza,social_media
+C03227,Sao Paulo,paid_search
+C03228,Rio de Janeiro,organic
+C03229,Sao Paulo,social_media
+C03230,Sao Paulo,paid_search
+C03231,Brasilia,organic
+C03232,Curitiba,paid_search
+C03233,Rio de Janeiro,direct
+C03234,Sao Paulo,social_media
+C03235,Belo Horizonte,organic
+C03236,Sao Paulo,paid_search
+C03237,Sao Paulo,direct
+C03238,Manaus,direct
+C03239,Curitiba,social_media
+C03240,Curitiba,organic
+C03241,Belo Horizonte,direct
+C03242,Belo Horizonte,social_media
+C03243,Brasilia,organic
+C03244,Salvador,paid_search
+C03245,Salvador,paid_search
+C03246,Sao Paulo,social_media
+C03247,Brasilia,organic
+C03248,Belo Horizonte,social_media
+C03249,Fortaleza,referral
+C03250,Porto Alegre,direct
+C03251,Brasilia,email
+C03252,Sao Paulo,email
+C03253,Curitiba,organic
+C03254,Sao Paulo,social_media
+C03255,Rio de Janeiro,paid_search
+C03256,Sao Paulo,referral
+C03257,Salvador,organic
+C03258,Sao Paulo,email
+C03259,Belo Horizonte,social_media
+C03260,Fortaleza,direct
+C03261,Sao Paulo,organic
+C03262,Brasilia,organic
+C03263,Belo Horizonte,direct
+C03264,Sao Paulo,organic
+C03265,Recife,direct
+C03266,Sao Paulo,organic
+C03267,Belo Horizonte,social_media
+C03268,Curitiba,paid_search
+C03269,Porto Alegre,social_media
+C03270,Porto Alegre,social_media
+C03271,Rio de Janeiro,paid_search
+C03272,Sao Paulo,organic
+C03273,Salvador,organic
+C03274,Brasilia,social_media
+C03275,Recife,paid_search
+C03276,Recife,direct
+C03277,Recife,paid_search
+C03278,Brasilia,paid_search
+C03279,Rio de Janeiro,paid_search
+C03280,Recife,organic
+C03281,Belo Horizonte,paid_search
+C03282,Sao Paulo,email
+C03283,Recife,referral
+C03284,Fortaleza,paid_search
+C03285,Belo Horizonte,social_media
+C03286,Sao Paulo,referral
+C03287,Rio de Janeiro,paid_search
+C03288,Recife,organic
+C03289,Fortaleza,organic
+C03290,Sao Paulo,paid_search
+C03291,Sao Paulo,email
+C03292,Fortaleza,social_media
+C03293,Belo Horizonte,organic
+C03294,Brasilia,organic
+C03295,Manaus,direct
+C03296,Sao Paulo,referral
+C03297,Porto Alegre,social_media
+C03298,Sao Paulo,social_media
+C03299,Rio de Janeiro,organic
+C03300,Recife,referral
+C03301,Belo Horizonte,direct
+C03302,Manaus,organic
+C03303,Curitiba,direct
+C03304,Rio de Janeiro,organic
+C03305,Sao Paulo,organic
+C03306,Rio de Janeiro,organic
+C03307,Rio de Janeiro,organic
+C03308,Sao Paulo,paid_search
+C03309,Rio de Janeiro,paid_search
+C03310,Belo Horizonte,paid_search
+C03311,Salvador,paid_search
+C03312,Porto Alegre,organic
+C03313,Salvador,organic
+C03314,Sao Paulo,social_media
+C03315,Sao Paulo,paid_search
+C03316,Porto Alegre,organic
+C03317,Brasilia,referral
+C03318,Sao Paulo,direct
+C03319,Recife,referral
+C03320,Salvador,paid_search
+C03321,Brasilia,organic
+C03322,Sao Paulo,social_media
+C03323,Salvador,organic
+C03324,Curitiba,paid_search
+C03325,Recife,organic
+C03326,Salvador,referral
+C03327,Recife,organic
+C03328,Brasilia,referral
+C03329,Sao Paulo,referral
+C03330,Porto Alegre,paid_search
+C03331,Curitiba,direct
+C03332,Salvador,social_media
+C03333,Sao Paulo,direct
+C03334,Sao Paulo,paid_search
+C03335,Fortaleza,direct
+C03336,Salvador,paid_search
+C03337,Fortaleza,email
+C03338,Salvador,paid_search
+C03339,Curitiba,paid_search
+C03340,Porto Alegre,direct
+C03341,Fortaleza,referral
+C03342,Curitiba,social_media
+C03343,Porto Alegre,organic
+C03344,Sao Paulo,paid_search
+C03345,Belo Horizonte,email
+C03346,Salvador,direct
+C03347,Rio de Janeiro,direct
+C03348,Sao Paulo,organic
+C03349,Rio de Janeiro,paid_search
+C03350,Sao Paulo,social_media
+C03351,Sao Paulo,referral
+C03352,Belo Horizonte,organic
+C03353,Fortaleza,referral
+C03354,Brasilia,paid_search
+C03355,Sao Paulo,organic
+C03356,Sao Paulo,paid_search
+C03357,Salvador,organic
+C03358,Rio de Janeiro,paid_search
+C03359,Recife,organic
+C03360,Porto Alegre,organic
+C03361,Recife,direct
+C03362,Rio de Janeiro,organic
+C03363,Salvador,organic
+C03364,Rio de Janeiro,paid_search
+C03365,Manaus,paid_search
+C03366,Porto Alegre,direct
+C03367,Rio de Janeiro,paid_search
+C03368,Rio de Janeiro,direct
+C03369,Sao Paulo,social_media
+C03370,Salvador,organic
+C03371,Sao Paulo,organic
+C03372,Curitiba,paid_search
+C03373,Rio de Janeiro,paid_search
+C03374,Porto Alegre,direct
+C03375,Recife,social_media
+C03376,Recife,paid_search
+C03377,Salvador,organic
+C03378,Sao Paulo,organic
+C03379,Sao Paulo,social_media
+C03380,Salvador,paid_search
+C03381,Rio de Janeiro,paid_search
+C03382,Belo Horizonte,organic
+C03383,Sao Paulo,social_media
+C03384,Rio de Janeiro,referral
+C03385,Sao Paulo,organic
+C03386,Fortaleza,paid_search
+C03387,Sao Paulo,email
+C03388,Curitiba,paid_search
+C03389,Sao Paulo,social_media
+C03390,Porto Alegre,organic
+C03391,Rio de Janeiro,social_media
+C03392,Fortaleza,organic
+C03393,Fortaleza,email
+C03394,Rio de Janeiro,direct
+C03395,Fortaleza,direct
+C03396,Manaus,direct
+C03397,Recife,social_media
+C03398,Recife,paid_search
+C03399,Rio de Janeiro,referral
+C03400,Curitiba,email
+C03401,Sao Paulo,paid_search
+C03402,Sao Paulo,email
+C03403,Manaus,social_media
+C03404,Rio de Janeiro,paid_search
+C03405,Salvador,paid_search
+C03406,Recife,organic
+C03407,Fortaleza,organic
+C03408,Manaus,organic
+C03409,Sao Paulo,paid_search
+C03410,Sao Paulo,paid_search
+C03411,Belo Horizonte,paid_search
+C03412,Sao Paulo,email
+C03413,Sao Paulo,paid_search
+C03414,Rio de Janeiro,paid_search
+C03415,Recife,organic
+C03416,Curitiba,organic
+C03417,Rio de Janeiro,direct
+C03418,Porto Alegre,social_media
+C03419,Sao Paulo,direct
+C03420,Sao Paulo,organic
+C03421,Salvador,social_media
+C03422,Porto Alegre,organic
+C03423,Salvador,organic
+C03424,Sao Paulo,organic
+C03425,Recife,organic
+C03426,Curitiba,paid_search
+C03427,Curitiba,organic
+C03428,Porto Alegre,email
+C03429,Fortaleza,paid_search
+C03430,Curitiba,organic
+C03431,Curitiba,organic
+C03432,Manaus,social_media
+C03433,Salvador,organic
+C03434,Belo Horizonte,referral
+C03435,Salvador,email
+C03436,Belo Horizonte,organic
+C03437,Sao Paulo,paid_search
+C03438,Curitiba,organic
+C03439,Fortaleza,social_media
+C03440,Fortaleza,paid_search
+C03441,Rio de Janeiro,organic
+C03442,Brasilia,organic
+C03443,Sao Paulo,social_media
+C03444,Manaus,paid_search
+C03445,Manaus,organic
+C03446,Porto Alegre,social_media
+C03447,Recife,social_media
+C03448,Salvador,referral
+C03449,Curitiba,organic
+C03450,Sao Paulo,direct
+C03451,Belo Horizonte,social_media
+C03452,Porto Alegre,organic
+C03453,Porto Alegre,social_media
+C03454,Rio de Janeiro,paid_search
+C03455,Manaus,email
+C03456,Sao Paulo,organic
+C03457,Brasilia,social_media
+C03458,Salvador,paid_search
+C03459,Salvador,email
+C03460,Porto Alegre,paid_search
+C03461,Rio de Janeiro,email
+C03462,Sao Paulo,referral
+C03463,Porto Alegre,organic
+C03464,Curitiba,direct
+C03465,Sao Paulo,email
+C03466,Salvador,organic
+C03467,Belo Horizonte,paid_search
+C03468,Porto Alegre,paid_search
+C03469,Recife,organic
+C03470,Sao Paulo,organic
+C03471,Sao Paulo,organic
+C03472,Recife,organic
+C03473,Curitiba,paid_search
+C03474,Salvador,organic
+C03475,Recife,referral
+C03476,Recife,direct
+C03477,Manaus,organic
+C03478,Brasilia,social_media
+C03479,Brasilia,social_media
+C03480,Belo Horizonte,email
+C03481,Sao Paulo,organic
+C03482,Curitiba,organic
+C03483,Rio de Janeiro,email
+C03484,Fortaleza,email
+C03485,Curitiba,direct
+C03486,Curitiba,direct
+C03487,Rio de Janeiro,organic
+C03488,Sao Paulo,paid_search
+C03489,Sao Paulo,organic
+C03490,Belo Horizonte,organic
+C03491,Sao Paulo,direct
+C03492,Curitiba,organic
+C03493,Fortaleza,paid_search
+C03494,Fortaleza,email
+C03495,Porto Alegre,organic
+C03496,Sao Paulo,email
+C03497,Fortaleza,email
+C03498,Fortaleza,social_media
+C03499,Sao Paulo,organic
+C03500,Salvador,paid_search
+C03501,Rio de Janeiro,paid_search
+C03502,Recife,paid_search
+C03503,Manaus,organic
+C03504,Sao Paulo,email
+C03505,Fortaleza,organic
+C03506,Porto Alegre,direct
+C03507,Manaus,organic
+C03508,Belo Horizonte,social_media
+C03509,Recife,referral
+C03510,Sao Paulo,organic
+C03511,Rio de Janeiro,organic
+C03512,Sao Paulo,social_media
+C03513,Manaus,direct
+C03514,Recife,social_media
+C03515,Recife,paid_search
+C03516,Manaus,organic
+C03517,Sao Paulo,email
+C03518,Rio de Janeiro,email
+C03519,Sao Paulo,paid_search
+C03520,Sao Paulo,referral
+C03521,Sao Paulo,paid_search
+C03522,Belo Horizonte,paid_search
+C03523,Rio de Janeiro,organic
+C03524,Sao Paulo,paid_search
+C03525,Sao Paulo,paid_search
+C03526,Sao Paulo,organic
+C03527,Manaus,paid_search
+C03528,Salvador,direct
+C03529,Manaus,social_media
+C03530,Belo Horizonte,social_media
+C03531,Rio de Janeiro,referral
+C03532,Recife,organic
+C03533,Rio de Janeiro,social_media
+C03534,Rio de Janeiro,direct
+C03535,Sao Paulo,paid_search
+C03536,Sao Paulo,paid_search
+C03537,Rio de Janeiro,organic
+C03538,Rio de Janeiro,referral
+C03539,Porto Alegre,paid_search
+C03540,Sao Paulo,referral
+C03541,Sao Paulo,social_media
+C03542,Recife,social_media
+C03543,Sao Paulo,direct
+C03544,Rio de Janeiro,social_media
+C03545,Fortaleza,paid_search
+C03546,Sao Paulo,paid_search
+C03547,Sao Paulo,direct
+C03548,Brasilia,paid_search
+C03549,Rio de Janeiro,paid_search
+C03550,Curitiba,organic
+C03551,Recife,referral
+C03552,Sao Paulo,organic
+C03553,Curitiba,social_media
+C03554,Brasilia,paid_search
+C03555,Sao Paulo,paid_search
+C03556,Porto Alegre,social_media
+C03557,Rio de Janeiro,organic
+C03558,Brasilia,social_media
+C03559,Sao Paulo,direct
+C03560,Belo Horizonte,referral
+C03561,Rio de Janeiro,organic
+C03562,Recife,referral
+C03563,Sao Paulo,social_media
+C03564,Belo Horizonte,referral
+C03565,Belo Horizonte,paid_search
+C03566,Salvador,paid_search
+C03567,Curitiba,referral
+C03568,Porto Alegre,referral
+C03569,Salvador,paid_search
+C03570,Fortaleza,organic
+C03571,Rio de Janeiro,paid_search
+C03572,Brasilia,paid_search
+C03573,Recife,organic
+C03574,Manaus,organic
+C03575,Fortaleza,referral
+C03576,Rio de Janeiro,organic
+C03577,Sao Paulo,social_media
+C03578,Brasilia,organic
+C03579,Salvador,paid_search
+C03580,Brasilia,organic
+C03581,Brasilia,organic
+C03582,Recife,direct
+C03583,Rio de Janeiro,referral
+C03584,Fortaleza,organic
+C03585,Belo Horizonte,paid_search
+C03586,Rio de Janeiro,paid_search
+C03587,Belo Horizonte,referral
+C03588,Salvador,direct
+C03589,Sao Paulo,paid_search
+C03590,Sao Paulo,social_media
+C03591,Manaus,referral
+C03592,Sao Paulo,organic
+C03593,Curitiba,paid_search
+C03594,Curitiba,referral
+C03595,Brasilia,direct
+C03596,Porto Alegre,paid_search
+C03597,Sao Paulo,paid_search
+C03598,Brasilia,paid_search
+C03599,Rio de Janeiro,paid_search
+C03600,Porto Alegre,social_media
+C03601,Sao Paulo,paid_search
+C03602,Curitiba,direct
+C03603,Sao Paulo,referral
+C03604,Rio de Janeiro,organic
+C03605,Sao Paulo,paid_search
+C03606,Sao Paulo,paid_search
+C03607,Recife,social_media
+C03608,Rio de Janeiro,organic
+C03609,Fortaleza,social_media
+C03610,Manaus,referral
+C03611,Curitiba,paid_search
+C03612,Sao Paulo,referral
+C03613,Rio de Janeiro,email
+C03614,Recife,organic
+C03615,Rio de Janeiro,organic
+C03616,Sao Paulo,email
+C03617,Curitiba,email
+C03618,Recife,organic
+C03619,Recife,organic
+C03620,Sao Paulo,organic
+C03621,Porto Alegre,email
+C03622,Sao Paulo,organic
+C03623,Sao Paulo,paid_search
+C03624,Fortaleza,referral
+C03625,Rio de Janeiro,organic
+C03626,Rio de Janeiro,social_media
+C03627,Sao Paulo,organic
+C03628,Fortaleza,referral
+C03629,Recife,organic
+C03630,Porto Alegre,social_media
+C03631,Salvador,social_media
+C03632,Sao Paulo,organic
+C03633,Belo Horizonte,organic
+C03634,Rio de Janeiro,paid_search
+C03635,Sao Paulo,organic
+C03636,Brasilia,direct
+C03637,Fortaleza,direct
+C03638,Sao Paulo,paid_search
+C03639,Rio de Janeiro,social_media
+C03640,Sao Paulo,social_media
+C03641,Sao Paulo,referral
+C03642,Fortaleza,paid_search
+C03643,Belo Horizonte,organic
+C03644,Belo Horizonte,organic
+C03645,Salvador,paid_search
+C03646,Sao Paulo,paid_search
+C03647,Brasilia,paid_search
+C03648,Belo Horizonte,organic
+C03649,Curitiba,direct
+C03650,Manaus,organic
+C03651,Salvador,organic
+C03652,Belo Horizonte,paid_search
+C03653,Recife,organic
+C03654,Sao Paulo,social_media
+C03655,Sao Paulo,paid_search
+C03656,Sao Paulo,paid_search
+C03657,Rio de Janeiro,paid_search
+C03658,Brasilia,organic
+C03659,Curitiba,organic
+C03660,Fortaleza,referral
+C03661,Brasilia,paid_search
+C03662,Brasilia,paid_search
+C03663,Sao Paulo,organic
+C03664,Sao Paulo,paid_search
+C03665,Brasilia,social_media
+C03666,Belo Horizonte,social_media
+C03667,Recife,direct
+C03668,Sao Paulo,organic
+C03669,Sao Paulo,organic
+C03670,Belo Horizonte,direct
+C03671,Sao Paulo,email
+C03672,Sao Paulo,organic
+C03673,Salvador,paid_search
+C03674,Sao Paulo,organic
+C03675,Curitiba,organic
+C03676,Rio de Janeiro,paid_search
+C03677,Sao Paulo,organic
+C03678,Rio de Janeiro,direct
+C03679,Recife,paid_search
+C03680,Belo Horizonte,organic
+C03681,Salvador,organic
+C03682,Sao Paulo,direct
+C03683,Salvador,organic
+C03684,Sao Paulo,social_media
+C03685,Porto Alegre,paid_search
+C03686,Curitiba,social_media
+C03687,Fortaleza,paid_search
+C03688,Rio de Janeiro,organic
+C03689,Sao Paulo,organic
+C03690,Sao Paulo,organic
+C03691,Recife,paid_search
+C03692,Brasilia,social_media
+C03693,Salvador,organic
+C03694,Sao Paulo,organic
+C03695,Rio de Janeiro,paid_search
+C03696,Sao Paulo,social_media
+C03697,Manaus,email
+C03698,Porto Alegre,social_media
+C03699,Fortaleza,paid_search
+C03700,Rio de Janeiro,social_media
+C03701,Curitiba,email
+C03702,Porto Alegre,referral
+C03703,Rio de Janeiro,paid_search
+C03704,Recife,organic
+C03705,Manaus,organic
+C03706,Fortaleza,paid_search
+C03707,Salvador,direct
+C03708,Rio de Janeiro,paid_search
+C03709,Rio de Janeiro,organic
+C03710,Manaus,direct
+C03711,Sao Paulo,direct
+C03712,Salvador,organic
+C03713,Salvador,social_media
+C03714,Porto Alegre,paid_search
+C03715,Manaus,referral
+C03716,Rio de Janeiro,referral
+C03717,Rio de Janeiro,paid_search
+C03718,Sao Paulo,social_media
+C03719,Belo Horizonte,referral
+C03720,Rio de Janeiro,paid_search
+C03721,Rio de Janeiro,paid_search
+C03722,Recife,direct
+C03723,Manaus,organic
+C03724,Sao Paulo,paid_search
+C03725,Rio de Janeiro,referral
+C03726,Fortaleza,direct
+C03727,Sao Paulo,paid_search
+C03728,Sao Paulo,organic
+C03729,Sao Paulo,paid_search
+C03730,Curitiba,organic
+C03731,Sao Paulo,organic
+C03732,Manaus,direct
+C03733,Belo Horizonte,organic
+C03734,Brasilia,paid_search
+C03735,Rio de Janeiro,paid_search
+C03736,Belo Horizonte,email
+C03737,Porto Alegre,paid_search
+C03738,Salvador,organic
+C03739,Salvador,organic
+C03740,Curitiba,social_media
+C03741,Fortaleza,social_media
+C03742,Recife,paid_search
+C03743,Salvador,paid_search
+C03744,Sao Paulo,organic
+C03745,Sao Paulo,paid_search
+C03746,Sao Paulo,paid_search
+C03747,Porto Alegre,organic
+C03748,Belo Horizonte,organic
+C03749,Belo Horizonte,organic
+C03750,Fortaleza,organic
+C03751,Fortaleza,social_media
+C03752,Fortaleza,organic
+C03753,Rio de Janeiro,organic
+C03754,Salvador,organic
+C03755,Rio de Janeiro,email
+C03756,Sao Paulo,referral
+C03757,Sao Paulo,organic
+C03758,Rio de Janeiro,paid_search
+C03759,Belo Horizonte,organic
+C03760,Recife,paid_search
+C03761,Sao Paulo,organic
+C03762,Salvador,social_media
+C03763,Brasilia,paid_search
+C03764,Rio de Janeiro,referral
+C03765,Brasilia,organic
+C03766,Rio de Janeiro,direct
+C03767,Curitiba,direct
+C03768,Belo Horizonte,organic
+C03769,Sao Paulo,paid_search
+C03770,Sao Paulo,organic
+C03771,Brasilia,organic
+C03772,Fortaleza,organic
+C03773,Rio de Janeiro,social_media
+C03774,Salvador,paid_search
+C03775,Porto Alegre,email
+C03776,Fortaleza,organic
+C03777,Recife,email
+C03778,Curitiba,organic
+C03779,Porto Alegre,direct
+C03780,Fortaleza,paid_search
+C03781,Belo Horizonte,organic
+C03782,Rio de Janeiro,referral
+C03783,Sao Paulo,paid_search
+C03784,Recife,social_media
+C03785,Recife,social_media
+C03786,Sao Paulo,paid_search
+C03787,Curitiba,paid_search
+C03788,Belo Horizonte,direct
+C03789,Sao Paulo,organic
+C03790,Manaus,social_media
+C03791,Sao Paulo,referral
+C03792,Sao Paulo,organic
+C03793,Curitiba,organic
+C03794,Salvador,direct
+C03795,Sao Paulo,paid_search
+C03796,Porto Alegre,paid_search
+C03797,Brasilia,organic
+C03798,Sao Paulo,paid_search
+C03799,Sao Paulo,organic
+C03800,Curitiba,paid_search
+C03801,Rio de Janeiro,direct
+C03802,Manaus,organic
+C03803,Recife,paid_search
+C03804,Manaus,email
+C03805,Rio de Janeiro,social_media
+C03806,Manaus,referral
+C03807,Belo Horizonte,paid_search
+C03808,Rio de Janeiro,direct
+C03809,Sao Paulo,organic
+C03810,Sao Paulo,organic
+C03811,Salvador,organic
+C03812,Belo Horizonte,paid_search
+C03813,Sao Paulo,referral
+C03814,Curitiba,paid_search
+C03815,Rio de Janeiro,social_media
+C03816,Curitiba,direct
+C03817,Rio de Janeiro,social_media
+C03818,Recife,paid_search
+C03819,Recife,social_media
+C03820,Belo Horizonte,paid_search
+C03821,Rio de Janeiro,organic
+C03822,Rio de Janeiro,email
+C03823,Recife,organic
+C03824,Rio de Janeiro,organic
+C03825,Sao Paulo,referral
+C03826,Sao Paulo,paid_search
+C03827,Belo Horizonte,social_media
+C03828,Brasilia,paid_search
+C03829,Recife,paid_search
+C03830,Sao Paulo,organic
+C03831,Rio de Janeiro,paid_search
+C03832,Recife,paid_search
+C03833,Recife,direct
+C03834,Rio de Janeiro,paid_search
+C03835,Belo Horizonte,email
+C03836,Rio de Janeiro,organic
+C03837,Fortaleza,paid_search
+C03838,Sao Paulo,social_media
+C03839,Manaus,email
+C03840,Porto Alegre,organic
+C03841,Brasilia,social_media
+C03842,Sao Paulo,referral
+C03843,Belo Horizonte,organic
+C03844,Belo Horizonte,referral
+C03845,Sao Paulo,organic
+C03846,Porto Alegre,direct
+C03847,Manaus,email
+C03848,Curitiba,social_media
+C03849,Salvador,paid_search
+C03850,Sao Paulo,organic
+C03851,Belo Horizonte,email
+C03852,Sao Paulo,paid_search
+C03853,Curitiba,organic
+C03854,Manaus,social_media
+C03855,Porto Alegre,paid_search
+C03856,Sao Paulo,organic
+C03857,Rio de Janeiro,organic
+C03858,Brasilia,organic
+C03859,Belo Horizonte,social_media
+C03860,Recife,social_media
+C03861,Recife,paid_search
+C03862,Curitiba,direct
+C03863,Rio de Janeiro,referral
+C03864,Rio de Janeiro,social_media
+C03865,Sao Paulo,organic
+C03866,Rio de Janeiro,social_media
+C03867,Belo Horizonte,paid_search
+C03868,Porto Alegre,social_media
+C03869,Porto Alegre,social_media
+C03870,Sao Paulo,paid_search
+C03871,Belo Horizonte,referral
+C03872,Sao Paulo,organic
+C03873,Sao Paulo,social_media
+C03874,Recife,organic
+C03875,Sao Paulo,email
+C03876,Belo Horizonte,organic
+C03877,Sao Paulo,organic
+C03878,Fortaleza,paid_search
+C03879,Curitiba,paid_search
+C03880,Sao Paulo,organic
+C03881,Brasilia,social_media
+C03882,Salvador,paid_search
+C03883,Manaus,organic
+C03884,Sao Paulo,paid_search
+C03885,Fortaleza,direct
+C03886,Manaus,social_media
+C03887,Fortaleza,direct
+C03888,Porto Alegre,social_media
+C03889,Porto Alegre,paid_search
+C03890,Belo Horizonte,organic
+C03891,Salvador,organic
+C03892,Brasilia,referral
+C03893,Porto Alegre,email
+C03894,Belo Horizonte,paid_search
+C03895,Salvador,organic
+C03896,Recife,organic
+C03897,Sao Paulo,paid_search
+C03898,Recife,social_media
+C03899,Brasilia,organic
+C03900,Recife,email
+C03901,Belo Horizonte,paid_search
+C03902,Rio de Janeiro,referral
+C03903,Fortaleza,direct
+C03904,Rio de Janeiro,direct
+C03905,Recife,social_media
+C03906,Brasilia,social_media
+C03907,Brasilia,social_media
+C03908,Rio de Janeiro,social_media
+C03909,Curitiba,social_media
+C03910,Rio de Janeiro,email
+C03911,Sao Paulo,direct
+C03912,Rio de Janeiro,direct
+C03913,Sao Paulo,referral
+C03914,Manaus,organic
+C03915,Manaus,organic
+C03916,Belo Horizonte,paid_search
+C03917,Salvador,paid_search
+C03918,Rio de Janeiro,referral
+C03919,Porto Alegre,paid_search
+C03920,Recife,social_media
+C03921,Manaus,paid_search
+C03922,Belo Horizonte,organic
+C03923,Recife,social_media
+C03924,Rio de Janeiro,referral
+C03925,Manaus,organic
+C03926,Sao Paulo,social_media
+C03927,Curitiba,social_media
+C03928,Porto Alegre,organic
+C03929,Porto Alegre,organic
+C03930,Sao Paulo,email
+C03931,Manaus,paid_search
+C03932,Sao Paulo,organic
+C03933,Porto Alegre,organic
+C03934,Sao Paulo,social_media
+C03935,Rio de Janeiro,social_media
+C03936,Brasilia,social_media
+C03937,Belo Horizonte,organic
+C03938,Sao Paulo,referral
+C03939,Sao Paulo,paid_search
+C03940,Belo Horizonte,paid_search
+C03941,Salvador,paid_search
+C03942,Fortaleza,paid_search
+C03943,Sao Paulo,referral
+C03944,Belo Horizonte,email
+C03945,Sao Paulo,paid_search
+C03946,Sao Paulo,referral
+C03947,Porto Alegre,direct
+C03948,Curitiba,email
+C03949,Sao Paulo,organic
+C03950,Sao Paulo,social_media
+C03951,Sao Paulo,organic
+C03952,Recife,referral
+C03953,Manaus,organic
+C03954,Sao Paulo,social_media
+C03955,Sao Paulo,paid_search
+C03956,Fortaleza,paid_search
+C03957,Fortaleza,social_media
+C03958,Belo Horizonte,referral
+C03959,Sao Paulo,social_media
+C03960,Sao Paulo,referral
+C03961,Curitiba,organic
+C03962,Belo Horizonte,paid_search
+C03963,Sao Paulo,paid_search
+C03964,Curitiba,organic
+C03965,Sao Paulo,social_media
+C03966,Recife,social_media
+C03967,Rio de Janeiro,social_media
+C03968,Sao Paulo,direct
+C03969,Curitiba,social_media
+C03970,Belo Horizonte,organic
+C03971,Manaus,organic
+C03972,Brasilia,social_media
+C03973,Rio de Janeiro,organic
+C03974,Salvador,organic
+C03975,Rio de Janeiro,paid_search
+C03976,Fortaleza,social_media
+C03977,Rio de Janeiro,paid_search
+C03978,Brasilia,direct
+C03979,Sao Paulo,social_media
+C03980,Belo Horizonte,paid_search
+C03981,Recife,direct
+C03982,Recife,social_media
+C03983,Sao Paulo,social_media
+C03984,Sao Paulo,social_media
+C03985,Recife,organic
+C03986,Fortaleza,social_media
+C03987,Sao Paulo,paid_search
+C03988,Belo Horizonte,email
+C03989,Rio de Janeiro,direct
+C03990,Fortaleza,social_media
+C03991,Sao Paulo,organic
+C03992,Sao Paulo,organic
+C03993,Salvador,paid_search
+C03994,Sao Paulo,paid_search
+C03995,Brasilia,organic
+C03996,Belo Horizonte,paid_search
+C03997,Rio de Janeiro,organic
+C03998,Belo Horizonte,email
+C03999,Brasilia,organic
+C04000,Sao Paulo,email
+C04001,Curitiba,referral
+C04002,Recife,paid_search
+C04003,Salvador,direct
+C04004,Sao Paulo,paid_search
+C04005,Sao Paulo,social_media
+C04006,Rio de Janeiro,paid_search
+C04007,Rio de Janeiro,paid_search
+C04008,Belo Horizonte,social_media
+C04009,Porto Alegre,paid_search
+C04010,Sao Paulo,social_media
+C04011,Sao Paulo,organic
+C04012,Belo Horizonte,paid_search
+C04013,Salvador,organic
+C04014,Sao Paulo,organic
+C04015,Porto Alegre,organic
+C04016,Rio de Janeiro,organic
+C04017,Fortaleza,organic
+C04018,Fortaleza,direct
+C04019,Rio de Janeiro,organic
+C04020,Sao Paulo,social_media
+C04021,Belo Horizonte,organic
+C04022,Sao Paulo,referral
+C04023,Porto Alegre,paid_search
+C04024,Recife,paid_search
+C04025,Porto Alegre,paid_search
+C04026,Recife,paid_search
+C04027,Belo Horizonte,social_media
+C04028,Sao Paulo,organic
+C04029,Salvador,email
+C04030,Rio de Janeiro,paid_search
+C04031,Porto Alegre,paid_search
+C04032,Rio de Janeiro,direct
+C04033,Sao Paulo,paid_search
+C04034,Manaus,referral
+C04035,Sao Paulo,paid_search
+C04036,Manaus,direct
+C04037,Manaus,organic
+C04038,Recife,referral
+C04039,Porto Alegre,direct
+C04040,Curitiba,organic
+C04041,Fortaleza,organic
+C04042,Rio de Janeiro,paid_search
+C04043,Belo Horizonte,email
+C04044,Curitiba,organic
+C04045,Belo Horizonte,paid_search
+C04046,Belo Horizonte,organic
+C04047,Rio de Janeiro,paid_search
+C04048,Curitiba,social_media
+C04049,Recife,email
+C04050,Sao Paulo,paid_search
+C04051,Manaus,direct
+C04052,Salvador,paid_search
+C04053,Recife,organic
+C04054,Curitiba,paid_search
+C04055,Recife,social_media
+C04056,Sao Paulo,email
+C04057,Recife,referral
+C04058,Sao Paulo,organic
+C04059,Fortaleza,organic
+C04060,Manaus,organic
+C04061,Rio de Janeiro,email
+C04062,Sao Paulo,referral
+C04063,Salvador,direct
+C04064,Rio de Janeiro,paid_search
+C04065,Fortaleza,paid_search
+C04066,Sao Paulo,paid_search
+C04067,Sao Paulo,organic
+C04068,Manaus,paid_search
+C04069,Porto Alegre,organic
+C04070,Recife,organic
+C04071,Rio de Janeiro,referral
+C04072,Porto Alegre,direct
+C04073,Curitiba,paid_search
+C04074,Curitiba,paid_search
+C04075,Porto Alegre,paid_search
+C04076,Curitiba,direct
+C04077,Belo Horizonte,direct
+C04078,Rio de Janeiro,direct
+C04079,Salvador,direct
+C04080,Sao Paulo,organic
+C04081,Salvador,paid_search
+C04082,Sao Paulo,paid_search
+C04083,Porto Alegre,paid_search
+C04084,Salvador,direct
+C04085,Sao Paulo,paid_search
+C04086,Sao Paulo,organic
+C04087,Sao Paulo,paid_search
+C04088,Curitiba,email
+C04089,Recife,organic
+C04090,Sao Paulo,social_media
+C04091,Salvador,paid_search
+C04092,Rio de Janeiro,organic
+C04093,Brasilia,paid_search
+C04094,Fortaleza,direct
+C04095,Rio de Janeiro,paid_search
+C04096,Belo Horizonte,referral
+C04097,Sao Paulo,organic
+C04098,Sao Paulo,organic
+C04099,Rio de Janeiro,email
+C04100,Sao Paulo,paid_search
+C04101,Porto Alegre,social_media
+C04102,Belo Horizonte,direct
+C04103,Brasilia,paid_search
+C04104,Sao Paulo,direct
+C04105,Rio de Janeiro,organic
+C04106,Porto Alegre,organic
+C04107,Manaus,organic
+C04108,Sao Paulo,direct
+C04109,Fortaleza,organic
+C04110,Curitiba,direct
+C04111,Curitiba,email
+C04112,Brasilia,paid_search
+C04113,Sao Paulo,paid_search
+C04114,Sao Paulo,paid_search
+C04115,Curitiba,paid_search
+C04116,Rio de Janeiro,paid_search
+C04117,Fortaleza,social_media
+C04118,Belo Horizonte,email
+C04119,Sao Paulo,email
+C04120,Salvador,referral
+C04121,Rio de Janeiro,referral
+C04122,Brasilia,paid_search
+C04123,Salvador,social_media
+C04124,Fortaleza,referral
+C04125,Recife,paid_search
+C04126,Porto Alegre,email
+C04127,Porto Alegre,paid_search
+C04128,Manaus,social_media
+C04129,Rio de Janeiro,direct
+C04130,Sao Paulo,email
+C04131,Rio de Janeiro,organic
+C04132,Sao Paulo,direct
+C04133,Porto Alegre,paid_search
+C04134,Porto Alegre,organic
+C04135,Curitiba,direct
+C04136,Sao Paulo,social_media
+C04137,Salvador,social_media
+C04138,Rio de Janeiro,paid_search
+C04139,Porto Alegre,paid_search
+C04140,Curitiba,social_media
+C04141,Rio de Janeiro,paid_search
+C04142,Sao Paulo,organic
+C04143,Sao Paulo,email
+C04144,Recife,paid_search
+C04145,Fortaleza,direct
+C04146,Porto Alegre,paid_search
+C04147,Sao Paulo,paid_search
+C04148,Belo Horizonte,paid_search
+C04149,Salvador,paid_search
+C04150,Recife,paid_search
+C04151,Sao Paulo,paid_search
+C04152,Sao Paulo,paid_search
+C04153,Salvador,organic
+C04154,Rio de Janeiro,paid_search
+C04155,Rio de Janeiro,organic
+C04156,Sao Paulo,organic
+C04157,Brasilia,email
+C04158,Recife,social_media
+C04159,Manaus,social_media
+C04160,Curitiba,paid_search
+C04161,Brasilia,referral
+C04162,Sao Paulo,social_media
+C04163,Brasilia,direct
+C04164,Rio de Janeiro,paid_search
+C04165,Curitiba,email
+C04166,Rio de Janeiro,referral
+C04167,Sao Paulo,referral
+C04168,Sao Paulo,organic
+C04169,Rio de Janeiro,organic
+C04170,Sao Paulo,organic
+C04171,Sao Paulo,organic
+C04172,Manaus,referral
+C04173,Belo Horizonte,organic
+C04174,Brasilia,organic
+C04175,Fortaleza,organic
+C04176,Manaus,organic
+C04177,Curitiba,organic
+C04178,Recife,direct
+C04179,Rio de Janeiro,social_media
+C04180,Rio de Janeiro,organic
+C04181,Belo Horizonte,paid_search
+C04182,Porto Alegre,paid_search
+C04183,Porto Alegre,organic
+C04184,Rio de Janeiro,social_media
+C04185,Sao Paulo,direct
+C04186,Porto Alegre,direct
+C04187,Sao Paulo,direct
+C04188,Curitiba,organic
+C04189,Salvador,email
+C04190,Salvador,direct
+C04191,Salvador,referral
+C04192,Fortaleza,organic
+C04193,Brasilia,email
+C04194,Salvador,direct
+C04195,Curitiba,referral
+C04196,Sao Paulo,organic
+C04197,Sao Paulo,direct
+C04198,Rio de Janeiro,email
+C04199,Belo Horizonte,social_media
+C04200,Curitiba,social_media
+C04201,Recife,email
+C04202,Sao Paulo,paid_search
+C04203,Sao Paulo,social_media
+C04204,Manaus,paid_search
+C04205,Sao Paulo,email
+C04206,Brasilia,organic
+C04207,Curitiba,paid_search
+C04208,Brasilia,social_media
+C04209,Sao Paulo,direct
+C04210,Sao Paulo,social_media
+C04211,Sao Paulo,referral
+C04212,Curitiba,email
+C04213,Brasilia,organic
+C04214,Sao Paulo,paid_search
+C04215,Porto Alegre,organic
+C04216,Recife,paid_search
+C04217,Sao Paulo,paid_search
+C04218,Brasilia,referral
+C04219,Salvador,referral
+C04220,Rio de Janeiro,organic
+C04221,Rio de Janeiro,organic
+C04222,Curitiba,social_media
+C04223,Fortaleza,paid_search
+C04224,Recife,organic
+C04225,Curitiba,referral
+C04226,Salvador,email
+C04227,Rio de Janeiro,paid_search
+C04228,Porto Alegre,referral
+C04229,Belo Horizonte,paid_search
+C04230,Sao Paulo,direct
+C04231,Salvador,paid_search
+C04232,Curitiba,organic
+C04233,Rio de Janeiro,email
+C04234,Fortaleza,paid_search
+C04235,Sao Paulo,direct
+C04236,Rio de Janeiro,paid_search
+C04237,Sao Paulo,organic
+C04238,Salvador,organic
+C04239,Salvador,paid_search
+C04240,Rio de Janeiro,social_media
+C04241,Porto Alegre,paid_search
+C04242,Belo Horizonte,social_media
+C04243,Salvador,social_media
+C04244,Belo Horizonte,direct
+C04245,Belo Horizonte,paid_search
+C04246,Manaus,referral
+C04247,Rio de Janeiro,paid_search
+C04248,Sao Paulo,paid_search
+C04249,Curitiba,organic
+C04250,Manaus,paid_search
+C04251,Rio de Janeiro,organic
+C04252,Sao Paulo,social_media
+C04253,Rio de Janeiro,organic
+C04254,Brasilia,paid_search
+C04255,Sao Paulo,direct
+C04256,Porto Alegre,paid_search
+C04257,Manaus,organic
+C04258,Belo Horizonte,organic
+C04259,Rio de Janeiro,direct
+C04260,Belo Horizonte,organic
+C04261,Sao Paulo,paid_search
+C04262,Fortaleza,paid_search
+C04263,Belo Horizonte,social_media
+C04264,Rio de Janeiro,social_media
+C04265,Porto Alegre,direct
+C04266,Belo Horizonte,organic
+C04267,Porto Alegre,organic
+C04268,Sao Paulo,organic
+C04269,Recife,organic
+C04270,Manaus,organic
+C04271,Porto Alegre,paid_search
+C04272,Manaus,paid_search
+C04273,Sao Paulo,social_media
+C04274,Belo Horizonte,paid_search
+C04275,Curitiba,direct
+C04276,Curitiba,paid_search
+C04277,Belo Horizonte,organic
+C04278,Rio de Janeiro,paid_search
+C04279,Sao Paulo,organic
+C04280,Belo Horizonte,organic
+C04281,Sao Paulo,paid_search
+C04282,Salvador,email
+C04283,Sao Paulo,direct
+C04284,Sao Paulo,organic
+C04285,Brasilia,referral
+C04286,Curitiba,direct
+C04287,Fortaleza,social_media
+C04288,Curitiba,referral
+C04289,Rio de Janeiro,paid_search
+C04290,Recife,organic
+C04291,Brasilia,paid_search
+C04292,Sao Paulo,paid_search
+C04293,Curitiba,paid_search
+C04294,Fortaleza,social_media
+C04295,Belo Horizonte,email
+C04296,Rio de Janeiro,referral
+C04297,Sao Paulo,referral
+C04298,Sao Paulo,direct
+C04299,Belo Horizonte,email
+C04300,Curitiba,organic
+C04301,Sao Paulo,organic
+C04302,Manaus,paid_search
+C04303,Salvador,referral
+C04304,Curitiba,paid_search
+C04305,Recife,direct
+C04306,Sao Paulo,organic
+C04307,Belo Horizonte,organic
+C04308,Porto Alegre,direct
+C04309,Recife,organic
+C04310,Recife,paid_search
+C04311,Rio de Janeiro,organic
+C04312,Manaus,paid_search
+C04313,Sao Paulo,direct
+C04314,Fortaleza,paid_search
+C04315,Manaus,social_media
+C04316,Sao Paulo,organic
+C04317,Salvador,direct
+C04318,Sao Paulo,paid_search
+C04319,Belo Horizonte,social_media
+C04320,Brasilia,direct
+C04321,Curitiba,organic
+C04322,Manaus,referral
+C04323,Porto Alegre,social_media
+C04324,Brasilia,paid_search
+C04325,Recife,organic
+C04326,Manaus,email
+C04327,Sao Paulo,direct
+C04328,Manaus,organic
+C04329,Sao Paulo,paid_search
+C04330,Recife,direct
+C04331,Rio de Janeiro,social_media
+C04332,Sao Paulo,direct
+C04333,Belo Horizonte,paid_search
+C04334,Porto Alegre,direct
+C04335,Rio de Janeiro,paid_search
+C04336,Sao Paulo,organic
+C04337,Curitiba,social_media
+C04338,Fortaleza,email
+C04339,Rio de Janeiro,paid_search
+C04340,Sao Paulo,paid_search
+C04341,Belo Horizonte,social_media
+C04342,Sao Paulo,paid_search
+C04343,Recife,referral
+C04344,Recife,direct
+C04345,Curitiba,organic
+C04346,Rio de Janeiro,email
+C04347,Recife,direct
+C04348,Brasilia,referral
+C04349,Recife,social_media
+C04350,Porto Alegre,referral
+C04351,Recife,organic
+C04352,Curitiba,paid_search
+C04353,Belo Horizonte,referral
+C04354,Manaus,organic
+C04355,Brasilia,organic
+C04356,Curitiba,direct
+C04357,Sao Paulo,referral
+C04358,Porto Alegre,organic
+C04359,Curitiba,referral
+C04360,Sao Paulo,social_media
+C04361,Sao Paulo,paid_search
+C04362,Curitiba,referral
+C04363,Salvador,paid_search
+C04364,Brasilia,organic
+C04365,Sao Paulo,organic
+C04366,Porto Alegre,paid_search
+C04367,Sao Paulo,paid_search
+C04368,Belo Horizonte,direct
+C04369,Sao Paulo,direct
+C04370,Sao Paulo,social_media
+C04371,Sao Paulo,direct
+C04372,Rio de Janeiro,organic
+C04373,Sao Paulo,organic
+C04374,Belo Horizonte,referral
+C04375,Brasilia,organic
+C04376,Brasilia,organic
+C04377,Rio de Janeiro,social_media
+C04378,Recife,paid_search
+C04379,Sao Paulo,referral
+C04380,Brasilia,organic
+C04381,Sao Paulo,organic
+C04382,Sao Paulo,paid_search
+C04383,Curitiba,social_media
+C04384,Curitiba,paid_search
+C04385,Fortaleza,paid_search
+C04386,Curitiba,referral
+C04387,Manaus,referral
+C04388,Sao Paulo,organic
+C04389,Sao Paulo,paid_search
+C04390,Sao Paulo,paid_search
+C04391,Sao Paulo,email
+C04392,Brasilia,email
+C04393,Porto Alegre,organic
+C04394,Sao Paulo,direct
+C04395,Manaus,paid_search
+C04396,Recife,organic
+C04397,Rio de Janeiro,organic
+C04398,Sao Paulo,paid_search
+C04399,Sao Paulo,paid_search
+C04400,Sao Paulo,organic
+C04401,Sao Paulo,social_media
+C04402,Brasilia,organic
+C04403,Rio de Janeiro,social_media
+C04404,Rio de Janeiro,paid_search
+C04405,Manaus,organic
+C04406,Porto Alegre,paid_search
+C04407,Manaus,organic
+C04408,Sao Paulo,paid_search
+C04409,Rio de Janeiro,organic
+C04410,Brasilia,paid_search
+C04411,Sao Paulo,organic
+C04412,Sao Paulo,social_media
+C04413,Porto Alegre,direct
+C04414,Porto Alegre,organic
+C04415,Belo Horizonte,paid_search
+C04416,Brasilia,organic
+C04417,Belo Horizonte,social_media
+C04418,Sao Paulo,organic
+C04419,Rio de Janeiro,paid_search
+C04420,Sao Paulo,paid_search
+C04421,Sao Paulo,email
+C04422,Manaus,paid_search
+C04423,Curitiba,social_media
+C04424,Salvador,paid_search
+C04425,Rio de Janeiro,email
+C04426,Belo Horizonte,direct
+C04427,Sao Paulo,organic
+C04428,Sao Paulo,referral
+C04429,Sao Paulo,paid_search
+C04430,Recife,referral
+C04431,Porto Alegre,referral
+C04432,Brasilia,organic
+C04433,Belo Horizonte,direct
+C04434,Fortaleza,organic
+C04435,Sao Paulo,organic
+C04436,Rio de Janeiro,organic
+C04437,Rio de Janeiro,direct
+C04438,Recife,organic
+C04439,Manaus,organic
+C04440,Sao Paulo,direct
+C04441,Fortaleza,organic
+C04442,Recife,organic
+C04443,Sao Paulo,organic
+C04444,Belo Horizonte,paid_search
+C04445,Belo Horizonte,paid_search
+C04446,Manaus,organic
+C04447,Sao Paulo,email
+C04448,Recife,direct
+C04449,Rio de Janeiro,paid_search
+C04450,Salvador,paid_search
+C04451,Belo Horizonte,paid_search
+C04452,Curitiba,social_media
+C04453,Recife,organic
+C04454,Recife,organic
+C04455,Fortaleza,referral
+C04456,Sao Paulo,organic
+C04457,Salvador,paid_search
+C04458,Sao Paulo,referral
+C04459,Belo Horizonte,social_media
+C04460,Brasilia,paid_search
+C04461,Belo Horizonte,social_media
+C04462,Brasilia,organic
+C04463,Manaus,direct
+C04464,Sao Paulo,paid_search
+C04465,Porto Alegre,direct
+C04466,Belo Horizonte,email
+C04467,Sao Paulo,email
+C04468,Sao Paulo,referral
+C04469,Manaus,paid_search
+C04470,Fortaleza,paid_search
+C04471,Fortaleza,paid_search
+C04472,Manaus,social_media
+C04473,Sao Paulo,referral
+C04474,Rio de Janeiro,organic
+C04475,Porto Alegre,referral
+C04476,Brasilia,direct
+C04477,Belo Horizonte,email
+C04478,Rio de Janeiro,referral
+C04479,Curitiba,organic
+C04480,Curitiba,organic
+C04481,Sao Paulo,organic
+C04482,Belo Horizonte,organic
+C04483,Brasilia,social_media
+C04484,Curitiba,direct
+C04485,Sao Paulo,referral
+C04486,Salvador,social_media
+C04487,Sao Paulo,organic
+C04488,Rio de Janeiro,organic
+C04489,Recife,organic
+C04490,Curitiba,paid_search
+C04491,Rio de Janeiro,paid_search
+C04492,Salvador,organic
+C04493,Curitiba,paid_search
+C04494,Recife,organic
+C04495,Salvador,social_media
+C04496,Curitiba,paid_search
+C04497,Brasilia,paid_search
+C04498,Sao Paulo,paid_search
+C04499,Rio de Janeiro,email
+C04500,Belo Horizonte,organic
+C04501,Curitiba,paid_search
+C04502,Brasilia,direct
+C04503,Rio de Janeiro,social_media
+C04504,Sao Paulo,email
+C04505,Brasilia,paid_search
+C04506,Rio de Janeiro,paid_search
+C04507,Salvador,organic
+C04508,Sao Paulo,social_media
+C04509,Curitiba,organic
+C04510,Manaus,organic
+C04511,Sao Paulo,paid_search
+C04512,Belo Horizonte,paid_search
+C04513,Sao Paulo,organic
+C04514,Porto Alegre,social_media
+C04515,Brasilia,social_media
+C04516,Belo Horizonte,organic
+C04517,Brasilia,paid_search
+C04518,Fortaleza,direct
+C04519,Sao Paulo,paid_search
+C04520,Sao Paulo,paid_search
+C04521,Fortaleza,paid_search
+C04522,Curitiba,social_media
+C04523,Fortaleza,email
+C04524,Curitiba,social_media
+C04525,Recife,organic
+C04526,Belo Horizonte,paid_search
+C04527,Salvador,referral
+C04528,Fortaleza,organic
+C04529,Curitiba,email
+C04530,Sao Paulo,email
+C04531,Rio de Janeiro,organic
+C04532,Sao Paulo,email
+C04533,Rio de Janeiro,paid_search
+C04534,Rio de Janeiro,referral
+C04535,Brasilia,paid_search
+C04536,Curitiba,paid_search
+C04537,Belo Horizonte,social_media
+C04538,Curitiba,direct
+C04539,Sao Paulo,organic
+C04540,Sao Paulo,social_media
+C04541,Sao Paulo,organic
+C04542,Brasilia,paid_search
+C04543,Sao Paulo,paid_search
+C04544,Rio de Janeiro,paid_search
+C04545,Belo Horizonte,paid_search
+C04546,Recife,organic
+C04547,Sao Paulo,organic
+C04548,Porto Alegre,organic
+C04549,Porto Alegre,paid_search
+C04550,Recife,email
+C04551,Fortaleza,organic
+C04552,Sao Paulo,email
+C04553,Sao Paulo,direct
+C04554,Fortaleza,social_media
+C04555,Belo Horizonte,social_media
+C04556,Curitiba,referral
+C04557,Porto Alegre,organic
+C04558,Porto Alegre,paid_search
+C04559,Fortaleza,social_media
+C04560,Manaus,social_media
+C04561,Salvador,referral
+C04562,Rio de Janeiro,organic
+C04563,Fortaleza,social_media
+C04564,Sao Paulo,paid_search
+C04565,Sao Paulo,paid_search
+C04566,Fortaleza,paid_search
+C04567,Rio de Janeiro,social_media
+C04568,Sao Paulo,referral
+C04569,Sao Paulo,paid_search
+C04570,Fortaleza,referral
+C04571,Brasilia,paid_search
+C04572,Porto Alegre,organic
+C04573,Sao Paulo,organic
+C04574,Salvador,organic
+C04575,Salvador,paid_search
+C04576,Rio de Janeiro,paid_search
+C04577,Belo Horizonte,direct
+C04578,Sao Paulo,direct
+C04579,Manaus,organic
+C04580,Porto Alegre,organic
+C04581,Manaus,organic
+C04582,Rio de Janeiro,paid_search
+C04583,Recife,organic
+C04584,Salvador,organic
+C04585,Salvador,email
+C04586,Manaus,direct
+C04587,Belo Horizonte,organic
+C04588,Sao Paulo,paid_search
+C04589,Porto Alegre,paid_search
+C04590,Salvador,direct
+C04591,Curitiba,paid_search
+C04592,Sao Paulo,organic
+C04593,Brasilia,direct
+C04594,Rio de Janeiro,paid_search
+C04595,Belo Horizonte,organic
+C04596,Porto Alegre,paid_search
+C04597,Salvador,paid_search
+C04598,Sao Paulo,paid_search
+C04599,Belo Horizonte,organic
+C04600,Rio de Janeiro,paid_search
+C04601,Sao Paulo,organic
+C04602,Recife,direct
+C04603,Fortaleza,organic
+C04604,Rio de Janeiro,organic
+C04605,Salvador,social_media
+C04606,Fortaleza,direct
+C04607,Recife,direct
+C04608,Sao Paulo,paid_search
+C04609,Manaus,organic
+C04610,Rio de Janeiro,direct
+C04611,Rio de Janeiro,social_media
+C04612,Sao Paulo,organic
+C04613,Brasilia,referral
+C04614,Sao Paulo,organic
+C04615,Rio de Janeiro,email
+C04616,Rio de Janeiro,referral
+C04617,Recife,social_media
+C04618,Fortaleza,email
+C04619,Rio de Janeiro,direct
+C04620,Fortaleza,organic
+C04621,Fortaleza,paid_search
+C04622,Salvador,organic
+C04623,Sao Paulo,paid_search
+C04624,Salvador,direct
+C04625,Manaus,paid_search
+C04626,Porto Alegre,paid_search
+C04627,Rio de Janeiro,social_media
+C04628,Brasilia,referral
+C04629,Porto Alegre,organic
+C04630,Brasilia,paid_search
+C04631,Sao Paulo,organic
+C04632,Rio de Janeiro,social_media
+C04633,Recife,organic
+C04634,Fortaleza,social_media
+C04635,Sao Paulo,organic
+C04636,Manaus,organic
+C04637,Rio de Janeiro,email
+C04638,Porto Alegre,organic
+C04639,Salvador,paid_search
+C04640,Recife,organic
+C04641,Manaus,paid_search
+C04642,Rio de Janeiro,paid_search
+C04643,Fortaleza,paid_search
+C04644,Sao Paulo,organic
+C04645,Salvador,paid_search
+C04646,Salvador,social_media
+C04647,Porto Alegre,direct
+C04648,Rio de Janeiro,paid_search
+C04649,Fortaleza,social_media
+C04650,Sao Paulo,organic
+C04651,Sao Paulo,organic
+C04652,Salvador,organic
+C04653,Belo Horizonte,organic
+C04654,Recife,organic
+C04655,Rio de Janeiro,paid_search
+C04656,Sao Paulo,social_media
+C04657,Recife,email
+C04658,Brasilia,organic
+C04659,Sao Paulo,social_media
+C04660,Salvador,direct
+C04661,Brasilia,social_media
+C04662,Curitiba,organic
+C04663,Belo Horizonte,organic
+C04664,Recife,organic
+C04665,Recife,paid_search
+C04666,Salvador,direct
+C04667,Sao Paulo,organic
+C04668,Recife,organic
+C04669,Porto Alegre,direct
+C04670,Salvador,direct
+C04671,Rio de Janeiro,paid_search
+C04672,Fortaleza,social_media
+C04673,Salvador,paid_search
+C04674,Sao Paulo,organic
+C04675,Belo Horizonte,paid_search
+C04676,Fortaleza,social_media
+C04677,Sao Paulo,email
+C04678,Manaus,organic
+C04679,Porto Alegre,paid_search
+C04680,Porto Alegre,paid_search
+C04681,Rio de Janeiro,paid_search
+C04682,Rio de Janeiro,organic
+C04683,Manaus,paid_search
+C04684,Rio de Janeiro,direct
+C04685,Salvador,social_media
+C04686,Belo Horizonte,paid_search
+C04687,Sao Paulo,organic
+C04688,Sao Paulo,organic
+C04689,Brasilia,paid_search
+C04690,Manaus,referral
+C04691,Rio de Janeiro,email
+C04692,Rio de Janeiro,paid_search
+C04693,Rio de Janeiro,paid_search
+C04694,Brasilia,referral
+C04695,Belo Horizonte,paid_search
+C04696,Fortaleza,social_media
+C04697,Brasilia,organic
+C04698,Brasilia,direct
+C04699,Sao Paulo,paid_search
+C04700,Manaus,direct
+C04701,Rio de Janeiro,direct
+C04702,Sao Paulo,organic
+C04703,Porto Alegre,direct
+C04704,Curitiba,direct
+C04705,Belo Horizonte,paid_search
+C04706,Belo Horizonte,organic
+C04707,Recife,organic
+C04708,Sao Paulo,paid_search
+C04709,Recife,paid_search
+C04710,Porto Alegre,social_media
+C04711,Belo Horizonte,organic
+C04712,Belo Horizonte,referral
+C04713,Rio de Janeiro,organic
+C04714,Salvador,organic
+C04715,Brasilia,paid_search
+C04716,Rio de Janeiro,paid_search
+C04717,Curitiba,organic
+C04718,Manaus,organic
+C04719,Belo Horizonte,organic
+C04720,Fortaleza,direct
+C04721,Rio de Janeiro,direct
+C04722,Sao Paulo,paid_search
+C04723,Sao Paulo,direct
+C04724,Belo Horizonte,direct
+C04725,Sao Paulo,organic
+C04726,Sao Paulo,email
+C04727,Fortaleza,referral
+C04728,Recife,organic
+C04729,Salvador,organic
+C04730,Sao Paulo,organic
+C04731,Sao Paulo,organic
+C04732,Sao Paulo,direct
+C04733,Salvador,paid_search
+C04734,Fortaleza,direct
+C04735,Belo Horizonte,direct
+C04736,Sao Paulo,social_media
+C04737,Brasilia,social_media
+C04738,Rio de Janeiro,organic
+C04739,Rio de Janeiro,paid_search
+C04740,Curitiba,social_media
+C04741,Salvador,organic
+C04742,Sao Paulo,organic
+C04743,Sao Paulo,referral
+C04744,Manaus,social_media
+C04745,Sao Paulo,organic
+C04746,Sao Paulo,social_media
+C04747,Sao Paulo,direct
+C04748,Sao Paulo,paid_search
+C04749,Belo Horizonte,organic
+C04750,Recife,email
+C04751,Rio de Janeiro,paid_search
+C04752,Belo Horizonte,organic
+C04753,Porto Alegre,paid_search
+C04754,Brasilia,direct
+C04755,Fortaleza,organic
+C04756,Fortaleza,organic
+C04757,Sao Paulo,organic
+C04758,Recife,email
+C04759,Belo Horizonte,organic
+C04760,Manaus,social_media
+C04761,Brasilia,email
+C04762,Manaus,organic
+C04763,Salvador,email
+C04764,Rio de Janeiro,email
+C04765,Brasilia,referral
+C04766,Manaus,organic
+C04767,Fortaleza,social_media
+C04768,Sao Paulo,direct
+C04769,Salvador,email
+C04770,Rio de Janeiro,organic
+C04771,Sao Paulo,direct
+C04772,Belo Horizonte,paid_search
+C04773,Sao Paulo,organic
+C04774,Recife,paid_search
+C04775,Rio de Janeiro,direct
+C04776,Recife,paid_search
+C04777,Sao Paulo,paid_search
+C04778,Rio de Janeiro,email
+C04779,Sao Paulo,paid_search
+C04780,Sao Paulo,social_media
+C04781,Sao Paulo,paid_search
+C04782,Sao Paulo,paid_search
+C04783,Brasilia,social_media
+C04784,Rio de Janeiro,email
+C04785,Belo Horizonte,paid_search
+C04786,Rio de Janeiro,direct
+C04787,Fortaleza,organic
+C04788,Fortaleza,organic
+C04789,Brasilia,paid_search
+C04790,Rio de Janeiro,organic
+C04791,Sao Paulo,organic
+C04792,Manaus,paid_search
+C04793,Sao Paulo,organic
+C04794,Rio de Janeiro,organic
+C04795,Rio de Janeiro,paid_search
+C04796,Rio de Janeiro,social_media
+C04797,Sao Paulo,email
+C04798,Recife,social_media
+C04799,Sao Paulo,paid_search
+C04800,Porto Alegre,email
+C04801,Sao Paulo,direct
+C04802,Sao Paulo,organic
+C04803,Fortaleza,organic
+C04804,Sao Paulo,social_media
+C04805,Recife,social_media
+C04806,Brasilia,direct
+C04807,Sao Paulo,direct
+C04808,Manaus,social_media
+C04809,Rio de Janeiro,email
+C04810,Fortaleza,paid_search
+C04811,Sao Paulo,organic
+C04812,Recife,referral
+C04813,Sao Paulo,organic
+C04814,Brasilia,direct
+C04815,Salvador,email
+C04816,Manaus,social_media
+C04817,Fortaleza,social_media
+C04818,Recife,paid_search
+C04819,Fortaleza,paid_search
+C04820,Sao Paulo,paid_search
+C04821,Rio de Janeiro,social_media
+C04822,Rio de Janeiro,direct
+C04823,Rio de Janeiro,social_media
+C04824,Belo Horizonte,organic
+C04825,Brasilia,paid_search
+C04826,Sao Paulo,direct
+C04827,Salvador,paid_search
+C04828,Sao Paulo,paid_search
+C04829,Rio de Janeiro,direct
+C04830,Brasilia,social_media
+C04831,Recife,paid_search
+C04832,Salvador,referral
+C04833,Porto Alegre,organic
+C04834,Sao Paulo,email
+C04835,Brasilia,organic
+C04836,Sao Paulo,organic
+C04837,Rio de Janeiro,referral
+C04838,Belo Horizonte,organic
+C04839,Sao Paulo,direct
+C04840,Rio de Janeiro,direct
+C04841,Manaus,referral
+C04842,Manaus,email
+C04843,Rio de Janeiro,organic
+C04844,Sao Paulo,direct
+C04845,Sao Paulo,organic
+C04846,Belo Horizonte,paid_search
+C04847,Manaus,referral
+C04848,Sao Paulo,paid_search
+C04849,Salvador,social_media
+C04850,Sao Paulo,paid_search
+C04851,Manaus,social_media
+C04852,Rio de Janeiro,email
+C04853,Salvador,organic
+C04854,Rio de Janeiro,social_media
+C04855,Porto Alegre,referral
+C04856,Sao Paulo,paid_search
+C04857,Sao Paulo,organic
+C04858,Manaus,social_media
+C04859,Fortaleza,paid_search
+C04860,Fortaleza,organic
+C04861,Porto Alegre,referral
+C04862,Recife,paid_search
+C04863,Sao Paulo,email
+C04864,Rio de Janeiro,direct
+C04865,Rio de Janeiro,social_media
+C04866,Porto Alegre,organic
+C04867,Rio de Janeiro,paid_search
+C04868,Sao Paulo,organic
+C04869,Curitiba,referral
+C04870,Recife,organic
+C04871,Rio de Janeiro,organic
+C04872,Sao Paulo,paid_search
+C04873,Sao Paulo,organic
+C04874,Sao Paulo,organic
+C04875,Rio de Janeiro,social_media
+C04876,Porto Alegre,organic
+C04877,Curitiba,organic
+C04878,Salvador,paid_search
+C04879,Rio de Janeiro,direct
+C04880,Recife,social_media
+C04881,Sao Paulo,paid_search
+C04882,Belo Horizonte,social_media
+C04883,Recife,paid_search
+C04884,Sao Paulo,email
+C04885,Sao Paulo,organic
+C04886,Fortaleza,social_media
+C04887,Rio de Janeiro,referral
+C04888,Porto Alegre,direct
+C04889,Sao Paulo,organic
+C04890,Salvador,organic
+C04891,Rio de Janeiro,direct
+C04892,Sao Paulo,organic
+C04893,Curitiba,direct
+C04894,Sao Paulo,direct
+C04895,Rio de Janeiro,direct
+C04896,Sao Paulo,organic
+C04897,Sao Paulo,direct
+C04898,Rio de Janeiro,social_media
+C04899,Sao Paulo,referral
+C04900,Fortaleza,organic
+C04901,Sao Paulo,organic
+C04902,Brasilia,paid_search
+C04903,Sao Paulo,organic
+C04904,Rio de Janeiro,social_media
+C04905,Fortaleza,referral
+C04906,Sao Paulo,paid_search
+C04907,Manaus,referral
+C04908,Sao Paulo,organic
+C04909,Salvador,organic
+C04910,Brasilia,organic
+C04911,Fortaleza,paid_search
+C04912,Brasilia,referral
+C04913,Brasilia,organic
+C04914,Sao Paulo,social_media
+C04915,Sao Paulo,paid_search
+C04916,Fortaleza,email
+C04917,Rio de Janeiro,organic
+C04918,Rio de Janeiro,organic
+C04919,Salvador,organic
+C04920,Rio de Janeiro,paid_search
+C04921,Manaus,organic
+C04922,Salvador,referral
+C04923,Curitiba,social_media
+C04924,Fortaleza,social_media
+C04925,Sao Paulo,paid_search
+C04926,Rio de Janeiro,organic
+C04927,Belo Horizonte,paid_search
+C04928,Sao Paulo,email
+C04929,Salvador,referral
+C04930,Fortaleza,referral
+C04931,Belo Horizonte,referral
+C04932,Rio de Janeiro,organic
+C04933,Manaus,organic
+C04934,Belo Horizonte,organic
+C04935,Brasilia,paid_search
+C04936,Rio de Janeiro,organic
+C04937,Fortaleza,paid_search
+C04938,Curitiba,social_media
+C04939,Salvador,referral
+C04940,Recife,direct
+C04941,Rio de Janeiro,email
+C04942,Belo Horizonte,organic
+C04943,Recife,organic
+C04944,Rio de Janeiro,social_media
+C04945,Recife,organic
+C04946,Manaus,organic
+C04947,Porto Alegre,paid_search
+C04948,Salvador,organic
+C04949,Recife,paid_search
+C04950,Recife,paid_search
+C04951,Belo Horizonte,paid_search
+C04952,Sao Paulo,social_media
+C04953,Belo Horizonte,paid_search
+C04954,Porto Alegre,organic
+C04955,Belo Horizonte,organic
+C04956,Salvador,paid_search
+C04957,Rio de Janeiro,direct
+C04958,Porto Alegre,direct
+C04959,Sao Paulo,social_media
+C04960,Salvador,organic
+C04961,Brasilia,social_media
+C04962,Sao Paulo,social_media
+C04963,Rio de Janeiro,paid_search
+C04964,Salvador,paid_search
+C04965,Brasilia,paid_search
+C04966,Sao Paulo,social_media
+C04967,Manaus,direct
+C04968,Salvador,organic
+C04969,Manaus,direct
+C04970,Belo Horizonte,organic
+C04971,Belo Horizonte,organic
+C04972,Fortaleza,email
+C04973,Brasilia,email
+C04974,Salvador,organic
+C04975,Rio de Janeiro,paid_search
+C04976,Belo Horizonte,organic
+C04977,Sao Paulo,paid_search
+C04978,Sao Paulo,referral
+C04979,Sao Paulo,email
+C04980,Sao Paulo,social_media
+C04981,Manaus,paid_search
+C04982,Sao Paulo,social_media
+C04983,Porto Alegre,paid_search
+C04984,Recife,referral
+C04985,Brasilia,referral
+C04986,Sao Paulo,social_media
+C04987,Salvador,paid_search
+C04988,Curitiba,organic
+C04989,Salvador,organic
+C04990,Salvador,direct
+C04991,Manaus,paid_search
+C04992,Curitiba,paid_search
+C04993,Rio de Janeiro,paid_search
+C04994,Porto Alegre,direct
+C04995,Sao Paulo,organic
+C04996,Fortaleza,referral
+C04997,Sao Paulo,referral
+C04998,Rio de Janeiro,email
+C04999,Recife,paid_search
+C05000,Curitiba,organic
